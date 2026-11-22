@@ -36,3 +36,14 @@ Contiene todos los diagramas, planos y esquemas técnicos generados para el proy
   * `generar_planos.py`: Script generador de los diagramas y esquemas.
   * `exportar_pdf.py`: Script para compilación y exportación automática a PDF.
   * `portada.html`: Plantilla de diseño para la portada del informe técnico.
+
+---
+
+### 3. Carpeta `Sesion2_ICT/` (Sesión 2)
+
+Elementos de la ICT, planos 2.4–2.11, pliego de condiciones y presupuesto, dibujados sobre la base de la Sesión 1. Detalle en `Sesion2_ICT/README_Sesion2.md`.
+
+* `Memoria_Sesion2_ICT.docx`: memoria técnica 1.1–1.2.5, planos 2.4–2.11, pliego y presupuesto.
+* `ICT_Sesion2_Planos_y_Esquemas.pdf`: láminas ICT-06 a ICT-15 (A3).
+* `Calculo_ICT_Sesion2.xlsx`: cálculo de cables (plantilla del profesor), ramales, niveles RTV y presupuesto.
+* `fuentes/`: scripts generadores (`diseno_ict.py` es la fuente única de datos).

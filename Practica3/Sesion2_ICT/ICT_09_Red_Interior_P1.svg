@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="420mm" height="297mm" viewBox="0 0 420 297" version="1.1" xmlns:c2pa="http://c2pa.org/manifest">
+<title>ICT-09 - Red interior de usuario - planta primera</title>
+<rect id="fondo" x="0" y="0" width="420" height="297" fill="#ffffff"/>
+<g id="A-SUELO" inkscape:groupmode="layer" inkscape:label="A-SUELO | Fondo de estancias (Sesión 1)">
+
+<path d="M 267.000,214.000 L 267.000,54.000 L 47.000,54.000 L 47.000,214.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="none"/>
+
+</g>
+<g id="A-MUROS" inkscape:groupmode="layer" inkscape:label="A-MUROS | Muros exteriores (0,25) y tabiques (0,10) (Sesión 1)">
+
+<path d="M 47.000,54.000 L 52.000,54.000 L 67.000,54.000 L 67.000,59.000 L 52.000,59.000 L 52.000,86.000 L 47.000,86.000 L 47.000,59.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 211.000,54.000 L 211.000,59.000 L 193.000,59.000 L 193.000,62.000 L 191.000,62.000 L 191.000,59.000 L 149.000,59.000 L 149.000,118.000 L 147.000,118.000 L 147.000,59.000 L 127.000,59.000 L 127.000,54.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 262.000,54.000 L 267.000,54.000 L 267.000,59.000 L 267.000,94.000 L 262.000,94.000 L 262.000,59.000 L 247.000,59.000 L 247.000,54.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 267.000,209.000 L 267.000,214.000 L 262.000,214.000 L 239.000,214.000 L 239.000,209.000 L 262.000,209.000 L 262.000,166.000 L 193.000,166.000 L 193.000,179.000 L 191.000,179.000 L 191.000,78.000 L 193.000,78.000 L 193.000,164.000 L 262.000,164.000 L 262.000,126.000 L 267.000,126.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 183.000,214.000 L 183.000,209.000 L 191.000,209.000 L 191.000,194.000 L 193.000,194.000 L 193.000,209.000 L 219.000,209.000 L 219.000,214.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 119.000,214.000 L 119.000,209.000 L 147.000,209.000 L 147.000,182.000 L 149.000,182.000 L 149.000,209.000 L 159.000,209.000 L 159.000,214.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 52.000,214.000 L 47.000,214.000 L 47.000,209.000 L 47.000,194.000 L 52.000,194.000 L 52.000,209.000 L 75.000,209.000 L 75.000,214.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 47.000,122.000 L 52.000,122.000 L 52.000,152.000 L 147.000,152.000 L 147.000,134.000 L 149.000,134.000 L 149.000,166.000 L 147.000,166.000 L 147.000,154.000 L 52.000,154.000 L 52.000,170.000 L 47.000,170.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-VENTANAS" inkscape:groupmode="layer" inkscape:label="A-VENTANAS | Ventanas (Sesión 1)">
+
+<path d="M 119.000,214.000 L 119.000,209.000 L 75.000,209.000 L 75.000,214.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 75.000,211.900 L 119.000,211.900" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 75.000,211.100 L 119.000,211.100" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 52.000,194.000 L 52.000,170.000 L 47.000,170.000 L 47.000,194.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 49.100,194.000 L 49.100,170.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 49.900,194.000 L 49.900,170.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 183.000,214.000 L 183.000,209.000 L 159.000,209.000 L 159.000,214.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 159.000,211.900 L 183.000,211.900" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 159.000,211.100 L 183.000,211.100" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 239.000,214.000 L 239.000,209.000 L 219.000,209.000 L 219.000,214.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 219.000,211.900 L 239.000,211.900" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 219.000,211.100 L 239.000,211.100" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 127.000,59.000 L 127.000,54.000 L 67.000,54.000 L 67.000,59.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 67.000,56.900 L 127.000,56.900" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 67.000,56.100 L 127.000,56.100" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 52.000,122.000 L 52.000,86.000 L 47.000,86.000 L 47.000,122.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 49.100,122.000 L 49.100,86.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 49.900,122.000 L 49.900,86.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 247.000,59.000 L 247.000,54.000 L 211.000,54.000 L 211.000,59.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 211.000,56.900 L 247.000,56.900" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 211.000,56.100 L 247.000,56.100" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 267.000,126.000 L 267.000,94.000 L 262.000,94.000 L 262.000,126.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 264.100,126.000 L 264.100,94.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 264.900,126.000 L 264.900,94.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-PUERTAS" inkscape:groupmode="layer" inkscape:label="A-PUERTAS | Puertas y sentido de giro (Sesión 1)">
+
+<path d="M 147.000,182.000 L 147.000,166.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 149.000,182.000 L 149.000,166.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 147.000,182.000 L 147.000,181.100 L 131.000,181.100 L 131.000,182.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 147.000,166.000 A 16.000 16.000 0 0 1 131.000,182.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 147.000,134.000 L 147.000,118.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 149.000,134.000 L 149.000,118.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 147.000,134.000 L 147.000,133.100 L 131.000,133.100 L 131.000,134.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 147.000,118.000 A 16.000 16.000 0 0 1 131.000,134.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 191.000,194.000 L 191.000,179.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 193.000,194.000 L 193.000,179.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 208.000,194.000 L 208.000,193.100 L 193.000,193.100 L 193.000,194.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 208.000,194.000 A 15.000 15.000 0 0 1 193.000,179.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 191.000,78.000 L 191.000,62.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 193.000,78.000 L 193.000,62.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 209.000,62.900 L 209.000,62.000 L 193.000,62.000 L 193.000,62.900 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 193.000,78.000 A 16.000 16.000 0 0 1 209.000,62.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-ESCALERA" inkscape:groupmode="layer" inkscape:label="A-ESCALERA | Escalera y barandilla (Sesión 1)">
+
+<path d="M 191.000,154.000 L 191.000,81.200 L 171.000,81.200 L 171.000,154.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,148.800 L 191.000,148.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,143.600 L 191.000,143.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,138.400 L 191.000,138.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,133.200 L 191.000,133.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,128.000 L 191.000,128.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,122.800 L 191.000,122.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,117.600 L 191.000,117.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,112.400 L 191.000,112.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,107.200 L 191.000,107.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,102.000 L 191.000,102.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,96.800 L 191.000,96.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,91.600 L 191.000,91.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,86.400 L 191.000,86.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 171.000,154.000 L 171.000,81.200 L 170.000,81.200 L 170.000,154.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 191.000,81.200 L 191.000,80.200 L 170.000,80.200 L 170.000,81.200 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 182.200,151.000 L 182.190,151.157 L 182.159,151.311 L 182.109,151.459 L 182.039,151.600 L 181.952,151.731 L 181.849,151.849 L 181.731,151.952 L 181.600,152.039 L 181.459,152.109 L 181.311,152.159 L 181.157,152.190 L 181.000,152.200 L 180.843,152.190 L 180.689,152.159 L 180.541,152.109 L 180.400,152.039 L 180.269,151.952 L 180.151,151.849 L 180.048,151.731 L 179.961,151.600 L 179.891,151.459 L 179.841,151.311 L 179.810,151.157 L 179.800,151.000 L 179.810,150.843 L 179.841,150.689 L 179.891,150.541 L 179.961,150.400 L 180.048,150.269 L 180.151,150.151 L 180.269,150.048 L 180.400,149.961 L 180.541,149.891 L 180.689,149.841 L 180.843,149.810 L 181.000,149.800 L 181.157,149.810 L 181.311,149.841 L 181.459,149.891 L 181.600,149.961 L 181.731,150.048 L 181.849,150.151 L 181.952,150.269 L 182.039,150.400 L 182.109,150.541 L 182.159,150.689 L 182.190,150.843 Z" fill-rule="evenodd" fill="#000" stroke="none"/>
+<path d="M 181.000,151.000 L 181.000,84.800" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 179.140,88.788 L 181.000,84.800 L 182.860,88.788 Z" fill-rule="evenodd" fill="#000" stroke="#000" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="181.000" y="160.400" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">BAJA</text>
+
+</g>
+<g id="A-SANITARIOS" inkscape:groupmode="layer" inkscape:label="A-SANITARIOS | Aparatos sanitarios y cocina (referencia) (Sesión 1)">
+
+<path d="M 262.000,209.000 L 262.000,185.000 L 244.000,185.000 L 244.000,209.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 244.000,209.000 L 262.000,185.000" fill="none" stroke="#000" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 244.000,185.000 L 262.000,209.000" fill="none" stroke="#000" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 229.000,170.400 L 229.000,166.000 L 219.000,166.000 L 219.000,170.400 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 227.800,175.400 L 227.792,175.740 L 227.767,176.079 L 227.727,176.414 L 227.671,176.746 L 227.598,177.071 L 227.511,177.390 L 227.408,177.700 L 227.291,178.000 L 227.160,178.289 L 227.015,178.566 L 226.857,178.829 L 226.687,179.077 L 226.506,179.310 L 226.313,179.525 L 226.111,179.724 L 225.900,179.903 L 225.681,180.064 L 225.454,180.204 L 225.221,180.324 L 224.984,180.423 L 224.741,180.500 L 224.496,180.556 L 224.249,180.589 L 224.000,180.600 L 223.751,180.589 L 223.504,180.556 L 223.259,180.500 L 223.016,180.423 L 222.779,180.324 L 222.546,180.204 L 222.319,180.064 L 222.100,179.903 L 221.889,179.724 L 221.687,179.525 L 221.494,179.310 L 221.313,179.077 L 221.143,178.829 L 220.985,178.566 L 220.840,178.289 L 220.709,178.000 L 220.592,177.700 L 220.489,177.390 L 220.402,177.071 L 220.329,176.746 L 220.273,176.414 L 220.233,176.079 L 220.208,175.740 L 220.200,175.400 L 220.208,175.060 L 220.233,174.721 L 220.273,174.386 L 220.329,174.054 L 220.402,173.729 L 220.489,173.410 L 220.592,173.100 L 220.709,172.800 L 220.840,172.511 L 220.985,172.234 L 221.143,171.971 L 221.313,171.723 L 221.494,171.490 L 221.687,171.275 L 221.889,171.076 L 222.100,170.897 L 222.319,170.736 L 222.546,170.596 L 222.779,170.476 L 223.016,170.377 L 223.259,170.300 L 223.504,170.244 L 223.751,170.211 L 224.000,170.200 L 224.249,170.211 L 224.496,170.244 L 224.741,170.300 L 224.984,170.377 L 225.221,170.476 L 225.454,170.596 L 225.681,170.736 L 225.900,170.897 L 226.111,171.076 L 226.313,171.275 L 226.506,171.490 L 226.687,171.723 L 226.857,171.971 L 227.015,172.234 L 227.160,172.511 L 227.291,172.800 L 227.408,173.100 L 227.511,173.410 L 227.598,173.729 L 227.671,174.054 L 227.727,174.386 L 227.767,174.721 L 227.792,175.060 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 250.000,174.400 L 250.000,166.000 L 236.000,166.000 L 236.000,174.400 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 248.000,170.600 L 247.989,170.783 L 247.957,170.965 L 247.904,171.146 L 247.830,171.325 L 247.735,171.500 L 247.619,171.672 L 247.484,171.838 L 247.330,172.000 L 247.157,172.156 L 246.967,172.305 L 246.759,172.446 L 246.536,172.580 L 246.297,172.705 L 246.044,172.821 L 245.778,172.928 L 245.500,173.025 L 245.211,173.111 L 244.913,173.187 L 244.607,173.251 L 244.294,173.305 L 243.975,173.346 L 243.653,173.376 L 243.327,173.394 L 243.000,173.400 L 242.673,173.394 L 242.347,173.376 L 242.025,173.346 L 241.706,173.305 L 241.393,173.251 L 241.087,173.187 L 240.789,173.111 L 240.500,173.025 L 240.222,172.928 L 239.956,172.821 L 239.703,172.705 L 239.464,172.580 L 239.241,172.446 L 239.033,172.305 L 238.843,172.156 L 238.670,172.000 L 238.516,171.838 L 238.381,171.672 L 238.265,171.500 L 238.170,171.325 L 238.096,171.146 L 238.043,170.965 L 238.011,170.783 L 238.000,170.600 L 238.011,170.417 L 238.043,170.235 L 238.096,170.054 L 238.170,169.875 L 238.265,169.700 L 238.381,169.528 L 238.516,169.362 L 238.670,169.200 L 238.843,169.044 L 239.033,168.895 L 239.241,168.754 L 239.464,168.620 L 239.703,168.495 L 239.956,168.379 L 240.222,168.272 L 240.500,168.175 L 240.789,168.089 L 241.087,168.013 L 241.393,167.949 L 241.706,167.895 L 242.025,167.854 L 242.347,167.824 L 242.673,167.806 L 243.000,167.800 L 243.327,167.806 L 243.653,167.824 L 243.975,167.854 L 244.294,167.895 L 244.607,167.949 L 244.913,168.013 L 245.211,168.089 L 245.500,168.175 L 245.778,168.272 L 246.044,168.379 L 246.297,168.495 L 246.536,168.620 L 246.759,168.754 L 246.967,168.895 L 247.157,169.044 L 247.330,169.200 L 247.484,169.362 L 247.619,169.528 L 247.735,169.700 L 247.830,169.875 L 247.904,170.054 L 247.957,170.235 L 247.989,170.417 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-ESTANCIAS" inkscape:groupmode="layer" inkscape:label="A-ESTANCIAS | Rótulos de dependencias y superficies (Sesión 1)">
+
+<text x="99.000" y="181.245" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Dormitorio 2</text>
+<text x="99.000" y="184.755" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">13,06 m²</text>
+<text x="99.000" y="101.490" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Dormitorio 1</text>
+<text x="99.000" y="105.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">(principal)</text>
+<text x="99.000" y="108.510" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,09 m²</text>
+<text x="170.000" y="177.515" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Distribuidor</text>
+<text x="170.000" y="180.485" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">12,11 m²</text>
+<text x="226.000" y="195.245" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Baño 1</text>
+<text x="226.000" y="198.755" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">7,42 m²</text>
+<text x="227.000" y="114.245" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Dormitorio 3</text>
+<text x="227.000" y="117.755" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,11 m²</text>
+
+</g>
+<g id="A-COTAS" inkscape:groupmode="layer" inkscape:label="A-COTAS | Cotas generales (Sesión 1)">
+
+<path d="M 47.000,215.000 L 47.000,242.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 267.000,215.000 L 267.000,242.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 45.500,241.000 L 268.500,241.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 45.900,242.100 L 48.100,239.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 265.900,242.100 L 268.100,239.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="157.000" y="239.300" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">11,00</text>
+<path d="M 47.000,215.000 L 47.000,229.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 148.000,215.000 L 148.000,229.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 45.500,228.000 L 149.500,228.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 45.900,229.100 L 48.100,226.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 146.900,229.100 L 149.100,226.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="97.500" y="226.300" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">5,05</text>
+<path d="M 148.000,215.000 L 148.000,229.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 192.000,215.000 L 192.000,229.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 146.500,228.000 L 193.500,228.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 146.900,229.100 L 149.100,226.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 190.900,229.100 L 193.100,226.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="170.000" y="226.300" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2,20</text>
+<path d="M 192.000,215.000 L 192.000,229.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 267.000,215.000 L 267.000,229.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 190.500,228.000 L 268.500,228.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 190.900,229.100 L 193.100,226.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 265.900,229.100 L 268.100,226.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="229.500" y="226.300" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">3,75</text>
+<path d="M 268.000,214.000 L 295.500,214.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 268.000,54.000 L 295.500,54.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 294.000,215.500 L 294.000,52.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 292.900,215.100 L 295.100,212.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 292.900,55.100 L 295.100,52.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="292.300" y="134.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 292.300 134.000)">8,00</text>
+<path d="M 268.000,214.000 L 282.500,214.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 268.000,165.000 L 282.500,165.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 281.000,215.500 L 281.000,163.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 279.900,215.100 L 282.100,212.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 279.900,166.100 L 282.100,163.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="279.300" y="189.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 279.300 189.500)">2,45</text>
+<path d="M 268.000,165.000 L 282.500,165.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 268.000,54.000 L 282.500,54.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 281.000,166.500 L 281.000,52.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 279.900,166.100 L 282.100,163.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 279.900,55.100 L 282.100,52.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="279.300" y="109.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 279.300 109.500)">5,55</text>
+<path d="M 46.000,214.000 L 31.500,214.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 46.000,153.000 L 31.500,153.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 33.000,215.500 L 33.000,151.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 31.900,215.100 L 34.100,212.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 31.900,154.100 L 34.100,151.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="31.300" y="183.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 31.300 183.500)">3,05</text>
+<path d="M 46.000,153.000 L 31.500,153.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 46.000,54.000 L 31.500,54.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 33.000,154.500 L 33.000,52.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 31.900,154.100 L 34.100,151.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 31.900,55.100 L 34.100,52.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="31.300" y="103.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 31.300 103.500)">4,95</text>
+
+</g>
+<g id="A-TEXTOS" inkscape:groupmode="layer" inkscape:label="A-TEXTOS | Textos de fachada (Sesión 1)">
+
+<text x="157.000" y="257.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">FACHADA PRINCIPAL · acceso desde el vial interior</text>
+<text x="157.000" y="34.000" font-family="Arial, Helvetica, sans-serif" font-size="2.40" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" font-style="italic">Fachada posterior · jardín privado</text>
+
+</g>
+<g id="ICT-RIU-CANAL-SECUNDARIA" inkscape:groupmode="layer" inkscape:label="ICT-RIU-CANAL-SECUNDARIA | Llegada de la canalización secundaria (4×ø25)">
+</g>
+<g id="ICT-RIU-CANALIZACION" inkscape:groupmode="layer" inkscape:label="ICT-RIU-CANALIZACION | Canalización interior de usuario (tubos ø20, en estrella)">
+<path d="M 149.800,154.000 L 146.000,154.000 L 146.000,93.000" fill="none" stroke="#1f5fbf" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 144.800,154.000 L 144.800,85.000" fill="none" stroke="#e07b00" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 147.200,154.000 L 147.200,101.000" fill="none" stroke="#2a9d3a" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 147.000,151.200 L 73.000,151.200" fill="none" stroke="#2a9d3a" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 146.000,154.000 L 146.000,189.000" fill="none" stroke="#1f5fbf" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 147.200,154.000 L 147.200,197.000" fill="none" stroke="#2a9d3a" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 149.800,160.000 L 192.000,160.000 L 192.000,129.000" fill="none" stroke="#1f5fbf" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,154.000 L 151.000,161.200 L 193.200,161.200 L 193.200,121.000" fill="none" stroke="#2a9d3a" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-RIU-RTR" inkscape:groupmode="layer" inkscape:label="ICT-RIU-RTR | Registro de terminación de red">
+<circle cx="149.800" cy="154.000" r="2.600" fill="#ffffff" stroke="#7a1f14" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 148.200,155.600 L 151.400,152.400" fill="none" stroke="#7a1f14" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150.000,152.400 L 151.400,152.400 L 151.400,153.800" fill="none" stroke="#7a1f14" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-RIU-TOMAS" inkscape:groupmode="layer" inkscape:label="ICT-RIU-TOMAS | Registros de toma">
+<rect x="142.400" y="91.200" width="3.600" height="3.600" fill="#ffffff" stroke="#1f5fbf" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.200" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1f5fbf">TV</text>
+<rect x="142.400" y="83.200" width="3.600" height="3.600" fill="#ffffff" stroke="#e07b00" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.200" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#e07b00">TB</text>
+<rect x="142.400" y="99.200" width="3.600" height="3.600" fill="#ffffff" stroke="#2a9d3a" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.200" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2a9d3a">RJ</text>
+<rect x="71.200" y="147.800" width="3.600" height="3.600" fill="#ffffff" stroke="#2a9d3a" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73.000" y="149.600" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2a9d3a">RJ</text>
+<rect x="142.400" y="187.200" width="3.600" height="3.600" fill="#ffffff" stroke="#1f5fbf" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.200" y="189.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1f5fbf">TV</text>
+<rect x="142.400" y="195.200" width="3.600" height="3.600" fill="#ffffff" stroke="#2a9d3a" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="144.200" y="197.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2a9d3a">RJ</text>
+<rect x="194.000" y="127.200" width="3.600" height="3.600" fill="#ffffff" stroke="#1f5fbf" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195.800" y="129.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1f5fbf">TV</text>
+<rect x="194.000" y="119.200" width="3.600" height="3.600" fill="#ffffff" stroke="#2a9d3a" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195.800" y="121.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2a9d3a">RJ</text>
+</g>
+<g id="ICT-TEXTOS" inkscape:groupmode="layer" inkscape:label="ICT-TEXTOS | Rótulos ICT">
+<text x="153.800" y="152.600" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.73" stroke-linejoin="round" paint-order="stroke">Llegada de 8 tubos ø20</text>
+<text x="153.800" y="155.200" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">desde el RTR de PB (por forjado)</text>
+</g>
+<g id="P-MARCO" inkscape:groupmode="layer" inkscape:label="P-MARCO | Marco y cajetín">
+<rect x="10.000" y="10.000" width="400.000" height="277.000" fill="none" stroke="#000" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="285.000" y="235.000" width="125.000" height="52.000" fill="#ffffff" stroke="#000" stroke-width="0.500" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,244.000 L 410.000,244.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,251.000 L 410.000,251.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,259.000 L 410.000,259.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,270.000 L 410.000,270.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,278.500 L 410.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="347.500" y="239.500" font-family="Arial, Helvetica, sans-serif" font-size="3.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">UNIVERSIDAD DE HUELVA · E.T.S. de Ingeniería</text>
+<text x="347.500" y="247.500" font-family="Arial, Helvetica, sans-serif" font-size="2.40" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Diseño de Infraestructura Común de Telecomunicaciones</text>
+<text x="347.500" y="255.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Proyecto ICT · Conjunto residencial de 13 viviendas unifamiliares</text>
+<text x="347.500" y="264.500" font-family="Arial, Helvetica, sans-serif" font-size="3.40" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Red interior de usuario · Planta primera</text>
+<text x="288.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Plano: ICT-09</text>
+<text x="335.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Escala: 1:50</text>
+<text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 9/15</text>
+<path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesión 2 · Canalización, redes y recintos ICT</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">22/11/2026</text>
+</g>
+<g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Leyenda, cuadros y notas">
+<text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RED INTERIOR DE USUARIO · VIVIENDA TIPO · PLANTA PRIMERA</text>
+<text x="20.000" y="26.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Dibujada sobre el plano 2.3 (ICT-04). Común a las 13 viviendas (V07–V13 en simetría girada 180°).</text>
+<text x="300.000" y="40.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">CUADRO DE REGISTROS DE TOMA · PLANTA PRIMERA</text>
+<rect x="300.000" y="44.000" width="103.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301.200" y="47.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Estancia</text>
+<text x="350.500" y="47.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RTV</text>
+<text x="365.500" y="47.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RJ45</text>
+<text x="380.500" y="47.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">TBA</text>
+<text x="395.500" y="47.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Conf.</text>
+<path d="M 343.000,44.000 L 343.000,50.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 358.000,44.000 L 358.000,50.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 373.000,44.000 L 373.000,50.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 388.000,44.000 L 388.000,50.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.000" y="50.000" width="103.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301.200" y="53.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Dormitorio 1</text>
+<text x="350.500" y="53.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="365.500" y="53.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
+<text x="380.500" y="53.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="395.500" y="53.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">–</text>
+<path d="M 343.000,50.000 L 343.000,56.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 358.000,50.000 L 358.000,56.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 373.000,50.000 L 373.000,56.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 388.000,50.000 L 388.000,56.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.000" y="56.000" width="103.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301.200" y="59.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Dormitorio 2</text>
+<text x="350.500" y="59.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="365.500" y="59.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="380.500" y="59.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">–</text>
+<text x="395.500" y="59.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">–</text>
+<path d="M 343.000,56.000 L 343.000,62.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 358.000,56.000 L 358.000,62.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 373.000,56.000 L 373.000,62.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 388.000,56.000 L 388.000,62.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.000" y="62.000" width="103.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301.200" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Dormitorio 3</text>
+<text x="350.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="365.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="380.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">–</text>
+<text x="395.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">–</text>
+<path d="M 343.000,62.000 L 343.000,68.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 358.000,62.000 L 358.000,68.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 373.000,62.000 L 373.000,68.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 388.000,62.000 L 388.000,68.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.000" y="68.000" width="103.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301.200" y="71.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Total planta</text>
+<text x="350.500" y="71.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">3</text>
+<text x="365.500" y="71.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">4</text>
+<text x="380.500" y="71.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="395.500" y="71.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">0</text>
+<path d="M 343.000,68.000 L 343.000,74.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 358.000,68.000 L 358.000,74.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 373.000,68.000 L 373.000,74.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 388.000,68.000 L 388.000,74.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300.000" y="78.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Tubo ø20 en esta planta: 8 tubos · 40,7 m</text>
+<text x="300.000" y="88.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">SIMBOLOGÍA ICT</text>
+<rect x="303.200" y="92.700" width="3.600" height="3.600" fill="#ffffff" stroke="#1f5fbf" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305.000" y="94.500" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1f5fbf">TV</text>
+<text x="312.000" y="94.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Radiodifusión y televisión (coaxial)</text>
+<rect x="303.200" y="99.200" width="3.600" height="3.600" fill="#ffffff" stroke="#2a9d3a" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305.000" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2a9d3a">RJ</text>
+<text x="312.000" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Pares trenzados cat. 6 (BAT RJ45)</text>
+<rect x="303.200" y="105.700" width="3.600" height="3.600" fill="#ffffff" stroke="#e07b00" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305.000" y="107.500" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#e07b00">TB</text>
+<text x="312.000" y="107.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Coaxial TBA (cable)</text>
+<rect x="303.200" y="112.200" width="3.600" height="3.600" fill="#ffffff" stroke="#6b6b6b" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="305.000" y="114.000" font-family="Arial, Helvetica, sans-serif" font-size="1.98" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#6b6b6b">C</text>
+<text x="312.000" y="114.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro de toma configurable</text>
+<path d="M 300.000,120.500 L 310.000,120.500" fill="none" stroke="#555" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.000" y="120.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Tubo ø20 (color del servicio), empotrado</text>
+<circle cx="305.000" cy="127.000" r="2.000" fill="#fff" stroke="#7a1f14" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312.000" y="127.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Paso de tubos entre plantas (junto al RTR)</text>
+<text x="300.000" y="137.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">NOTAS</text>
+<text x="300.000" y="143.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">1. Topología en estrella desde el RTR: un tubo</text>
+<text x="302.730" y="146.255" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">ø20 por registro de toma, independiente por servicio.</text>
+<text x="300.000" y="149.510" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">2. Registros de toma empotrados a h = 0,30 m del</text>
+<text x="302.730" y="152.765" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">suelo terminado. Caja universal 64×64×42 mm.</text>
+<text x="300.000" y="156.020" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">3. Estancias computables: 6 (salón, cocina, 4 dorm.);</text>
+<text x="302.730" y="159.275" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">principales: salón-comedor y dormitorio 1.</text>
+<text x="300.000" y="162.530" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">4. Baños, distribuidor y escalera sin registros</text>
+<text x="302.730" y="165.785" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">de toma (no computables).</text>
+<text x="300.000" y="169.040" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">5. Trazados esquemáticos; ejecución por solera y</text>
+<text x="302.730" y="172.295" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">tabiques, sin cruzar huecos de puerta en pared.</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNzM2ZTY4Yi1lMDUzLTQ2NjAtOTE5OS03MjUxYjI4YTI3NGIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaG85q5WET8FWMU02vpswXZQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmYzkyYzBiMC1jMDhmLTQ4NGYtOTRjMS1iY2I4OWNiZDZhNjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRDj4OANYV8r/ADoIBdx8HAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggoZw+nesXUoRD08ID6oTQl84p36VRzbCH5JbTmy3N2YSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFR1eb69pRdJR/2zqJBUKPwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMEp64ntoYdG2NEhRMWOX6EFoxnIAEtj358vu1bCs6sBZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GdDmZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM3MzZlNjhiLWUwNTMtNDY2MC05MTk5LTcyNTFiMjhhMjc0Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVhNTcxZTc1LTkzYTctNGM2OC1iNWNmLTlmZTg3OTliNjMxM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCChnD6d6xdShEPTwgPqhNCXzinfpVHNsIfkltObLc3ZhKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggM0jF8FVT7SWX3OaSzuj2xaismF/Th6rYp4v2tZuawF2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggN4uQbssFZWojAURGIBKNebKfR0+8u7lYYVLz8voptnd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBHBk/GI/7VpBtM/Dtr8BlA5aegXi0ehWWWP2yl9iFlr/5HF96pTY/YdvO2gm4KFISwVFBAz4wx+GLQUqI8gktY=</c2pa:manifest></metadata></svg>
