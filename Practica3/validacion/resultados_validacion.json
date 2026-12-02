@@ -330,9 +330,128 @@
  },
  {
   "grupo": "Scripts",
+  "comprobacion": "fuentes/entregables/organizar_entregables.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/entregables/svg_a_dxf.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/cast60/generar_cast60.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
   "comprobacion": "generar_todo.ps1",
   "resultado": "CUMPLE",
   "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion1: PDF, PNG, SVG y DXF por lámina",
+  "resultado": "CUMPLE",
+  "detalle": "5 láminas completas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion1: SVG individuales idénticos a Planos/",
+  "resultado": "CUMPLE",
+  "detalle": "SHA-256 iguales",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion1: PDF individuales = páginas del PDF completo",
+  "resultado": "CUMPLE",
+  "detalle": "5 páginas + portada",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion2: PDF, PNG, SVG y DXF por lámina",
+  "resultado": "CUMPLE",
+  "detalle": "5 láminas completas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion2: SVG individuales idénticos a Planos/",
+  "resultado": "CUMPLE",
+  "detalle": "SHA-256 iguales",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion2: PDF individuales = páginas del PDF completo",
+  "resultado": "CUMPLE",
+  "detalle": "5 páginas + portada",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion3: PDF, PNG, SVG y DXF por lámina",
+  "resultado": "CUMPLE",
+  "detalle": "6 láminas completas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesion3: SVG individuales idénticos a Planos/",
+  "resultado": "CUMPLE",
+  "detalle": "SHA-256 iguales",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesión 1: modelo 3D y cuadro de superficies",
+  "resultado": "CUMPLE",
+  "detalle": "OBJ/MTL y Cuadro_Superficies.xlsx/.csv",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Entregables",
+  "comprobacion": "Sesión 2: detalles constructivos (ICT-07 e ICT-16)",
+  "resultado": "CUMPLE",
+  "detalle": "PDF, PNG y DXF de cada detalle",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "CAST60",
+  "comprobacion": "Guía de configuración y valores exactos",
+  "resultado": "CUMPLE",
+  "detalle": "PDF, Markdown y Excel",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "CAST60",
+  "comprobacion": "Estado declarado coherente con los archivos reales",
+  "resultado": "CUMPLE",
+  "detalle": "pendiente: 0 capturas, 0 .rtv",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "CAST60",
+  "comprobacion": "Sin resultados de CAST60 sin proyecto .rtv que los respalde",
+  "resultado": "CUMPLE",
+  "detalle": "no hay memoria de simulación sin .rtv",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "CAST60",
+  "comprobacion": "Sin archivos del programa en el repositorio",
+  "resultado": "CUMPLE",
+  "detalle": "solo proyecto .rtv, capturas y documentos propios",
   "tipo": "automática"
  },
  {
@@ -346,7 +465,7 @@
   "grupo": "Criterio humano",
   "comprobacion": "Simulación CAST60",
   "resultado": "MANUAL",
-  "detalle": "no ejecutada: instalador DemoCast60.exe disponible, uso interactivo; datos preparados en Sesion3/Calculos",
+  "detalle": "programa instalado; simulación pendiente de ejecutar en la interfaz gráfica; guía en Sesion3/CAST60",
   "tipo": "manual"
  },
  {

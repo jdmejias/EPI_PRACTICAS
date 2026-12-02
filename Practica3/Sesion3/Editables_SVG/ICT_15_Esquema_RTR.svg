@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="420mm" height="297mm" viewBox="0 0 420 297" version="1.1">
+<title>ICT-15 - Esquema RTR</title>
+<rect id="fondo" x="0" y="0" width="420" height="297" fill="#ffffff"/>
+<g id="ICT-RTR" inkscape:groupmode="layer" inkscape:label="ICT-RTR | Alzado del RTR y conexiones">
+<rect x="68.000" y="53.000" width="129.000" height="154.000" fill="#f4978e" stroke="#7a1f14" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70.000" y="55.000" width="125.000" height="150.000" fill="#fff7f6" stroke="#7a1f14" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="77.500" y="65.000" width="52.500" height="37.500" rx="0.80" fill="#fdecec" stroke="#c0392b" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135.000" y="65.000" width="52.500" height="37.500" rx="0.80" fill="#eef5e8" stroke="#548235" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="77.500" y="110.000" width="52.500" height="37.500" rx="0.80" fill="#e8eef8" stroke="#2f5597" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135.000" y="110.000" width="52.500" height="37.500" rx="0.80" fill="#f7efd9" stroke="#9c7a1c" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="77.500" y="155.000" width="110.000" height="22.500" rx="0.80" fill="#ffffff" stroke="#555" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="77.500" y="182.500" width="110.000" height="17.500" rx="0.80" fill="#fffbe0" stroke="#555" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 97.500,207.000 L 97.500,221.000" fill="none" stroke="#d9a400" stroke-width="2.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 121.250,207.000 L 121.250,221.000" fill="none" stroke="#d9a400" stroke-width="2.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 145.000,207.000 L 145.000,221.000" fill="none" stroke="#d9a400" stroke-width="2.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 168.750,207.000 L 168.750,221.000" fill="none" stroke="#d9a400" stroke-width="2.000" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 74.000,53.000 L 74.000,42.000" fill="none" stroke="#c0392b" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 80.200,53.000 L 80.200,42.000" fill="none" stroke="#c0392b" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 86.400,53.000 L 86.400,42.000" fill="none" stroke="#c0392b" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.600,53.000 L 92.600,42.000" fill="none" stroke="#c0392b" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 98.800,53.000 L 98.800,42.000" fill="none" stroke="#c0392b" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 105.000,53.000 L 105.000,42.000" fill="none" stroke="#c0392b" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 112.600,53.000 L 112.600,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118.800,53.000 L 118.800,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 125.000,53.000 L 125.000,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 131.200,53.000 L 131.200,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 137.400,53.000 L 137.400,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 143.600,53.000 L 143.600,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 149.800,53.000 L 149.800,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 156.000,53.000 L 156.000,42.000" fill="none" stroke="#2f5597" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 163.600,53.000 L 163.600,42.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 169.800,53.000 L 169.800,42.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 177.400,53.000 L 177.400,42.000" fill="none" stroke="#9c7a1c" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 185.000,53.000 L 185.000,42.000" fill="none" stroke="#c55a11" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 70.000,234.000 L 195.000,234.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 62.000,55.000 L 62.000,205.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-TEXTOS" inkscape:groupmode="layer" inkscape:label="ICT-TEXTOS | Rótulos">
+<text x="103.750" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#c0392b">PAU RTV</text>
+<text x="103.750" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Distribuidor</text>
+<text x="103.750" y="76.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 entradas / 6 sal.</text>
+<text x="103.750" y="79.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">5–2150 MHz</text>
+<text x="161.250" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#548235">PAU TBA</text>
+<text x="161.250" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Conector F</text>
+<text x="161.250" y="76.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">+ distribuidor</text>
+<text x="161.250" y="79.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 salidas</text>
+<text x="103.750" y="114.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2f5597">PTR (pares)</text>
+<text x="103.750" y="118.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Punto de terminación</text>
+<text x="103.750" y="121.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">+ multiplexor</text>
+<text x="103.750" y="124.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">pasivo 10 RJ45</text>
+<text x="161.250" y="114.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#9c7a1c">PAU FO</text>
+<text x="161.250" y="118.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Roseta óptica</text>
+<text x="161.250" y="121.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 SC/APC</text>
+<text x="161.250" y="124.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">→ toma FO salón</text>
+<text x="132.500" y="159.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#555">ESPACIO PARA EQUIPOS DEL OPERADOR</text>
+<text x="132.500" y="163.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">(ONT / router)</text>
+<text x="132.500" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#555">2 BASES DE ENCHUFE 2P+T 16 A</text>
+<text x="97.500" y="224.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#8a6a00">RTV</text>
+<text x="121.250" y="224.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#8a6a00">CP</text>
+<text x="145.000" y="224.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#8a6a00">TBA</text>
+<text x="168.750" y="224.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#8a6a00">FO</text>
+<text x="132.500" y="229.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#8a6a00">Entrada: 4 tubos ø25 de la canalización secundaria (desde RS)</text>
+<text x="132.500" y="38.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Salida: 18 tubos ø20 a los registros de toma (red interior, estrella)</text>
+<text x="132.500" y="33.500" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">6 RTV · 8 CPT (2 BAT dobles: 10 RJ45) · 2 TBA · 1 FO · 1 configurable</text>
+<text x="132.500" y="236.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">500</text>
+<text x="59.500" y="130.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 59.500 130.000)">600</text>
+</g>
+<g id="P-MARCO" inkscape:groupmode="layer" inkscape:label="P-MARCO | Marco y cajetín">
+<rect x="10.000" y="10.000" width="400.000" height="277.000" fill="none" stroke="#000" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="285.000" y="235.000" width="125.000" height="52.000" fill="#ffffff" stroke="#000" stroke-width="0.500" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,244.000 L 410.000,244.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,251.000 L 410.000,251.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,259.000 L 410.000,259.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,270.000 L 410.000,270.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,278.500 L 410.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="347.500" y="239.500" font-family="Arial, Helvetica, sans-serif" font-size="3.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">UNIVERSIDAD DE HUELVA · E.T.S. de Ingeniería</text>
+<text x="347.500" y="247.500" font-family="Arial, Helvetica, sans-serif" font-size="2.40" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Diseño de Infraestructura Común de Telecomunicaciones</text>
+<text x="347.500" y="255.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Proyecto ICT · Conjunto residencial de 13 viviendas unifamiliares</text>
+<text x="347.500" y="264.500" font-family="Arial, Helvetica, sans-serif" font-size="2.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Esquema del RTR (registro de terminación de red)</text>
+<text x="288.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Plano: ICT-15</text>
+<text x="335.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Escala: 1:4</text>
+<text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 15/16</text>
+<path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 2</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">02/12/2026</text>
+</g>
+<g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Títulos, cuadros y notas">
+<text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">REGISTRO DE TERMINACIÓN DE RED (RTR) · VIVIENDA TIPO</text>
+<text x="20.000" y="26.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Caja empotrada 500 (ancho) × 600 (alto) × 80 (fondo) mm en el vestíbulo de PB, centro a 1,80 m · alzado con tapa retirada · E 1:4</text>
+<text x="225.000" y="40.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">CONTENIDO Y CONEXIONES DEL RTR</text>
+<rect x="225.000" y="44.000" width="133.000" height="5.200" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Servicio</text>
+<text x="248.200" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Entrada</text>
+<text x="302.200" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Salida</text>
+<path d="M 247.000,44.000 L 247.000,49.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,44.000 L 301.000,49.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="49.200" width="133.000" height="5.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="51.800" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTV</text>
+<text x="248.200" y="51.800" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">2 acometidas RG-6 → distrib. 2E/6S</text>
+<text x="302.200" y="51.800" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">6 tomas RTV (1 por estancia)</text>
+<path d="M 247.000,49.200 L 247.000,54.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,49.200 L 301.000,54.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="54.400" width="133.000" height="5.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="57.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Pares (CP)</text>
+<text x="248.200" y="57.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Acometida 2 pares → PTR</text>
+<text x="302.200" y="57.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Multiplexor → 10 RJ45 (8 registros)</text>
+<path d="M 247.000,54.400 L 247.000,59.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,54.400 L 301.000,59.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="59.600" width="133.000" height="5.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="62.200" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">TBA</text>
+<text x="248.200" y="62.200" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Acometida RG-6 → PAU coaxial</text>
+<text x="302.200" y="62.200" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Distribuidor 2 s. → 2 tomas TBA</text>
+<path d="M 247.000,59.600 L 247.000,64.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,59.600 L 301.000,64.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="64.800" width="133.000" height="5.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="67.400" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">FO</text>
+<text x="248.200" y="67.400" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Acometida 2 fibras → roseta</text>
+<text x="302.200" y="67.400" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Cable interior → toma FO (salón)</text>
+<path d="M 247.000,64.800 L 247.000,70.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,64.800 L 301.000,70.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="70.000" width="133.000" height="5.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="72.600" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Energía</text>
+<text x="248.200" y="72.600" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Circuito del cuadro de vivienda</text>
+<text x="302.200" y="72.600" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">2 bases 16 A en el RTR</text>
+<path d="M 247.000,70.000 L 247.000,75.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,70.000 L 301.000,75.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="75.200" width="133.000" height="5.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="226.200" y="77.800" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Configurable</text>
+<text x="248.200" y="77.800" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Tubo ø20 vacío con guía</text>
+<text x="302.200" y="77.800" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RT con base de enchufe próxima</text>
+<path d="M 247.000,75.200 L 247.000,80.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,75.200 L 301.000,80.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225.000" y="90.400" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">REQUISITOS</text>
+<text x="225.000" y="97.400" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Caja con tapa para instalación interior empotrada.</text>
+<text x="225.000" y="100.733" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Instalación en el tabique del vestíbulo de PB, lo más</text>
+<text x="227.795" y="104.065" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">próxima posible al acceso de la vivienda.</text>
+<text x="225.000" y="107.398" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Separación respecto a otras instalaciones (electricidad,</text>
+<text x="227.795" y="110.730" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">agua, gas) según el reglamento ICT; nunca compartida.</text>
+<text x="225.000" y="114.062" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Separación física entre servicios en el interior de la caja.</text>
+<text x="225.000" y="117.395" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Siempre en el interior de la vivienda, local o estancia</text>
+<text x="227.795" y="120.728" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">común (anexo III 5.11), entre 200 y 2300 mm del suelo.</text>
+<text x="225.000" y="131.060" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RTR DE LC1 Y DE LAS ESTANCIAS COMUNES (Rev. 1)</text>
+<rect x="225.000" y="135.060" width="140.000" height="5.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="137.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RTR</text>
+<text x="238.200" y="137.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Ubicación</text>
+<text x="270.200" y="137.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">PAU</text>
+<text x="332.200" y="137.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Tomas</text>
+<path d="M 237.000,135.060 L 237.000,140.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 269.000,135.060 L 269.000,140.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 331.000,135.060 L 331.000,140.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="140.060" width="140.000" height="5.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="142.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">LC1</text>
+<text x="238.200" y="142.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Muro norte, interior</text>
+<text x="270.200" y="142.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTV dist. 2E/2S · PTR 3 p. · PAU TBA · roseta</text>
+<text x="332.200" y="142.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sin red interior</text>
+<path d="M 237.000,140.060 L 237.000,145.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 269.000,140.060 L 269.000,145.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 331.000,140.060 L 331.000,145.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="145.060" width="140.000" height="5.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="147.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">ZC1</text>
+<text x="238.200" y="147.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Muro oeste, interior</text>
+<text x="270.200" y="147.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTV dist. 2E/2S · PTR 2 p. · 2 PAU TBA · 2 ros.</text>
+<text x="332.200" y="147.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">2 RTV, 2 RJ45, 1 TBA</text>
+<path d="M 237.000,145.060 L 237.000,150.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 269.000,145.060 L 269.000,150.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 331.000,145.060 L 331.000,150.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="225.000" y="150.060" width="140.000" height="5.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="231.000" y="152.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">ZC2</text>
+<text x="238.200" y="152.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Gimnasio, muro sur</text>
+<text x="270.200" y="152.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTV dist. 2E/2S · PTR 2 p. · 2 PAU TBA · 2 ros.</text>
+<text x="332.200" y="152.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">2 RTV, 2 RJ45, 1 TBA</text>
+<path d="M 237.000,150.060 L 237.000,155.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 269.000,150.060 L 269.000,155.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 331.000,150.060 L 331.000,155.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225.000" y="159.060" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Todos: caja 500×600×80 empotrada, 2 bases de enchufe. Se elimina el armario exterior IP55 de ZC2.</text>
+</g>
+</svg>

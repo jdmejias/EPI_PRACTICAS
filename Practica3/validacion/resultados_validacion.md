@@ -49,7 +49,24 @@
 | Scripts | fuentes/documentos/generar_documentos.py | CUMPLE | existe |
 | Scripts | fuentes/documentos/exportar_memoria_pdf.py | CUMPLE | existe |
 | Scripts | fuentes/documentos/paginas_indices.py | CUMPLE | existe |
+| Scripts | fuentes/entregables/organizar_entregables.py | CUMPLE | existe |
+| Scripts | fuentes/entregables/svg_a_dxf.py | CUMPLE | existe |
+| Scripts | fuentes/cast60/generar_cast60.py | CUMPLE | existe |
 | Scripts | generar_todo.ps1 | CUMPLE | existe |
+| Entregables | Sesion1: PDF, PNG, SVG y DXF por lámina | CUMPLE | 5 láminas completas |
+| Entregables | Sesion1: SVG individuales idénticos a Planos/ | CUMPLE | SHA-256 iguales |
+| Entregables | Sesion1: PDF individuales = páginas del PDF completo | CUMPLE | 5 páginas + portada |
+| Entregables | Sesion2: PDF, PNG, SVG y DXF por lámina | CUMPLE | 5 láminas completas |
+| Entregables | Sesion2: SVG individuales idénticos a Planos/ | CUMPLE | SHA-256 iguales |
+| Entregables | Sesion2: PDF individuales = páginas del PDF completo | CUMPLE | 5 páginas + portada |
+| Entregables | Sesion3: PDF, PNG, SVG y DXF por lámina | CUMPLE | 6 láminas completas |
+| Entregables | Sesion3: SVG individuales idénticos a Planos/ | CUMPLE | SHA-256 iguales |
+| Entregables | Sesión 1: modelo 3D y cuadro de superficies | CUMPLE | OBJ/MTL y Cuadro_Superficies.xlsx/.csv |
+| Entregables | Sesión 2: detalles constructivos (ICT-07 e ICT-16) | CUMPLE | PDF, PNG y DXF de cada detalle |
+| CAST60 | Guía de configuración y valores exactos | CUMPLE | PDF, Markdown y Excel |
+| CAST60 | Estado declarado coherente con los archivos reales | CUMPLE | pendiente: 0 capturas, 0 .rtv |
+| CAST60 | Sin resultados de CAST60 sin proyecto .rtv que los respalde | CUMPLE | no hay memoria de simulación sin .rtv |
+| CAST60 | Sin archivos del programa en el repositorio | CUMPLE | solo proyecto .rtv, capturas y documentos propios |
 | Criterio humano | Revisión visual de todas las páginas | MANUAL | hecha en esta revisión; ver informe de auditoría |
-| Criterio humano | Simulación CAST60 | MANUAL | no ejecutada: instalador DemoCast60.exe disponible, uso interactivo; datos preparados en Sesion3/Calculos |
+| Criterio humano | Simulación CAST60 | MANUAL | programa instalado; simulación pendiente de ejecutar en la interfaz gráfica; guía en Sesion3/CAST60 |
 | Criterio humano | Valores de catálogo y precios | MANUAL | hipótesis de cálculo y precios orientativos |

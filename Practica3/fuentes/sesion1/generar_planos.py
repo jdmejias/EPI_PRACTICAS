@@ -30,6 +30,7 @@ from shapely.geometry import LineString, Point, box
 from shapely.ops import unary_union
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
+SUPERFICIES = []   # (ámbito, elemento, construida, útil) para el material complementario
 FECHA = "26/11/2026"
 REV = "Rev. 1 (correcciones del profesor)"
 FONT = "Arial, Helvetica, sans-serif"
@@ -766,10 +767,12 @@ def house_sheet(floor, code, hoja):
         sh.prect("P-LEYENDA", X, y - 3.5, 103, 7.0, sw=0.2)
         sh.ptext("P-LEYENDA", X + 2, y, name, 2.4, anchor="start")
         sh.ptext("P-LEYENDA", X + 101, y, fmt(area), 2.4, anchor="end")
+        SUPERFICIES.append(("Vivienda tipo · " + titulo, name, "", fmt(area)))
     y += 7.0
     sh.prect("P-LEYENDA", X, y - 3.5, 103, 7.0, fill="#eeeeee", sw=0.25)
     sh.ptext("P-LEYENDA", X + 2, y, "Total útil de la planta", 2.4, anchor="start", weight="bold")
     sh.ptext("P-LEYENDA", X + 101, y, fmt(total), 2.4, anchor="end", weight="bold")
+    SUPERFICIES.append(("Vivienda tipo · " + titulo, "Total útil de la planta", "88,00", fmt(total)))
     y += 7.0
     sh.ptext("P-LEYENDA", X, y, "Superficie construida por planta: 88,00 m² · total vivienda: 176,00 m²",
              2.2, anchor="start")
@@ -1002,6 +1005,8 @@ def lc_zc_sheet():
             ("ZC2 · jardín y caminos exteriores", "—", "204,00", False),
             ("ZC2 · parcela total (14,00 × 18,00)", "48,00", "252,00", True)]
     y = Y3 + 4
+    for name, a, b, bold in rows[1:]:
+        SUPERFICIES.append(("Local y zonas comunes", name, a, b))
     for name, a, b, bold in rows:
         sh.prect(L, X3, y, 125, 5.6, fill="#eeeeee" if bold else "none", sw=0.2)
         for xv in (X3 + 73, X3 + 99):
@@ -1301,6 +1306,10 @@ def main():
         sh.write_svg(os.path.join(OUT, fname + ".svg"))
         sh.write_dxf(os.path.join(dxf_dir, fname + ".dxf"))
     write_obj(objs, os.path.join(m3d, "ICT_01_Conjunto_3D.obj"))
+    import json
+    with open(os.path.join(OUT, "cuadro_superficies.json"), "w", encoding="utf-8") as fh:
+        json.dump([dict(zip(("ambito", "elemento", "construida_m2", "util_m2"), r)) for r in SUPERFICIES],
+                  fh, ensure_ascii=False, indent=1)
     print("OK:", ", ".join(f for f, _ in sheets))
 
 

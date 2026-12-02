@@ -137,12 +137,69 @@ else:
 for f in ("fuentes/sesion1/generar_planos.py", "fuentes/sesion1/exportar_pdf.py", "fuentes/sesion2/diseno_ict.py",
           "fuentes/sesion2/generar_sesion2.py", "fuentes/sesion2/generar_xlsx.py", "fuentes/sesion2/generar_memoria.js",
           "fuentes/calculos/rellenar_plantillas.py", "fuentes/documentos/generar_documentos.py",
-          "fuentes/documentos/exportar_memoria_pdf.py", "fuentes/documentos/paginas_indices.py", "generar_todo.ps1"):
+          "fuentes/documentos/exportar_memoria_pdf.py", "fuentes/documentos/paginas_indices.py",
+          "fuentes/entregables/organizar_entregables.py", "fuentes/entregables/svg_a_dxf.py",
+          "fuentes/cast60/generar_cast60.py", "generar_todo.ps1"):
     check("Scripts", f, (ROOT / f).exists(), "existe" if (ROOT / f).exists() else "falta")
+
+# ------------------------------------------------------------------ material individual por lámina
+import hashlib
+
+
+def _h(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+_ses = {"Sesion1": ["ICT_01", "ICT_02", "ICT_03", "ICT_04", "ICT_05"],
+        "Sesion2": ["ICT_06", "ICT_07", "ICT_08", "ICT_09", "ICT_16"],
+        "Sesion3": ["ICT_10", "ICT_11", "ICT_12", "ICT_13", "ICT_14", "ICT_15"]}
+for ses, codes in _ses.items():
+    falta, distinto = [], []
+    for c in codes:
+        svg = sorted((ROOT / "Planos").glob(c + "_*.svg"))[0]
+        for sub, ext in (("Planos_PDF", ".pdf"), ("Figuras_PNG", ".png"), ("Editables_SVG", ".svg"), ("Editables_DXF", ".dxf")):
+            if not (ROOT / ses / sub / (svg.stem + ext)).exists():
+                falta.append(sub + "/" + svg.stem + ext)
+        cp = ROOT / ses / "Editables_SVG" / svg.name
+        if cp.exists() and _h(cp) != _h(svg):
+            distinto.append(svg.name)
+    check("Entregables", "%s: PDF, PNG, SVG y DXF por lámina" % ses, not falta, "%d láminas completas" % len(codes)
+          if not falta else "faltan: " + ", ".join(falta))
+    check("Entregables", "%s: SVG individuales idénticos a Planos/" % ses, not distinto,
+          "SHA-256 iguales" if not distinto else "distintos: " + ", ".join(distinto))
+    if ses in ("Sesion1", "Sesion2"):
+        import fitz as _fz
+        _doc = _fz.open(ROOT / ses / ("ICT_%s.pdf" % ses))
+        ok_pag = all(c.replace("_", "-") in _fz.open(sorted((ROOT / ses / "Planos_PDF").glob(c + "_*.pdf"))[0])[0].get_text()
+                     for c in codes)
+        check("Entregables", "%s: PDF individuales = páginas del PDF completo" % ses,
+              ok_pag and _doc.page_count == len(codes) + 1, "%d páginas + portada" % len(codes))
+check("Entregables", "Sesión 1: modelo 3D y cuadro de superficies",
+      all((ROOT / "Sesion1" / x).exists() for x in ("Modelos_3D/ICT_01_Conjunto_3D.obj", "Material_Complementario/Cuadro_Superficies.xlsx")),
+      "OBJ/MTL y Cuadro_Superficies.xlsx/.csv")
+check("Entregables", "Sesión 2: detalles constructivos (ICT-07 e ICT-16)",
+      len(list((ROOT / "Sesion2" / "Detalles_Constructivos").glob("ICT_*"))) == 6, "PDF, PNG y DXF de cada detalle")
+
+# ------------------------------------------------------------------ CAST60
+_c = ROOT / "Sesion3" / "CAST60"
+_est = json.loads((_c / "Resultados" / "estado_cast60.json").read_text(encoding="utf-8"))
+check("CAST60", "Guía de configuración y valores exactos",
+      all((_c / "Guia_Configuracion" / x).exists() for x in ("Guia_Configuracion_CAST60.pdf", "Guia_Configuracion_CAST60.md",
+                                                            "Valores_CAST60.xlsx")), "PDF, Markdown y Excel")
+_rtv = list((_c / "Proyecto").glob("*.rtv"))
+_caps = [p.name for p in (_c / "Capturas").glob("*.png")]
+check("CAST60", "Estado declarado coherente con los archivos reales",
+      _est["simulacion_realizada"] == (bool(_rtv) and len(_caps) >= 11),
+      "realizada" if _est["simulacion_realizada"] else "pendiente: %d capturas, %d .rtv" % (len(_caps), len(_rtv)))
+check("CAST60", "Sin resultados de CAST60 sin proyecto .rtv que los respalde",
+      bool(_rtv) or not (_c / "Memoria" / "Memoria_Simulacion_CAST60.pdf").exists(), "no hay memoria de simulación sin .rtv")
+check("CAST60", "Sin archivos del programa en el repositorio",
+      not any(p.suffix.lower() in (".exe", ".mdb", ".dll") for p in ROOT.rglob("*") if ".git" not in p.parts
+              and p.name != "DemoCast60.exe"), "solo proyecto .rtv, capturas y documentos propios")
 
 # ------------------------------------------------------------------ revisiones que requieren criterio humano
 for n, det in (("Revisión visual de todas las páginas", "hecha en esta revisión; ver informe de auditoría"),
-               ("Simulación CAST60", "no ejecutada: instalador DemoCast60.exe disponible, uso interactivo; datos preparados en Sesion3/Calculos"),
+               ("Simulación CAST60", "programa instalado; simulación pendiente de ejecutar en la interfaz gráfica; guía en Sesion3/CAST60"),
                ("Valores de catálogo y precios", "hipótesis de cálculo y precios orientativos")):
     res.append({"grupo": "Criterio humano", "comprobacion": n, "resultado": "MANUAL", "detalle": det, "tipo": "manual"})
 

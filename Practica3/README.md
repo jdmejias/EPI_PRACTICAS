@@ -7,14 +7,18 @@ Conjunto de **13 viviendas unifamiliares**, un **local comercial (LC1)** y dos z
 | Carpeta / archivo | Contenido |
 |---|---|
 | `Sesion1/ICT_Sesion1.pdf` | Sesión 1: datos de la edificación y planos 2.1–2.3 (ICT-01 a ICT-05) |
+| `Sesion1/{Planos_PDF, Figuras_PNG, Editables_SVG, Editables_DXF}` | Cada lámina por separado: PDF, PNG a 300 ppp, SVG con capas y DXF |
+| `Sesion1/Modelos_3D/` · `Sesion1/Material_Complementario/` | Modelo OBJ del conjunto y cuadro de superficies (Excel y CSV) |
 | `Sesion2/ICT_Sesion2.pdf` | Sesión 2: canalización y recintos (2.4), red interior (2.5) y detalle del registro secundario (ICT-06 a 09, ICT-16) |
-| `Sesion3/ICT_Sesion3.pdf` | Sesiones 3 y 4: esquemas RTV, CP, CC-TBA, FO, RITU y RTR (2.6–2.11, ICT-10 a 15) |
-| `Sesion3/Calculos/` | Plantillas oficiales de cables y tomas cumplimentadas, y datos para CAST60 |
+| `Sesion2/{Planos_PDF, Figuras_PNG, Editables_SVG, Editables_DXF}` · `Detalles_Constructivos/` | Láminas individuales y detalles ICT-07 e ICT-16 |
+| `Sesion3/ICT_Sesion3.pdf` | Sesiones 3 y 4: esquemas RTV, CP, CC-TBA, FO, RITU y RTR (2.6–2.11, ICT-10 a 15), también por separado |
+| `Sesion3/Calculos/` | Plantillas oficiales de cables y tomas cumplimentadas |
+| `Sesion3/CAST60/` | Simulación RTV con CAST60: guía con valores exactos, equivalencias, referencia teórica, proyecto, capturas y memoria |
 | `Memoria/Memoria_Tecnica_ICT.pdf` · `.docx` | Memoria completa: datos, elementos de la ICT, cálculos, planos, pliego, presupuesto y bibliografía |
 | `Calculos/Calculo_ICT.xlsx` | Cálculo general: cables, ramales, niveles RTV (TDT/SAT/FM/DAB), atenuación TBA, tomas y FO, comprobaciones y presupuesto |
 | `Calculos/diseno_ict.json` | Datos de diseño de los que salen todos los documentos |
 | `Presupuesto/Presupuesto_y_Mediciones.pdf` | Mediciones y presupuesto (precios orientativos) |
-| `Planos/` | Láminas SVG con capas, PNG, DXF y modelo 3D (OBJ) |
+| `Planos/` | Carpeta maestra de la que salen las copias por sesión (`INDICE_LAMINAS.md`) |
 | `Auditoria/` | Informe de auditoría técnica, resolución de tareas pendientes y matriz de rúbricas |
 | `Defensa/Guia_Defensa_ICT.pdf` | Guía didáctica para la defensa ante el profesor |
 | `validacion/` | Resultados de la validación automática e integridad del material del profesor |
@@ -31,7 +35,7 @@ Conjunto de **13 viviendas unifamiliares**, un **local comercial (LC1)** y dos z
 | Cables instalados | 52 pares (40 necesarios) · 52 fibras (44 necesarias) · 18 coaxiales TBA |
 | Tomas por vivienda | 18 registros: 6 RTV, 8 CPT (2 BAT dobles, 10 RJ45), 2 TBA, 1 FO, 1 configurable |
 | Presupuesto | 69.463,93 € IVA incluido (precios orientativos) |
-| Validación | 51 comprobaciones automáticas, todas cumplen (`validacion/resultados_validacion.md`) |
+| Validación | 65 comprobaciones automáticas, todas cumplen, y 3 revisiones manuales (`validacion/resultados_validacion.md`) |
 
 ## Regenerar
 
@@ -39,7 +43,7 @@ Desde esta carpeta, en PowerShell: `.\generar_todo.ps1`. Requiere Python 3 (ezdx
 
 ## Estado y limitaciones
 
-- **CAST60:** el instalador de la demo está en la carpeta local, pero el programa es gráfico e interactivo y **no se ha ejecutado**. Los datos de entrada y los resultados esperados están en `Sesion3/Calculos/Datos_CAST60.pdf`. La simulación queda pendiente.
+- **CAST60:** la demo v3.4.1.0 está instalada. La configuración (2 portales, un RS por planta equivalente, distancias medidas) está en `Sesion3/CAST60/Guia_Configuracion`, pero **la simulación todavía no se ha ejecutado** y no se presenta ningún resultado de CAST60. Faltan el proyecto `.rtv`, las 11 capturas y la memoria de la simulación.
 - **Hipótesis y precios:** las pérdidas de cables y elementos pasivos son hipótesis de cálculo coherentes con el material de la asignatura, y los precios son orientativos.
 - **Visio:** no se generan archivos Visio. Los planos editables son SVG con capas y DXF.
 - **Revisión humana:** la redacción (rúbrica C16) y las diapositivas de la defensa (C5) quedan para el grupo.

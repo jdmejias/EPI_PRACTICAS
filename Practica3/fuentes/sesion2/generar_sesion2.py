@@ -1664,7 +1664,7 @@ def main():
            ("ICT-14", "2.10", "RITU: cabecera, registros principales y puntos de interconexión", "1:15"),
            ("ICT-15", "2.11", "RTR: PAU de cada servicio y salidas a la red interior", "1:4")],
           ["Cálculos completos en la memoria técnica (1.2.1–1.2.4) y en Calculos/Calculo_ICT.xlsx. Simulación CAST60: "
-           "datos preparados en Sesion3/Calculos (el programa no está instalado en este equipo)."])
+           "configuración y equivalencias en Sesion3/CAST60."])
     res = []
     for target, sheets, cov in ((sys.argv[3], s2, tmp / "s2.html"), (sys.argv[4], s3, tmp / "s3.html")):
         svgs = []

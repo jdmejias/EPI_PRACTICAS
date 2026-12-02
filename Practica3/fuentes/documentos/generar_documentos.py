@@ -8,7 +8,6 @@ validacion/resultados_validacion.json. HTML A4 impreso a PDF con Microsoft Edge 
   Auditoria/Matriz_Cumplimiento_Rubricas.pdf
   Defensa/Guia_Defensa_ICT.pdf
   Presupuesto/Presupuesto_y_Mediciones.pdf
-  Sesion3/Calculos/Datos_CAST60.pdf
 
 Uso (desde Practica3): python fuentes/documentos/generar_documentos.py
 """
@@ -129,7 +128,7 @@ b.append(table(["Material oficial (carpeta MaterialEpiProyecto)", "Uso en la aud
     ["Símbolos para tomas · plano 2D unifamiliares 10 PAUs · plano 2D bloque 16 PAUs", "Simbología de tomas y doble registro por pareja de viviendas"],
     ["Proyecto de Instalaciones de Telecomunicaciones para Edificio de Viviendas", "Estructura de memoria y métodos de cálculo (TBA, RTV con FM/DAB)"],
     ["GuiaReferenciaMemoriaICT · RubricaTrabajo · RubricaDefensa", "Formato de la memoria y matriz de cumplimiento"],
-    ["Instrucciones de uso CAST60", "Datos preparados para la simulación (programa no instalado)"],
+    ["Instrucciones de uso CAST60", "Guía de configuración en Sesion3/CAST60 (programa instalado; simulación pendiente de ejecutar)"],
     ["Pendiente_por_revisar.txt", "8 puntos verificados uno a uno (documento aparte)"],
     ["RD 346/2011 (texto del BOE)", "Comprobación de cada criterio normativo citado"],
 ]))
@@ -144,7 +143,7 @@ b.append("<p><b>Incorrecto o incompleto:</b> red RTV de un solo cable, cuando el
          "conectores sin entradas dobles; una caja de segregación de 8 fibras en RS3; símbolos de tomas distintos de los del "
          "profesor; mástil sin datos de viento ni de tierra.</p>")
 b.append("<p><b>Faltaba:</b> la división de entregables por sesión, el desarrollo de la Sesión 3 (descripción de "
-         "elementos y esquemas con registros principales y PAU), las plantillas oficiales cumplimentadas, los datos para CAST60, "
+         "elementos y esquemas con registros principales y PAU), las plantillas oficiales cumplimentadas, la preparación de CAST60, "
          "la matriz de rúbricas y una única versión vigente en el repositorio.</p>")
 b.append("<h2>3. Correcciones realizadas</h2>")
 b.append(table(["Red / sesión", "Corrección", "Referencia"], [
@@ -203,8 +202,9 @@ b.append("<p><b>Revisión visual:</b> se han renderizado e inspeccionado todas l
          "memoria y de estos documentos. Se corrigieron solapes en ICT-05, ICT-06, ICT-07, ICT-10 e ICT-16.</p>")
 b.append("<h2>8. Limitaciones</h2>")
 b.append('<div class="box warn"><ul>'
-         "<li><b>CAST60:</b> el instalador DemoCast60.exe está disponible, pero el programa es gráfico e interactivo y no se ha instalado ni ejecutado. No se ha simulado nada; los datos de entrada y los "
-         "resultados esperados están en <code>Sesion3/Calculos/Datos_CAST60.pdf</code>.</li>"
+         "<li><b>CAST60:</b> la demo v3.4.1.0 está instalada, pero la simulación todavía no se ha ejecutado (el programa es "
+         "gráfico y se maneja a mano). No se presenta ningún resultado de CAST60; la guía con los valores exactos está en "
+         "<code>Sesion3/CAST60/Guia_Configuracion</code>.</li>"
          "<li><b>Catálogo:</b> las pérdidas de cables y elementos pasivos son hipótesis de cálculo coherentes con el material de "
          "la asignatura, no datos de un fabricante concreto.</li>"
          "<li><b>Precios:</b> son orientativos.</li>"
@@ -321,41 +321,6 @@ b.append(table(["Concepto", "Importe"], [[k, eur(v)] for k, v in ch.items()] + [
     ["IVA (21 % PEC)", eur(PEM * 1.19 * 0.21)], ["<b>PRESUPUESTO TOTAL</b>", "<b>%s</b>" % eur(TOTAL)]], num=(1,)))
 to_pdf("presupuesto", page("Presupuesto y mediciones · Proyecto ICT", SUB, "".join(b)),
        ROOT / "Presupuesto" / "Presupuesto_y_Mediciones.pdf")
-
-# =================================================================== 5. DATOS PARA CAST60
-b = ['<div class="box warn"><b>Estado:</b> el instalador de la demo de CAST60 (<code>DemoCast60.exe</code>) está en la carpeta '
-     "local Practica3, pero el programa no está instalado. Su instalación y uso son interactivos: asistente gráfico, «abrir dos "
-     "veces» y edición del esquema. <b>No se ha simulado nada</b> y no se presentan resultados de simulación. Este documento deja "
-     "preparados los datos para hacerlo siguiendo las instrucciones del profesor.</div>",
-     "<h2>Modelo para el programa</h2>",
-     "<p>Según las instrucciones, un grupo de viviendas unifamiliares se introduce como un edificio con dos viviendas por "
-     "planta (un RS por cada dos viviendas) y tantos portales como hileras.</p>",
-     table(["Dato del asistente", "Valor para este proyecto", "Origen"], [
-         ["Nº de portales", "2 (hilera Norte: RS1–RS3; hilera Sur: RS8, RS4–RS7)", "Ramales de ICT-06"],
-         ["Portal con la cabecera", "1 (Norte)", "RITU en ZC1"],
-         ["Nº de plantas por portal", "Norte: 3 · Sur: 5 (una «planta» por RS) · límite del programa: 8", "Instrucciones, punto 5"],
-         ["Metros hasta el primer elemento", "Norte: %s m (RITU–RS1) · Sur: %s m (RITU–RS8)" % (
-             f(d["L_principal"]["RITU-RCD1"] + d["L_principal"]["RCD1-RS1"]), f(d["L_principal"]["RITU-RCD1"] + d["L_principal"]["RCD1-RS8"])),
-          "Instrucciones: 11–13 m como orientación; aquí, medidos"],
-         ["Metros entre plantas (entre RS)", "32 m (37,2 m en RS8–RS4; 22 m en RS6–RS7)", "Instrucciones: 10 m; aquí, medidos"],
-         ["Viviendas por planta", "2 (RS3: V05, V06 + ZC2; RS7: V13; RS8: LC1)", "Asignación de ICT-06"],
-         ["Metros entre RS y RTR", "≈ 16 m (acometida medida; 36 m en ZC2)", "Instrucciones: 5 m; aquí, medidos"],
-         ["Estancias computables / tomas", "6 / 6 (límite del programa: 6 tomas)", "Plantilla de tomas"],
-         ["Metros de toma a PAU", "3,7 – 5,8 m", "Red interior ICT-08/09"],
-         ["Planta baja (local)", "Borrar repartidor y tomas de LC1 y dejar el PAU con cargas de 75 Ω", "Instrucciones, puntos 23 y 24"],
-     ]),
-     "<h2>Resultados que deben obtenerse y compararse</h2>",
-     "<p>Con <i>Cálculos en la red › Comprobar según normas ICT</i> debe aparecer el mensaje de aceptación. Con <i>Atenuaciones "
-     "en tomas para todas las bandas</i> deben anotarse la mejor y la peor toma. Referencia del cálculo propio (hipótesis de "
-     "catálogo): niveles en toma de %s a %s dBµV en TDT y de %s a %s dBµV en SAT, con margen mínimo de %s dB. Si CAST60 "
-     "elige otros derivadores (catálogo Televés), deben trasladarse a ICT-10 y a la memoria."
-     % (f(min(v for r in rtv["filas"] for v in r[5:7])), f(max(v for r in rtv["filas"] for v in r[5:7])),
-        f(min(v for r in rtv["filas"] for v in r[7:9])), f(max(v for r in rtv["filas"] for v in r[7:9])),
-        f(rtv["margen"])) + "</p>",
-     "<p><b>Limitación del modelo:</b> CAST60 trata cada ramal como una bajante. Las subidas a los registros de superficie, "
-     "ZC1 (derivada en el RITU) y la red duplicada deben comprobarse a mano o con el cálculo de la memoria.</p>"]
-to_pdf("cast60", page("Datos preparados para la simulación con CAST60", SUB, "".join(b)),
-       ROOT / "Sesion3" / "Calculos" / "Datos_CAST60.pdf")
 
 # =================================================================== 6. GUÍA DE DEFENSA
 w = rtv["filas"]
@@ -487,8 +452,9 @@ QA = [
     ("¿Por qué arquetas cada 30 m?", "Lo exige el anexo III 5.8 c) para la canalización principal; teníamos tramos de 32 y 37 m."),
     ("¿Por qué un repartidor al final del ramal?", "Porque ya no hay troncal que continuar; pierde menos que un derivador y deja "
      "más margen a las casas más lejanas."),
-    ("¿Has usado CAST60?", "Los datos están preparados según las instrucciones, pero el programa no estaba instalado. Los niveles "
-     "están calculados a mano con hipótesis de catálogo, y se indica qué comparar cuando se simule."),
+    ("¿Has usado CAST60?", "Está instalado y la configuración está preparada según las instrucciones del profesor (un portal por "
+     "ramal, un RS por planta equivalente). Los niveles de la memoria son cálculo propio con hipótesis de catálogo; la "
+     "simulación se compara con ellos en Sesion3/CAST60."),
     ("¿Los valores de pérdidas son reales?", "Son hipótesis típicas de catálogo y, a 2150 MHz, iguales o peores que las del Tema "
      "3. En obra se sustituyen por las del fabricante y el Excel recalcula."),
     ("¿Qué medidas de seguridad tiene la ICT?", "Protecciones eléctricas y tierra en el RITU, mástil a tierra, registros IP55 "

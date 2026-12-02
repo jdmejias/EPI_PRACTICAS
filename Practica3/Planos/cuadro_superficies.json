@@ -1,0 +1,116 @@
+[
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Dormitorio 4 / despacho",
+  "construida_m2": "",
+  "util_m2": "13,06"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Salón-comedor",
+  "construida_m2": "",
+  "util_m2": "22,09"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Vestíbulo-distribuidor",
+  "construida_m2": "",
+  "util_m2": "12,11"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Baño 2",
+  "construida_m2": "",
+  "util_m2": "7,42"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Cocina",
+  "construida_m2": "",
+  "util_m2": "18,11"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Escalera (proyección)",
+  "construida_m2": "",
+  "util_m2": "3,64"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta baja",
+  "elemento": "Total útil de la planta",
+  "construida_m2": "88,00",
+  "util_m2": "76,43"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Dormitorio 2",
+  "construida_m2": "",
+  "util_m2": "13,06"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Dormitorio 1 (principal)",
+  "construida_m2": "",
+  "util_m2": "22,09"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Distribuidor",
+  "construida_m2": "",
+  "util_m2": "12,11"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Baño 1",
+  "construida_m2": "",
+  "util_m2": "7,42"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Dormitorio 3",
+  "construida_m2": "",
+  "util_m2": "18,11"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Escalera (proyección)",
+  "construida_m2": "",
+  "util_m2": "3,64"
+ },
+ {
+  "ambito": "Vivienda tipo · Planta primera",
+  "elemento": "Total útil de la planta",
+  "construida_m2": "88,00",
+  "util_m2": "76,43"
+ },
+ {
+  "ambito": "Local y zonas comunes",
+  "elemento": "LC1 · local comercial (16,00 × 10,00)",
+  "construida_m2": "160,00",
+  "util_m2": "144,76"
+ },
+ {
+  "ambito": "Local y zonas comunes",
+  "elemento": "ZC1 · salón social (12,00 × 8,00)",
+  "construida_m2": "96,00",
+  "util_m2": "84,36"
+ },
+ {
+  "ambito": "Local y zonas comunes",
+  "elemento": "ZC2 · gimnasio (8,00 × 6,00)",
+  "construida_m2": "48,00",
+  "util_m2": "39,96"
+ },
+ {
+  "ambito": "Local y zonas comunes",
+  "elemento": "ZC2 · jardín y caminos exteriores",
+  "construida_m2": "—",
+  "util_m2": "204,00"
+ },
+ {
+  "ambito": "Local y zonas comunes",
+  "elemento": "ZC2 · parcela total (14,00 × 18,00)",
+  "construida_m2": "48,00",
+  "util_m2": "252,00"
+ }
+]
