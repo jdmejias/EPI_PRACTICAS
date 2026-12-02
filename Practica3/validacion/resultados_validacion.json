@@ -1,0 +1,359 @@
+[
+ {
+  "grupo": "RTV",
+  "comprobacion": "Niveles TDT 47-70 dBµV",
+  "resultado": "CUMPLE",
+  "detalle": "51.3 – 60.3",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "RTV",
+  "comprobacion": "Niveles SAT 47-77 dBµV",
+  "resultado": "CUMPLE",
+  "detalle": "50.8 – 73.2",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "RTV",
+  "comprobacion": "Niveles FM 40-70 dBµV",
+  "resultado": "CUMPLE",
+  "detalle": "48.5 – 62.3",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "RTV",
+  "comprobacion": "Niveles DAB 30-70 dBµV",
+  "resultado": "CUMPLE",
+  "detalle": "38.4 – 50.4",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "RTV",
+  "comprobacion": "Cada PAU tiene exactamente una fila 'mejor' y una 'peor' (sin duplicados)",
+  "resultado": "CUMPLE",
+  "detalle": "32 filas, 16 PAU",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "RTV",
+  "comprobacion": "Red duplicada: 2 acometidas por PAU",
+  "resultado": "CUMPLE",
+  "detalle": "32 acometidas RG-6",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "TBA",
+  "comprobacion": "Atenuación 86-860 MHz ≤ 36 dB (árbol-rama)",
+  "resultado": "CUMPLE",
+  "detalle": "34.9 dB",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "TBA",
+  "comprobacion": "Atenuación 5-65 MHz ≤ 29 dB (árbol-rama)",
+  "resultado": "CUMPLE",
+  "detalle": "27.1 dB",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "FO",
+  "comprobacion": "Balance óptico ≤ 1,55 dB",
+  "resultado": "CUMPLE",
+  "detalle": "1.37 dB",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "FO",
+  "comprobacion": "Registro principal: entrada = 2 × salida y módulos suficientes",
+  "resultado": "CUMPLE",
+  "detalle": "salida [48, 8], entrada [48, 48, 8]",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "FO",
+  "comprobacion": "Cajas de segregación de 4 fibras suficientes en cada RS",
+  "resultado": "CUMPLE",
+  "detalle": "{'RS1': 1, 'RS2': 1, 'RS3': 2, 'RS4': 1, 'RS5': 1, 'RS6': 1, 'RS7': 1, 'RS8': 1}",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Cables",
+  "comprobacion": "Pares instalados (52) ≥ necesidad con reserva",
+  "resultado": "CUMPLE",
+  "detalle": "necesidad 40",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Cables",
+  "comprobacion": "Fibras instaladas (52) ≥ necesidad con reserva",
+  "resultado": "CUMPLE",
+  "detalle": "necesidad 44",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Cables",
+  "comprobacion": "Reparto por ramales = plantilla (pares)",
+  "resultado": "CUMPLE",
+  "detalle": "33 = 33",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Cables",
+  "comprobacion": "Reparto por ramales = plantilla (fibras)",
+  "resultado": "CUMPLE",
+  "detalle": "36 = 36",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Canalización",
+  "comprobacion": "Principal: ≤ 30 m entre registros",
+  "resultado": "CUMPLE",
+  "detalle": "máx. 22.0 m",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Canalización",
+  "comprobacion": "Secundaria: ≤ 15 m y ≤ 2 curvas entre registros",
+  "resultado": "CUMPLE",
+  "detalle": "15 trazados",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Tomas",
+  "comprobacion": "Vivienda = plantilla de tomas del profesor (8 CPT, 2 TBA, 6 RTV, 1 conf., 1 FO)",
+  "resultado": "CUMPLE",
+  "detalle": "{'registros_CPT': 8, 'BAT_dobles': 2, 'conectores_RJ45': 10, 'TBA': 2, 'RTV': 6, 'configurable': 1, 'FO': 1, 'total_registros': 18, 'dist_FO_BATdoble_m': 0.4}",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Tomas",
+  "comprobacion": "Al menos 2 BAT dobles (anexo II 3.5.1)",
+  "resultado": "CUMPLE",
+  "detalle": "2",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Tomas",
+  "comprobacion": "Toma FO a ≤ 0,50 m de una BAT doble",
+  "resultado": "CUMPLE",
+  "detalle": "0.40 m",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Tomas",
+  "comprobacion": "Estancias comunes: ≥ 3 registros y ≥ 1 RTV",
+  "resultado": "CUMPLE",
+  "detalle": "{'ZC1': {'RTV': 2, 'CPT': 2, 'TBA': 1}, 'ZC2': {'RTV': 2, 'CPT': 2, 'TBA': 1}}",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Mediciones",
+  "comprobacion": "Registros de toma = 13 × 18 + 10 (EC)",
+  "resultado": "CUMPLE",
+  "detalle": "244",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Mediciones",
+  "comprobacion": "Códigos de partida únicos y correlativos",
+  "resultado": "CUMPLE",
+  "detalle": "63 partidas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Excel",
+  "comprobacion": "Plantilla oficial cumplimentada: Calculo_Cables_FO_CPoCPT_CC_TBA_proyecto.xlsx",
+  "resultado": "CUMPLE",
+  "detalle": "entradas correctas y fórmulas originales conservadas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Excel",
+  "comprobacion": "Plantilla oficial cumplimentada: Calculo_Tomas_CC_RTV_CPT_CC_TBA_FO_proyecto.xlsx",
+  "resultado": "CUMPLE",
+  "detalle": "entradas correctas y fórmulas originales conservadas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Documentos",
+  "comprobacion": "Sesion1/ICT_Sesion1.pdf generado",
+  "resultado": "CUMPLE",
+  "detalle": "6 páginas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "Sin referencias obsoletas en Sesion1/ICT_Sesion1.pdf",
+  "resultado": "CUMPLE",
+  "detalle": "ninguna",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Documentos",
+  "comprobacion": "Sesion2/ICT_Sesion2.pdf generado",
+  "resultado": "CUMPLE",
+  "detalle": "6 páginas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "Sin referencias obsoletas en Sesion2/ICT_Sesion2.pdf",
+  "resultado": "CUMPLE",
+  "detalle": "ninguna",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Documentos",
+  "comprobacion": "Sesion3/ICT_Sesion3.pdf generado",
+  "resultado": "CUMPLE",
+  "detalle": "7 páginas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "Sin referencias obsoletas en Sesion3/ICT_Sesion3.pdf",
+  "resultado": "CUMPLE",
+  "detalle": "ninguna",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Documentos",
+  "comprobacion": "Memoria/Memoria_Tecnica_ICT.pdf generado",
+  "resultado": "CUMPLE",
+  "detalle": "39 páginas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "Sin referencias obsoletas en Memoria/Memoria_Tecnica_ICT.pdf",
+  "resultado": "CUMPLE",
+  "detalle": "ninguna",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "La memoria recoge el valor de margen RTV",
+  "resultado": "CUMPLE",
+  "detalle": "3,8",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "La memoria recoge el valor de atenuación TBA",
+  "resultado": "CUMPLE",
+  "detalle": "34,9",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Coherencia",
+  "comprobacion": "La memoria recoge el valor de balance óptico",
+  "resultado": "CUMPLE",
+  "detalle": "1,37",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Integridad",
+  "comprobacion": "Material del profesor sin modificar",
+  "resultado": "CUMPLE",
+  "detalle": "15 archivos",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/sesion1/generar_planos.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/sesion1/exportar_pdf.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/sesion2/diseno_ict.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/sesion2/generar_sesion2.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/sesion2/generar_xlsx.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/sesion2/generar_memoria.js",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/calculos/rellenar_plantillas.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/documentos/generar_documentos.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/documentos/exportar_memoria_pdf.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "fuentes/documentos/paginas_indices.py",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Scripts",
+  "comprobacion": "generar_todo.ps1",
+  "resultado": "CUMPLE",
+  "detalle": "existe",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Criterio humano",
+  "comprobacion": "Revisión visual de todas las páginas",
+  "resultado": "MANUAL",
+  "detalle": "hecha en esta revisión; ver informe de auditoría",
+  "tipo": "manual"
+ },
+ {
+  "grupo": "Criterio humano",
+  "comprobacion": "Simulación CAST60",
+  "resultado": "MANUAL",
+  "detalle": "no ejecutada: instalador DemoCast60.exe disponible, uso interactivo; datos preparados en Sesion3/Calculos",
+  "tipo": "manual"
+ },
+ {
+  "grupo": "Criterio humano",
+  "comprobacion": "Valores de catálogo y precios",
+  "resultado": "MANUAL",
+  "detalle": "hipótesis de cálculo y precios orientativos",
+  "tipo": "manual"
+ }
+]

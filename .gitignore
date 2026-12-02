@@ -15,3 +15,11 @@ Desktop.ini
 # IDEs
 .vscode/
 .idea/
+
+# Material docente del profesor (uso local; no se publica en el repositorio público)
+MaterialEpiProyecto/
+Practica3/DemoCast60.exe
+
+# Python
+__pycache__/
+*.pyc

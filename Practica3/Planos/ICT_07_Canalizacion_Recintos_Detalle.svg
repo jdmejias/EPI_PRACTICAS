@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="420mm" height="297mm" viewBox="0 0 420 297" version="1.1">
+<title>ICT-07 - Canalización y recintos - detalle</title>
+<rect id="fondo" x="0" y="0" width="420" height="297" fill="#ffffff"/>
+<g id="A-TERRENO" inkscape:groupmode="layer" inkscape:label="A-TERRENO | Terreno del conjunto (Sesión 1)">
+
+<path d="M 35.000,152.000 L 35.000,42.000 L 150.000,42.000 L 150.000,152.000 Z" fill-rule="evenodd" fill="#f3f7ef" stroke="none"/>
+<path d="M 167.000,49.500 L 282.000,49.500 L 282.000,159.500 L 167.000,159.500 Z" fill-rule="evenodd" fill="#f3f7ef" stroke="none"/>
+<path d="M 379.000,49.500 L 379.000,159.500 L 294.000,159.500 L 294.000,49.500 Z" fill-rule="evenodd" fill="#f3f7ef" stroke="none"/>
+
+</g>
+<g id="A-VIALES" inkscape:groupmode="layer" inkscape:label="A-VIALES | Viales (Sesión 1)">
+
+<path d="M 25.000,157.000 L 20.000,157.000 L 20.000,42.000 L 25.000,42.000 Z" fill-rule="evenodd" fill="#c9c9c9" stroke="#777" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 35.000,44.500 L 35.000,42.000 L 150.000,42.000 L 150.000,44.500 Z" fill-rule="evenodd" fill="#c9c9c9" stroke="#777" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 167.000,157.000 L 282.000,157.000 L 282.000,159.500 L 167.000,159.500 Z" fill-rule="evenodd" fill="#c9c9c9" stroke="#777" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 369.000,157.000 L 369.000,159.500 L 294.000,159.500 L 294.000,157.000 Z" fill-rule="evenodd" fill="#c9c9c9" stroke="#777" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-ACERAS-CAMINOS" inkscape:groupmode="layer" inkscape:label="A-ACERAS-CAMINOS | Aceras, caminos y explanadas (Sesión 1)">
+
+<path d="M 35.000,157.000 L 25.000,157.000 L 25.000,42.000 L 35.000,42.000 Z" fill-rule="evenodd" fill="#ececec" stroke="#888" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 35.000,52.000 L 35.000,44.500 L 150.000,44.500 L 150.000,52.000 Z" fill-rule="evenodd" fill="#ececec" stroke="#888" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 35.000,77.000 L 35.000,52.000 L 145.000,52.000 L 145.000,77.000 Z" fill-rule="evenodd" fill="#e6e2da" stroke="#888" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 167.000,159.500 L 162.000,159.500 L 162.000,42.000 L 167.000,42.000 Z" fill-rule="evenodd" fill="#ececec" stroke="#888" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 167.000,157.000 L 167.000,149.500 L 282.000,149.500 L 282.000,157.000 Z" fill-rule="evenodd" fill="#ececec" stroke="#888" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 213.500,149.500 L 213.500,124.500 L 220.500,124.500 L 220.500,149.500 Z" fill-rule="evenodd" fill="#ececec" stroke="#8a8a8a" stroke-width="0.120" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 369.000,149.500 L 369.000,157.000 L 294.000,157.000 L 294.000,149.500 Z" fill-rule="evenodd" fill="#ececec" stroke="#888" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-ZONAS-VERDES" inkscape:groupmode="layer" inkscape:label="A-ZONAS-VERDES | Jardín común de ZC2 y caminos (Sesión 1)">
+
+<path d="M 299.000,149.500 L 299.000,59.500 L 369.000,59.500 L 369.000,149.500 Z" fill-rule="evenodd" fill="#d3e7c5" stroke="#4f7a3a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 330.250,149.500 L 330.250,94.500 L 337.750,94.500 L 337.750,149.500 Z" fill-rule="evenodd" fill="#ececec" stroke="#8a8a8a" stroke-width="0.120" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 304.000,108.250 L 304.000,100.750 L 364.000,100.750 L 364.000,108.250 Z" fill-rule="evenodd" fill="#ececec" stroke="#8a8a8a" stroke-width="0.120" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-PARCELAS" inkscape:groupmode="layer" inkscape:label="A-PARCELAS | Límites de parcela (Sesión 1)">
+
+<path d="M 45.000,142.000 L 45.000,77.000 L 145.000,77.000 L 145.000,142.000 Z" fill-rule="evenodd" fill="none" stroke="#5f6b55" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4" stroke-dasharray="1.5,0.8"/>
+<path d="M 177.000,149.500 L 177.000,59.500 L 277.000,59.500 L 277.000,149.500 Z" fill-rule="evenodd" fill="none" stroke="#5f6b55" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4" stroke-dasharray="1.5,0.8"/>
+<path d="M 299.000,149.500 L 299.000,59.500 L 369.000,59.500 L 369.000,149.500 Z" fill-rule="evenodd" fill="none" stroke="#5f6b55" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4" stroke-dasharray="1.5,0.8"/>
+
+</g>
+<g id="A-EDIF-VIVIENDAS" inkscape:groupmode="layer" inkscape:label="A-EDIF-VIVIENDAS | Viviendas (contexto) (Sesión 1)">
+
+
+</g>
+<g id="A-EDIF-LOCAL" inkscape:groupmode="layer" inkscape:label="A-EDIF-LOCAL | Local comercial LC1 (interior vacío) (Sesión 1)">
+
+<path d="M 50.000,127.000 L 50.000,77.000 L 130.000,77.000 L 130.000,127.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="none"/>
+
+</g>
+<g id="A-EDIF-ZONAS-COMUNES" inkscape:groupmode="layer" inkscape:label="A-EDIF-ZONAS-COMUNES | Edificios comunes: ZC1 salón social y gimnasio ZC2 (Sesión 1)">
+
+<path d="M 187.000,124.500 L 187.000,84.500 L 247.000,84.500 L 247.000,124.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="none"/>
+<path d="M 314.000,94.500 L 314.000,64.500 L 354.000,64.500 L 354.000,94.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="none"/>
+
+</g>
+<g id="A-MUROS" inkscape:groupmode="layer" inkscape:label="A-MUROS | Muros exteriores 0,30 m (Sesión 1)">
+
+<path d="M 51.500,117.000 L 51.500,125.500 L 128.500,125.500 L 128.500,78.500 L 125.000,78.500 L 125.000,77.000 L 130.000,77.000 L 130.000,127.000 L 50.000,127.000 L 50.000,117.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 55.000,77.000 L 55.000,78.500 L 51.500,78.500 L 51.500,87.000 L 50.000,87.000 L 50.000,77.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 85.500,78.500 L 82.000,78.500 L 82.000,77.000 L 85.500,77.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 98.000,78.500 L 94.500,78.500 L 94.500,77.000 L 98.000,77.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 188.500,114.500 L 188.500,123.000 L 192.000,123.000 L 192.000,124.500 L 187.000,124.500 L 187.000,114.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 197.000,84.500 L 197.000,86.000 L 188.500,86.000 L 188.500,94.500 L 187.000,94.500 L 187.000,84.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 247.000,94.500 L 245.500,94.500 L 245.500,86.000 L 237.000,86.000 L 237.000,84.500 L 247.000,84.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 242.000,124.500 L 242.000,123.000 L 245.500,123.000 L 245.500,114.500 L 247.000,114.500 L 247.000,124.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 221.500,123.000 L 227.000,123.000 L 227.000,124.500 L 221.500,124.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 207.000,123.000 L 212.500,123.000 L 212.500,124.500 L 207.000,124.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 315.500,87.000 L 315.500,93.000 L 322.000,93.000 L 322.000,94.500 L 314.000,94.500 L 314.000,87.000 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 321.500,64.500 L 321.500,66.000 L 315.500,66.000 L 315.500,72.000 L 314.000,72.000 L 314.000,64.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 354.000,72.000 L 352.500,72.000 L 352.500,66.000 L 346.500,66.000 L 346.500,64.500 L 354.000,64.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 348.000,94.500 L 348.000,93.000 L 352.500,93.000 L 352.500,87.000 L 354.000,87.000 L 354.000,94.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 338.500,93.000 L 340.000,93.000 L 340.000,94.500 L 338.500,94.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 328.000,93.000 L 329.500,93.000 L 329.500,94.500 L 328.000,94.500 Z" fill-rule="evenodd" fill="#b0b0b0" stroke="#3c3c3c" stroke-width="0.250" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-VENTANAS" inkscape:groupmode="layer" inkscape:label="A-VENTANAS | Ventanas / escaparates (Sesión 1)">
+
+<path d="M 55.000,78.500 L 55.000,77.000 L 82.000,77.000 L 82.000,78.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 55.000,77.870 L 82.000,77.870" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 55.000,77.630 L 82.000,77.630" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 98.000,78.500 L 98.000,77.000 L 125.000,77.000 L 125.000,78.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 98.000,77.870 L 125.000,77.870" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 98.000,77.630 L 125.000,77.630" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 50.000,117.000 L 50.000,87.000 L 51.500,87.000 L 51.500,117.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 50.630,117.000 L 50.630,87.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 50.870,117.000 L 50.870,87.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 192.000,124.500 L 192.000,123.000 L 207.000,123.000 L 207.000,124.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 192.000,123.870 L 207.000,123.870" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 192.000,123.630 L 207.000,123.630" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 227.000,124.500 L 227.000,123.000 L 242.000,123.000 L 242.000,124.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 227.000,123.870 L 242.000,123.870" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 227.000,123.630 L 242.000,123.630" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 197.000,86.000 L 197.000,84.500 L 237.000,84.500 L 237.000,86.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 197.000,85.370 L 237.000,85.370" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 197.000,85.130 L 237.000,85.130" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 187.000,114.500 L 187.000,94.500 L 188.500,94.500 L 188.500,114.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 187.630,114.500 L 187.630,94.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 187.870,114.500 L 187.870,94.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 245.500,114.500 L 245.500,94.500 L 247.000,94.500 L 247.000,114.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 246.130,114.500 L 246.130,94.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 246.370,114.500 L 246.370,94.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 322.000,94.500 L 322.000,93.000 L 328.000,93.000 L 328.000,94.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 322.000,93.870 L 328.000,93.870" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 322.000,93.630 L 328.000,93.630" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 340.000,94.500 L 340.000,93.000 L 348.000,93.000 L 348.000,94.500 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 340.000,93.870 L 348.000,93.870" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 340.000,93.630 L 348.000,93.630" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 321.500,66.000 L 321.500,64.500 L 346.500,64.500 L 346.500,66.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 321.500,65.370 L 346.500,65.370" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 321.500,65.130 L 346.500,65.130" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 314.000,87.000 L 314.000,72.000 L 315.500,72.000 L 315.500,87.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 314.630,87.000 L 314.630,72.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 314.870,87.000 L 314.870,72.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 352.500,87.000 L 352.500,72.000 L 354.000,72.000 L 354.000,87.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.180" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 353.130,87.000 L 353.130,72.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 353.370,87.000 L 353.370,72.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-PUERTAS" inkscape:groupmode="layer" inkscape:label="A-PUERTAS | Puertas de acceso (Sesión 1)">
+
+<path d="M 85.500,78.500 L 90.000,78.500" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 85.500,77.000 L 90.000,77.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 85.500,77.000 L 85.500,72.500 L 85.725,72.500 L 85.725,77.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 90.000,77.000 A 4.500 4.500 0 0 1 85.500,72.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 90.000,78.500 L 94.500,78.500" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 90.000,77.000 L 94.500,77.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 94.275,77.000 L 94.275,72.500 L 94.500,72.500 L 94.500,77.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 94.500,72.500 A 4.500 4.500 0 0 1 90.000,77.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 212.500,124.500 L 217.000,124.500" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 212.500,123.000 L 217.000,123.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 212.500,129.000 L 212.500,124.500 L 212.725,124.500 L 212.725,129.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 212.500,129.000 A 4.500 4.500 0 0 1 217.000,124.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 217.000,124.500 L 221.500,124.500" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 217.000,123.000 L 221.500,123.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 221.275,129.000 L 221.275,124.500 L 221.500,124.500 L 221.500,129.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 217.000,124.500 A 4.500 4.500 0 0 1 221.500,129.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 329.500,94.500 L 334.000,94.500" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 329.500,93.000 L 334.000,93.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 329.500,99.000 L 329.500,94.500 L 329.725,94.500 L 329.725,99.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 329.500,99.000 A 4.500 4.500 0 0 1 334.000,94.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 334.000,94.500 L 338.500,94.500" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 334.000,93.000 L 338.500,93.000" fill="none" stroke="#808080" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 338.275,99.000 L 338.275,94.500 L 338.500,94.500 L 338.500,99.000 Z" fill-rule="evenodd" fill="#ffffff" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 334.000,94.500 A 4.500 4.500 0 0 1 338.500,99.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+
+</g>
+<g id="A-LIMITE" inkscape:groupmode="layer" inkscape:label="A-LIMITE | Límite del complejo (Sesión 1)">
+
+<path d="M 35.000,77.000 L 35.000,152.000 L 150.000,152.000" fill="none" stroke="#a01818" stroke-width="0.500" stroke-linejoin="miter" stroke-miterlimit="4" stroke-dasharray="4,1,0.8,1"/>
+<path d="M 282.000,49.500 L 167.000,49.500 L 167.000,149.500" fill="none" stroke="#a01818" stroke-width="0.500" stroke-linejoin="miter" stroke-miterlimit="4" stroke-dasharray="4,1,0.8,1"/>
+<path d="M 379.000,159.500 L 379.000,49.500 L 294.000,49.500" fill="none" stroke="#a01818" stroke-width="0.500" stroke-linejoin="miter" stroke-miterlimit="4" stroke-dasharray="4,1,0.8,1"/>
+
+</g>
+<g id="A-COTAS" inkscape:groupmode="layer" inkscape:label="A-COTAS | Cotas (Sesión 1)">
+
+<path d="M 50.000,128.000 L 50.000,132.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 130.000,128.000 L 130.000,132.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 48.500,131.000 L 131.500,131.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 48.900,132.100 L 51.100,129.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 128.900,132.100 L 131.100,129.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="90.000" y="129.300" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16,00</text>
+<path d="M 131.000,127.000 L 139.500,127.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 131.000,77.000 L 139.500,77.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 138.000,128.500 L 138.000,75.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 136.900,128.100 L 139.100,125.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 136.900,78.100 L 139.100,75.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="136.300" y="102.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 136.300 102.000)">10,00</text>
+<path d="M 187.000,83.500 L 187.000,76.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 247.000,83.500 L 247.000,76.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 185.500,78.000 L 248.500,78.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 185.900,79.100 L 188.100,76.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 245.900,79.100 L 248.100,76.900" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="217.000" y="76.300" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">12,00</text>
+<path d="M 248.000,124.500 L 255.000,124.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 248.000,84.500 L 255.000,84.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 253.500,126.000 L 253.500,83.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 252.400,125.600 L 254.600,123.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 252.400,85.600 L 254.600,83.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="251.800" y="104.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 251.800 104.500)">8,00</text>
+<path d="M 299.000,58.500 L 299.000,52.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 369.000,58.500 L 369.000,52.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 297.500,53.500 L 370.500,53.500" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 297.900,54.600 L 300.100,52.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 367.900,54.600 L 370.100,52.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="334.000" y="51.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">14,00</text>
+<path d="M 370.000,149.500 L 378.500,149.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 370.000,59.500 L 378.500,59.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 377.000,151.000 L 377.000,58.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 375.900,150.600 L 378.100,148.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 375.900,60.600 L 378.100,58.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="375.300" y="104.500" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 375.300 104.500)">18,00</text>
+<path d="M 314.000,63.500 L 314.000,56.250" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 354.000,63.500 L 354.000,56.250" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 312.500,57.750 L 355.500,57.750" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 312.900,58.850 L 315.100,56.650" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 352.900,58.850 L 355.100,56.650" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="334.000" y="56.050" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">8,00</text>
+<path d="M 355.000,94.500 L 363.500,94.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 355.000,64.500 L 363.500,64.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 362.000,96.000 L 362.000,63.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 360.900,95.600 L 363.100,93.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 360.900,65.600 L 363.100,63.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="360.300" y="79.500" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 360.300 79.500)">6,00</text>
+<path d="M 313.000,149.500 L 305.500,149.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 313.000,94.500 L 305.500,94.500" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 307.000,151.000 L 307.000,93.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 305.900,150.600 L 308.100,148.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 305.900,95.600 L 308.100,93.400" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="305.300" y="122.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 305.300 122.000)">11,00</text>
+
+</g>
+<g id="A-TEXTOS" inkscape:groupmode="layer" inkscape:label="A-TEXTOS | Rótulos (Sesión 1)">
+
+<text x="90.000" y="135.000" font-family="Arial, Helvetica, sans-serif" font-size="3.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Local comercial LC1</text>
+<text x="90.000" y="138.500" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">interior en blanco (sin distribuir)</text>
+<text x="90.000" y="57.500" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444">Explanada de acceso (pavimentada)</text>
+<text x="90.000" y="68.250" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">Acceso principal</text>
+<text x="68.500" y="72.000" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444">escaparate</text>
+<text x="111.500" y="72.000" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444">escaparate</text>
+<text x="30.000" y="107.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444" transform="rotate(-90.00 30.000 107.000)">Acera pública</text>
+<path d="M 30.000,64.500 L 43.000,64.500" fill="none" stroke="#000" stroke-width="0.300" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 40.281,63.232 L 43.000,64.500 L 40.281,65.768 Z" fill-rule="evenodd" fill="#000" stroke="#000" stroke-width="0.100" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="85.000" y="47.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444">Acera del vial interior</text>
+<text x="141.500" y="92.000" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#333" transform="rotate(-90.00 141.500 92.000)">S. const. 160,00 m²</text>
+<text x="217.000" y="101.245" font-family="Arial, Helvetica, sans-serif" font-size="3.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">ZC1 · Salón social comunitario</text>
+<text x="217.000" y="104.815" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Reuniones, celebraciones y actividades vecinales</text>
+<text x="217.000" y="107.755" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Espacio diáfano · S. const. 96,00 m² · útil 84,36 m²</text>
+<text x="217.000" y="137.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">Acceso</text>
+<text x="217.000" y="153.250" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444">Acera del vial interior</text>
+<text x="264.500" y="69.500" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444" transform="rotate(-90.00 264.500 69.500)">Parcela ZC1 · 20,00 × 18,00 m</text>
+<text x="334.000" y="75.770" font-family="Arial, Helvetica, sans-serif" font-size="2.40" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Gimnasio comunitario</text>
+<text x="334.000" y="78.710" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">sala diáfana</text>
+<text x="334.000" y="81.230" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">48,00 m² const. · 39,96 m² útil</text>
+<text x="309.000" y="128.240" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">Jardín</text>
+<text x="309.000" y="130.760" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">exterior</text>
+<text x="350.500" y="128.240" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">Jardín</text>
+<text x="350.500" y="130.760" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">exterior</text>
+<text x="306.500" y="79.500" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.91" stroke-linejoin="round" paint-order="stroke">ZC2</text>
+<text x="334.000" y="153.250" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444">Acera del vial interior</text>
+<text x="334.000" y="97.500" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">Acceso</text>
+
+</g>
+<g id="ICT-CANAL-EXTERNA" inkscape:groupmode="layer" inkscape:label="ICT-CANAL-EXTERNA | Canalización externa y de enlace (4 tubos ø63)">
+<path d="M 164.000,77.000 L 167.000,77.000 L 181.000,77.000 L 190.000,77.000 L 190.000,86.000" fill="none" stroke="#3c3c3c" stroke-width="0.960" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,0.8"/>
+</g>
+<g id="ICT-CANAL-PRINCIPAL" inkscape:groupmode="layer" inkscape:label="ICT-CANAL-PRINCIPAL | Canalización principal - red de distribución (6 tubos ø50)">
+<path d="M 49.000,42.000 L 49.000,48.250" fill="none" stroke="#d62828" stroke-width="1.200" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 49.000,48.250 L 150.000,48.250" fill="none" stroke="#d62828" stroke-width="1.200" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 192.250,88.500 L 192.250,90.500 L 181.000,90.500 L 181.000,153.250" fill="none" stroke="#d62828" stroke-width="1.200" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 181.000,153.250 L 282.000,153.250" fill="none" stroke="#d62828" stroke-width="1.200" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 181.000,153.250 L 181.000,159.500" fill="none" stroke="#d62828" stroke-width="1.200" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-CANAL-SECUNDARIA" inkscape:groupmode="layer" inkscape:label="ICT-CANAL-SECUNDARIA | Canalización secundaria - red de dispersión (4 tubos ø25)">
+<path d="M 49.000,52.750 L 53.000,52.750 L 53.000,78.700" fill="none" stroke="#d9a400" stroke-width="0.800" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 190.000,86.000 L 189.250,86.000 L 189.250,119.250 L 188.700,119.250" fill="none" stroke="#d9a400" stroke-width="0.800" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 294.000,150.750 L 318.250,150.750 L 318.250,94.500 L 318.250,92.700" fill="none" stroke="#d9a400" stroke-width="0.800" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-RECINTOS" inkscape:groupmode="layer" inkscape:label="ICT-RECINTOS | RITU y captación">
+<rect x="188.500" y="86.000" width="7.500" height="2.500" fill="#9cc3e6" stroke="#000" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.000" cy="91.500" r="1.300" fill="#fff" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 199.000,90.500 L 201.000,92.500" fill="none" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 199.000,92.500 L 201.000,90.500" fill="none" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 200.000,90.200 L 200.000,87.900 L 198.600,86.900" fill="none" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 200.000,87.900 L 201.400,86.900" fill="none" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-REGISTROS" inkscape:groupmode="layer" inkscape:label="ICT-REGISTROS | Arqueta de entrada, registro de enlace, RCD y registros secundarios">
+<path d="M 49.000,48.250 L 49.000,52.750" fill="none" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="47.895" y="47.145" width="2.210" height="2.210" fill="#ffffff" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="47.505" y="51.944" width="2.990" height="1.612" fill="#c8e6c9" stroke="#1b5e20" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="141.090" y="47.340" width="1.820" height="1.820" fill="#eeeeee" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="162.700" y="75.700" width="2.600" height="2.600" fill="#e6e6e6" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="179.700" y="75.700" width="2.600" height="2.600" fill="#e6e6e6" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="179.700" y="151.950" width="2.600" height="2.600" fill="#e6e6e6" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="273.090" y="152.340" width="1.820" height="1.820" fill="#eeeeee" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="317.500" y="150.000" width="1.500" height="1.500" fill="#ffffff" stroke="#8a6a00" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-RTR" inkscape:groupmode="layer" inkscape:label="ICT-RTR | Registros de terminación de red">
+<rect x="51.800" y="77.900" width="2.400" height="1.600" fill="#f4978e" stroke="#7a1f14" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="187.500" y="118.450" width="2.400" height="1.600" fill="#f4978e" stroke="#7a1f14" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="317.050" y="91.900" width="2.400" height="1.600" fill="#f4978e" stroke="#7a1f14" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="ICT-TEXTOS" inkscape:groupmode="layer" inkscape:label="ICT-TEXTOS | Rótulos ICT">
+<text x="46.600" y="52.750" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">RS8</text>
+<text x="55.000" y="81.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.66" stroke-linejoin="round" paint-order="stroke">RTR LC1 · PAU de todos los servicios</text>
+<text x="55.000" y="84.100" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">local sin distribuir: sin registros de toma</text>
+<text x="54.600" y="64.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#8a6a00" stroke="#ffffff" stroke-width="0.66" stroke-linejoin="round" paint-order="stroke">4×ø25</text>
+<text x="105.000" y="51.050" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#d62828" stroke="#ffffff" stroke-width="0.66" stroke-linejoin="round" paint-order="stroke">6×ø50 → AI4 → RS4</text>
+<text x="51.000" y="44.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#d62828" stroke="#ffffff" stroke-width="0.66" stroke-linejoin="round" paint-order="stroke">↑ RCD1</text>
+<text x="142.000" y="50.850" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">AI4</text>
+<text x="183.400" y="153.250" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">RCD1</text>
+<text x="164.000" y="74.200" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">AE</text>
+<text x="181.000" y="74.400" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">RE</text>
+<text x="192.250" y="82.250" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">RITU</text>
+<text x="192.250" y="84.350" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">2000×1500×500</text>
+<text x="203.000" y="91.500" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">Mástil RTV en cubierta</text>
+<text x="203.000" y="94.100" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">2×ø40 (enlace superior)</text>
+<text x="174.000" y="74.400" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#3c3c3c" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">4×ø63</text>
+<text x="179.200" y="119.500" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#d62828" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">6×ø50</text>
+<text x="227.000" y="150.650" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#d62828" stroke="#ffffff" stroke-width="0.66" stroke-linejoin="round" paint-order="stroke">6×ø50 → AI1 → RS1</text>
+<text x="274.000" y="155.850" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#444" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">AI1</text>
+<text x="183.000" y="157.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#d62828" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">↓ RS8</text>
+<text x="186.700" y="116.850" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.70" stroke-linejoin="round" paint-order="stroke">RTR ZC1</text>
+<text x="190.850" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#8a6a00" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke">4×ø25</text>
+<text x="220.000" y="113.500" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">2 RTV · 2 RJ45 · 1 TBA (ø20 en estrella)</text>
+<text x="300.500" y="98.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.66" stroke-linejoin="round" paint-order="stroke">RTR ZC2</text>
+<text x="300.500" y="102.000" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#7a1f14" stroke="#ffffff" stroke-width="0.56" stroke-linejoin="round" paint-order="stroke">interior 500×600×80</text>
+<text x="316.650" y="132.000" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#8a6a00" stroke="#ffffff" stroke-width="0.63" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90.00 316.650 132.000)">4×ø25 desde RS3</text>
+<text x="319.850" y="149.050" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#8a6a00" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RP-ZC2b</text>
+<text x="334.000" y="71.500" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#333" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">2 RTV · 2 RJ45 · 1 TBA</text>
+</g>
+<g id="ICT-TOMAS-EC" inkscape:groupmode="layer" inkscape:label="ICT-TOMAS-EC | Red interior de estancias comunes: tubos ø20 y registros de toma (Rev. 1)">
+<path d="M 188.700,119.250 L 189.500,119.250 L 189.500,121.500 L 197.000,121.500 L 197.000,122.700" fill="none" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 188.700,119.250 L 189.750,119.250 L 189.750,121.250 L 200.000,121.250 L 200.000,122.700" fill="none" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 188.700,119.250 L 190.000,119.250 L 190.000,121.000 L 203.000,121.000 L 203.000,122.700" fill="none" stroke="#548235" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 188.700,119.250 L 190.250,119.250 L 190.250,120.500 L 244.000,120.500 L 244.000,118.500 L 245.200,118.500" fill="none" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 188.700,119.250 L 190.500,119.250 L 190.500,120.250 L 243.750,120.250 L 243.750,116.000 L 245.200,116.000" fill="none" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="195.750" y="121.450" width="2.500" height="2.500" rx="0.38" fill="#f4b6b6" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="196.450" cy="122.700" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="197.550" cy="122.700" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="198.750" y="121.450" width="2.500" height="2.500" rx="0.38" fill="#9dc3e6" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 199.500,122.150 L 200.500,122.150 L 200.500,122.900 L 200.200,122.900 L 200.200,123.300 L 199.800,123.300 L 199.800,122.900 L 199.500,122.900 Z" fill="#ffffff" stroke="#2f5597" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="201.750" y="121.450" width="2.500" height="2.500" rx="0.38" fill="#c5e0b4" stroke="#548235" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="203.000" cy="122.700" r="0.675" fill="#ffffff" stroke="#548235" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="203.000" cy="122.700" r="0.200" fill="#548235" stroke="#548235" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="243.950" y="117.250" width="2.500" height="2.500" rx="0.38" fill="#f4b6b6" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="244.650" cy="118.500" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="245.750" cy="118.500" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="243.950" y="114.750" width="2.500" height="2.500" rx="0.38" fill="#9dc3e6" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 244.700,115.450 L 245.700,115.450 L 245.700,116.200 L 245.400,116.200 L 245.400,116.600 L 245.000,116.600 L 245.000,116.200 L 244.700,116.200 Z" fill="#ffffff" stroke="#2f5597" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 318.250,92.700 L 318.250,91.500 L 317.000,91.500 L 317.000,67.500 L 324.000,67.500 L 324.000,66.300" fill="none" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 318.250,92.700 L 318.000,91.400 L 317.250,91.400 L 317.250,67.750 L 327.000,67.750 L 327.000,66.300" fill="none" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 318.250,92.700 L 317.750,91.300 L 317.500,91.300 L 317.500,68.000 L 341.000,68.000 L 341.000,66.300" fill="none" stroke="#548235" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 318.250,92.700 L 317.750,91.200 L 317.750,68.250 L 344.000,68.250 L 344.000,66.300" fill="none" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 318.250,92.700 L 318.250,91.000 L 316.750,91.000 L 316.750,89.500 L 315.800,89.500" fill="none" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="322.750" y="65.050" width="2.500" height="2.500" rx="0.38" fill="#f4b6b6" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="323.450" cy="66.300" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="324.550" cy="66.300" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="325.750" y="65.050" width="2.500" height="2.500" rx="0.38" fill="#9dc3e6" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 326.500,65.750 L 327.500,65.750 L 327.500,66.500 L 327.200,66.500 L 327.200,66.900 L 326.800,66.900 L 326.800,66.500 L 326.500,66.500 Z" fill="#ffffff" stroke="#2f5597" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="339.750" y="65.050" width="2.500" height="2.500" rx="0.38" fill="#c5e0b4" stroke="#548235" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="341.000" cy="66.300" r="0.675" fill="#ffffff" stroke="#548235" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="341.000" cy="66.300" r="0.200" fill="#548235" stroke="#548235" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="342.750" y="65.050" width="2.500" height="2.500" rx="0.38" fill="#f4b6b6" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="343.450" cy="66.300" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="344.550" cy="66.300" r="0.400" fill="#ffffff" stroke="#c0392b" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="314.550" y="88.250" width="2.500" height="2.500" rx="0.38" fill="#9dc3e6" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 315.300,88.950 L 316.300,88.950 L 316.300,89.700 L 316.000,89.700 L 316.000,90.100 L 315.600,90.100 L 315.600,89.700 L 315.300,89.700 Z" fill="#ffffff" stroke="#2f5597" stroke-width="0.225" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="P-MARCO" inkscape:groupmode="layer" inkscape:label="P-MARCO | Marco y cajetín">
+<rect x="10.000" y="10.000" width="400.000" height="277.000" fill="none" stroke="#000" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="285.000" y="235.000" width="125.000" height="52.000" fill="#ffffff" stroke="#000" stroke-width="0.500" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,244.000 L 410.000,244.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,251.000 L 410.000,251.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,259.000 L 410.000,259.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,270.000 L 410.000,270.000" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285.000,278.500 L 410.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="347.500" y="239.500" font-family="Arial, Helvetica, sans-serif" font-size="3.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">UNIVERSIDAD DE HUELVA · E.T.S. de Ingeniería</text>
+<text x="347.500" y="247.500" font-family="Arial, Helvetica, sans-serif" font-size="2.40" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Diseño de Infraestructura Común de Telecomunicaciones</text>
+<text x="347.500" y="255.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Proyecto ICT · Conjunto residencial de 13 viviendas unifamiliares</text>
+<text x="347.500" y="264.500" font-family="Arial, Helvetica, sans-serif" font-size="3.40" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Canalización y recintos · Detalle LC1, ZC1, ZC2</text>
+<text x="288.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Plano: ICT-07</text>
+<text x="335.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Escala: 1:200</text>
+<text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 7/16</text>
+<path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesión 2 · Canalización y red interior · Rev. 2</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">02/12/2026</text>
+</g>
+<g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Títulos, cuadros y notas">
+<rect x="20.000" y="42.000" width="130.000" height="115.000" fill="none" stroke="#555" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20.000" y="37.000" font-family="Arial, Helvetica, sans-serif" font-size="2.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">A · LC1 · RS8 y RTR (sin red interior)</text>
+<text x="150.000" y="37.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">E 1:200</text>
+<rect x="162.000" y="42.000" width="120.000" height="117.500" fill="none" stroke="#555" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="162.000" y="37.000" font-family="Arial, Helvetica, sans-serif" font-size="2.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">B · ZC1 SALÓN · AE, RE, RITU, RCD1 y tomas</text>
+<text x="282.000" y="37.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">E 1:200</text>
+<rect x="294.000" y="42.000" width="92.500" height="117.500" fill="none" stroke="#555" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="294.000" y="37.000" font-family="Arial, Helvetica, sans-serif" font-size="2.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">C · ZC2 GIMNASIO · RTR interior y tomas</text>
+<text x="386.500" y="37.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">E 1:200</text>
+<text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">CANALIZACIÓN Y RECINTOS · DETALLE DE LC1, ZC1 Y ZC2</text>
+<text x="20.000" y="26.000" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Detalle a E 1:200 sobre ICT-05 (Sesión 1). Misma geometría y trazado que ICT-06. Incluye la red interior de las estancias comunes.</text>
+<text x="20.000" y="172.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">CUADRO DE RECINTOS Y REGISTROS</text>
+<rect x="20.000" y="176.000" width="165.000" height="4.200" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Elemento</text>
+<text x="43.200" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Descripción</text>
+<text x="106.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Dim. (mm)</text>
+<text x="130.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Ud.</text>
+<text x="141.200" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Ubicación</text>
+<path d="M 42.000,176.000 L 42.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,176.000 L 92.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,176.000 L 120.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,176.000 L 140.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="180.200" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">AE</text>
+<text x="43.200" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Arqueta de entrada</text>
+<text x="106.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">400×400×600</text>
+<text x="130.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="141.200" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Acera vial público</text>
+<path d="M 42.000,180.200 L 42.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,180.200 L 92.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,180.200 L 120.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,180.200 L 140.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="184.400" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RE</text>
+<text x="43.200" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro de enlace (arqueta)</text>
+<text x="106.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">400×400×600</text>
+<text x="130.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="141.200" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Parcela ZC1</text>
+<path d="M 42.000,184.400 L 42.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,184.400 L 92.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,184.400 L 120.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,184.400 L 140.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="188.600" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RITU</text>
+<text x="43.200" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Recinto único (armario)</text>
+<text x="106.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2000×1500×500</text>
+<text x="130.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="141.200" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Interior ZC1, muro norte</text>
+<path d="M 42.000,188.600 L 42.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,188.600 L 92.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,188.600 L 120.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,188.600 L 140.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="192.800" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RCD1</text>
+<text x="43.200" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Arqueta de cambio de dirección</text>
+<text x="106.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">400×400×600</text>
+<text x="130.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="141.200" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Acera norte</text>
+<path d="M 42.000,192.800 L 42.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,192.800 L 92.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,192.800 L 120.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,192.800 L 140.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="197.000" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS (inferior)</text>
+<text x="43.200" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Arqueta enterrada del RS</text>
+<text x="106.000" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">400×400×600</text>
+<text x="130.000" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">8</text>
+<text x="141.200" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Bajo las aceras</text>
+<path d="M 42.000,197.000 L 42.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,197.000 L 92.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,197.000 L 120.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,197.000 L 140.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="201.200" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS (superior)</text>
+<text x="43.200" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro de superficie IP55 IK10</text>
+<text x="106.000" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">450×450×150</text>
+<text x="130.000" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">8</text>
+<text x="141.200" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Murete en medianería</text>
+<path d="M 42.000,201.200 L 42.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,201.200 L 92.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,201.200 L 120.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,201.200 L 140.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="205.400" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">AI1–AI6</text>
+<text x="43.200" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Arqueta intermedia (≤ 30 m)</text>
+<text x="106.000" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">400×400×600</text>
+<text x="130.000" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">6</text>
+<text x="141.200" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Aceras</text>
+<path d="M 42.000,205.400 L 42.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,205.400 L 92.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,205.400 L 120.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,205.400 L 140.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="209.600" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="211.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RP</text>
+<text x="43.200" y="211.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro de paso de la secundaria</text>
+<text x="106.000" y="211.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">360×360×120 / arq.</text>
+<text x="130.000" y="211.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">13 + 2</text>
+<text x="141.200" y="211.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Fachadas / tramo ZC2</text>
+<path d="M 42.000,209.600 L 42.000,213.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,209.600 L 92.000,213.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,209.600 L 120.000,213.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,209.600 L 140.000,213.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="213.800" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="215.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RTR</text>
+<text x="43.200" y="215.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro de terminación de red</text>
+<text x="106.000" y="215.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">500×600×80</text>
+<text x="130.000" y="215.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16</text>
+<text x="141.200" y="215.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Viv., LC1, ZC1, ZC2 (interior)</text>
+<path d="M 42.000,213.800 L 42.000,218.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,213.800 L 92.000,218.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,213.800 L 120.000,218.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,213.800 L 140.000,218.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20.000" y="218.000" width="165.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="31.000" y="220.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RT</text>
+<text x="43.200" y="220.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro de toma</text>
+<text x="106.000" y="220.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">64×64×42</text>
+<text x="130.000" y="220.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18/viv. · 5/EC</text>
+<text x="141.200" y="220.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Estancias (ICT-08/09)</text>
+<path d="M 42.000,218.000 L 42.000,222.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92.000,218.000 L 92.000,222.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 120.000,218.000 L 120.000,222.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140.000,218.000 L 140.000,222.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190.000" y="172.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">CUADRO DE CANALIZACIONES</text>
+<rect x="190.000" y="176.000" width="96.000" height="4.200" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Tramo</text>
+<text x="214.200" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Recorrido</text>
+<text x="257.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Tubos</text>
+<text x="277.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Long. (m)</text>
+<path d="M 213.000,176.000 L 213.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,176.000 L 246.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,176.000 L 268.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="180.200" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Externa</text>
+<text x="214.200" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">AE → límite</text>
+<text x="257.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">4 × ø63</text>
+<text x="277.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">0,6</text>
+<path d="M 213.000,180.200 L 213.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,180.200 L 246.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,180.200 L 268.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="184.400" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Enlace inferior</text>
+<text x="214.200" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Límite → RE → RITU</text>
+<text x="257.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">4 × ø63</text>
+<text x="277.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">6,4</text>
+<path d="M 213.000,184.400 L 213.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,184.400 L 246.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,184.400 L 268.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="188.600" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Enlace superior</text>
+<text x="214.200" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Mástil → RITU</text>
+<text x="257.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 × ø40</text>
+<text x="277.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">4,5</text>
+<path d="M 213.000,188.600 L 213.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,188.600 L 246.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,188.600 L 268.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="192.800" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Principal</text>
+<text x="214.200" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RITU → RCD1 → RS</text>
+<text x="257.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">6 × ø50</text>
+<text x="277.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">248,1</text>
+<path d="M 213.000,192.800 L 213.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,192.800 L 246.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,192.800 L 268.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="197.000" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Conexión RS</text>
+<text x="214.200" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Arqueta → registro sup.</text>
+<text x="257.000" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">4 × ø50</text>
+<text x="277.000" y="199.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16,0</text>
+<path d="M 213.000,197.000 L 213.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,197.000 L 246.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,197.000 L 268.000,201.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="201.200" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Secundaria</text>
+<text x="214.200" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registro sup. → RTR</text>
+<text x="257.000" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">4 × ø25</text>
+<text x="277.000" y="203.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">224,7</text>
+<path d="M 213.000,201.200 L 213.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,201.200 L 246.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,201.200 L 268.000,205.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.000" y="205.400" width="96.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="191.200" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Interior usuario</text>
+<text x="214.200" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTR → RT (estrella)</text>
+<text x="257.000" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1 × ø20 por RT</text>
+<text x="277.000" y="207.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">87,9 / viv.</text>
+<path d="M 213.000,205.400 L 213.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 246.000,205.400 L 246.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 268.000,205.400 L 268.000,209.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="296.000" y="172.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">REGISTROS DE TOMA POR USUARIO</text>
+<rect x="296.000" y="176.000" width="102.000" height="4.200" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.200" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Usuario</text>
+<text x="338.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RTV</text>
+<text x="353.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">CPT (RJ45)</text>
+<text x="368.000" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">TBA</text>
+<text x="379.500" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">FO</text>
+<text x="391.500" y="178.100" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Total</text>
+<path d="M 332.000,176.000 L 332.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 344.000,176.000 L 344.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 362.000,176.000 L 362.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 374.000,176.000 L 374.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 385.000,176.000 L 385.000,180.200" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="296.000" y="180.200" width="102.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.200" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Vivienda (cada una)</text>
+<text x="338.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">6</text>
+<text x="353.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">8 (10)</text>
+<text x="368.000" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
+<text x="379.500" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="391.500" y="182.300" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18*</text>
+<path d="M 332.000,180.200 L 332.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 344.000,180.200 L 344.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 362.000,180.200 L 362.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 374.000,180.200 L 374.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 385.000,180.200 L 385.000,184.400" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="296.000" y="184.400" width="102.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.200" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">ZC1 · salón social</text>
+<text x="338.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
+<text x="353.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
+<text x="368.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="379.500" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">—</text>
+<text x="391.500" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">5</text>
+<path d="M 332.000,184.400 L 332.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 344.000,184.400 L 344.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 362.000,184.400 L 362.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 374.000,184.400 L 374.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 385.000,184.400 L 385.000,188.600" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="296.000" y="188.600" width="102.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.200" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">ZC2 · gimnasio</text>
+<text x="338.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
+<text x="353.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
+<text x="368.000" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
+<text x="379.500" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">—</text>
+<text x="391.500" y="190.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">5</text>
+<path d="M 332.000,188.600 L 332.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 344.000,188.600 L 344.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 362.000,188.600 L 362.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 374.000,188.600 L 374.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 385.000,188.600 L 385.000,192.800" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="296.000" y="192.800" width="102.000" height="4.200" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="297.200" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">LC1 (sin distribuir)</text>
+<text x="338.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">—</text>
+<text x="353.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">—</text>
+<text x="368.000" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">—</text>
+<text x="379.500" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">—</text>
+<text x="391.500" y="194.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">0</text>
+<path d="M 332.000,192.800 L 332.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 344.000,192.800 L 344.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 362.000,192.800 L 362.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 374.000,192.800 L 374.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 385.000,192.800 L 385.000,197.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="296.000" y="200.500" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">* incluye 1 registro configurable junto al RTR.</text>
+<text x="296.000" y="203.350" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">EC: ≥ 3 registros (RD 346/2011, anexo III 5.13) y</text>
+<text x="296.000" y="206.200" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">1 toma RTV por estancia (anexo I 3.5.3).</text>
+<text x="296.000" y="209.050" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">LC1: PAU en el RTR y sin registros de toma; la red</text>
+<text x="296.000" y="211.900" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">interior la ejecutará la propiedad (anexo III 5.13).</text>
+<text x="20.000" y="232.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">LEYENDA ICT</text>
+<path d="M 20.000,239.000 L 30.000,239.000" fill="none" stroke="#3c3c3c" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,0.8"/>
+<text x="33.000" y="239.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Externa / enlace (4×ø63)</text>
+<path d="M 105.000,239.000 L 115.000,239.000" fill="none" stroke="#d62828" stroke-width="1.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="118.000" y="239.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Principal (6×ø50)</text>
+<path d="M 190.000,239.000 L 200.000,239.000" fill="none" stroke="#d9a400" stroke-width="0.800" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="203.000" y="239.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Secundaria (4×ø25)</text>
+<rect x="22.500" y="243.400" width="5.000" height="3.200" fill="#9cc3e6" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33.000" y="245.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RITU</text>
+<rect x="108.400" y="243.400" width="3.200" height="3.200" fill="#e6e6e6" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="118.000" y="245.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">AE / RE / RCD1</text>
+<rect x="193.000" y="243.600" width="4.000" height="2.800" fill="#f4978e" stroke="#7a1f14" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="203.000" y="245.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTR (interior)</text>
+<rect x="23.700" y="249.700" width="2.600" height="2.600" fill="#ffffff" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33.000" y="251.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RS: arqueta enterrada</text>
+<rect x="108.200" y="250.000" width="3.600" height="2.000" fill="#c8e6c9" stroke="#1b5e20" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="118.000" y="251.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RS: registro de superficie</text>
+<rect x="193.900" y="249.900" width="2.200" height="2.200" fill="#eeeeee" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="203.000" y="251.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">AI: arqueta intermedia</text>
+<rect x="23.600" y="255.600" width="2.800" height="2.800" rx="0.42" fill="#f4b6b6" stroke="#c0392b" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="24.384" cy="257.000" r="0.448" fill="#ffffff" stroke="#c0392b" stroke-width="0.252" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25.616" cy="257.000" r="0.448" fill="#ffffff" stroke="#c0392b" stroke-width="0.252" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33.000" y="257.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Toma RTV (tubo ø20 del mismo color)</text>
+<rect x="108.600" y="255.600" width="2.800" height="2.800" rx="0.42" fill="#9dc3e6" stroke="#2f5597" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 109.440,256.384 L 110.560,256.384 L 110.560,257.224 L 110.224,257.224 L 110.224,257.672 L 109.776,257.672 L 109.776,257.224 L 109.440,257.224 Z" fill="#ffffff" stroke="#2f5597" stroke-width="0.252" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="118.000" y="257.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">BAT RJ45 cat. 6 (tubo ø20 del mismo color)</text>
+<rect x="193.600" y="255.600" width="2.800" height="2.800" rx="0.42" fill="#c5e0b4" stroke="#548235" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="195.000" cy="257.000" r="0.756" fill="#ffffff" stroke="#548235" stroke-width="0.252" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="195.000" cy="257.000" r="0.224" fill="#548235" stroke="#548235" stroke-width="0.252" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="203.000" y="257.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Toma TBA (tubo ø20 del mismo color)</text>
+<text x="20.000" y="264.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Pasamuros: punto de entrada general en el muro oeste de ZC1 (RE→RITU). RITU con puerta metálica, ventilación, alumbrado y toma de tierra.</text>
+<text x="20.000" y="267.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Registros de toma con base de enchufe a ≤ 500 mm (anexo III 5.13). Detalle constructivo de los RS en la lámina ICT-16.</text>
+<path d="M 274.000,216.000 L 276.700,225.600 L 274.000,222.000 Z" fill="#000" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 274.000,216.000 L 271.300,225.600 L 274.000,222.000 Z" fill="#fff" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="274.000" y="212.800" font-family="Arial, Helvetica, sans-serif" font-size="3.50" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">N</text>
+</g>
+</svg>
