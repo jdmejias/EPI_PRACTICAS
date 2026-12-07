@@ -101,19 +101,43 @@ const worstRow = peor.reduce((a, r) => {
   return (!a || m < a.m) ? { r, m } : a;
 }, null);
 
+const INTRO_1 = "Esta memoria describe la infraestructura común de telecomunicaciones (ICT) de un conjunto residencial de 13 viviendas unifamiliares, un local comercial (LC1) y dos estancias comunes: ZC1, **salón social comunitario** que aloja el RITU, y ZC2, **gimnasio comunitario con jardín**. El proyecto se ajusta al Real Decreto 346/2011 y a la Orden ITC/1644/2011, y aplica el material de la asignatura: resumen del Tema 3, plantillas de cálculo de cables y tomas, símbolos de tomas, ejemplos de planos e instrucciones de CAST60.";
+const INTRO_2 = "Todas las longitudes proceden del trazado dibujado sobre los planos 2.1 a 2.3 (cotas en metros). El documento recoge los datos de partida, los elementos y los cálculos de cada red (RTV duplicada, cables de pares, cable coaxial TBA y fibra óptica), los planos y esquemas, el pliego de condiciones y el presupuesto. El apartado 1.2.6 resume las comprobaciones normativas que determinan la solución adoptada.";
+
+// C2 · cabecera RTV: ganancia, relación C/N e intermodulación (hipótesis de diseño)
+const L_MIX = 4, F_AMP = 9, CI_REF = 35, CN_SAT = 14;
+const nth = (bw) => 10 * Math.log10(1.380649e-23 * 290 * bw * 1e6 * 75) + 120;   // ruido térmico en 75 Ω (dBµV)
+const CAB = [
+  ["TDT 470 MHz (canal 21)", 5, rtv.S[0], 60, 7.61, 110, 25, 30],
+  ["TDT 694 MHz (canal 48)", 6, rtv.S[1], 58, 7.61, 110, 25, 30],
+  ["FI-SAT 950 MHz", 7, rtv.S[2], 75, 36, 125, 11, 18],
+  ["FI-SAT 2150 MHz", 8, rtv.S[3], 72, 36, 125, 11, 18],
+  ["FM 100 MHz", 9, rtv.S_lo[0], 55, 0.2, 110, 38, null],
+  ["DAB 200 MHz", 10, rtv.S_lo[1], 45, 1.536, 110, 18, 30],
+].map(([banda, col, s, sin, bw, smax, cnMin, ciMin]) => {
+  const out = s + L_MIX, G = out - sin;
+  const A = s - Math.min(...rtv.filas.map((r) => r[col])) + L_MIX;      // red pasiva hasta la peor toma
+  const F = 10 * Math.log10(10 ** (F_AMP / 10) + (10 ** (A / 10) - 1) / 10 ** (G / 10));
+  let cn = sin - nth(bw) - F;
+  if (banda.startsWith("FI-SAT")) cn = -10 * Math.log10(10 ** (-CN_SAT / 10) + 10 ** (-cn / 10));
+  return { banda, sin, out, G, cn, cnMin, ci: CI_REF + 2 * (smax - out), ciMin };
+});
+const CAB_TXT_1 = "**Ganancia, relación C/N e intermodulación de la cabecera.** Además del nivel en toma, el anexo I 4.5 exige una relación portadora/ruido (C/N) mínima de 25 dB en TDT, 11 dB en FI de satélite (QPSK), 38 dB en FM y 18 dB en DAB, y una relación de intermodulación (C/I) mínima de 30 dB en TDT y DAB y de 18 dB en satélite. Se calculan con estas hipótesis de diseño, que se confirmarán con la medida de campo y el catálogo elegido: nivel de entrada a los amplificadores de 60 y 58 dBµV en TDT (canales 21 y 48), 55 dBµV en FM, 45 dBµV en DAB y 75 y 72 dBµV en FI de satélite (950 y 2150 MHz); figura de ruido de 9 dB; pérdida del mezclador de 4 dB, que compensa el amplificador; nivel máximo de salida de 110 dBµV en los monocanales y de 125 dBµV en FI para C/I = 35 dB; y C/N del enlace de satélite de 14 dB con parábola de 80 cm.";
+const CAB_TXT_2 = () => `La ganancia es la salida del amplificador menos su entrada. La C/N parte del ruido térmico en 75 Ω (${f(nth(7.61))} dBµV en 7,61 MHz) y de la figura de ruido del conjunto amplificador y red pasiva hasta la peor toma, por la fórmula de Friis (F = F amp + (L − 1) / G); en satélite se combina además con la C/N del enlace. La C/I mejora 2 dB por cada dB que la salida queda por debajo del nivel máximo. Todas las bandas cumplen; el margen más ajustado es el de satélite (${f(Math.min(...CAB.filter((c) => c.banda.startsWith("FI")).map((c) => c.cn - c.cnMin)))} dB), que depende de la parábola y no de la red de distribución. Con la pendiente de la FI, la ganancia del amplificador de satélite pasa de ${f(CAB[2].G, 0)} a ${f(CAB[3].G, 0)} dB entre 950 y 2150 MHz.`;
+
 const s1 = [];   // sección 1 (vertical): memoria técnica
 s1.push(new Paragraph({ alignment: AlignmentType.LEFT, spacing: { before: 0, after: 120 },
   children: [new TextRun({ text: "Proyecto ICT · Conjunto residencial de 13 viviendas unifamiliares", bold: true, size: 32 })] }));
 s1.push(new Paragraph({ spacing: { before: 0, after: 240 },
   children: [new TextRun({ text: "Memoria técnica (Rev. 2, 02/12/2026): datos, elementos de la ICT, cálculos, planos y esquemas, pliego de condiciones y presupuesto", size: 24, color: "404040" })] }));
-s1.push(P("Esta revisión incorpora las correcciones indicadas por el profesor en la revisión de los planos: ZC1 se define como **salón social comunitario**; ZC2 pasa a ser un **gimnasio comunitario con jardín** y su RTR queda dentro de la edificación; el **local comercial LC1 dispone de servicio RTV**; y cada **registro secundario** se materializa con una **arqueta enterrada** y un **registro de superficie**. Al aplicarlas se ha revisado de nuevo todo el proyecto con el texto del Real Decreto 346/2011 y se han corregido además los puntos que se indican en el apartado 1.2.6. Todas las longitudes proceden del trazado dibujado sobre los planos de la Sesión 1 (cotas en metros, hipótesis de diseño)."));
-s1.push(P("La **revisión 2** contrasta el proyecto con el material oficial de la asignatura (resumen del Tema 3, plantillas de cálculo de cables y tomas, símbolos de tomas, ejemplos de planos e instrucciones de CAST60) y con el RD 346/2011. Incorpora: la red RTV por duplicado, la toma de fibra óptica del salón y dos BAT dobles por vivienda, el cálculo de la atenuación de la red TBA, los niveles de FM y DAB, la fibra G.657.A2 en toda la red, el registro principal óptico por módulos, cajas de segregación de 4 fibras y la simbología de tomas del profesor (apartado 1.2.6)."));
+s1.push(P(INTRO_1));
+s1.push(P(INTRO_2));
 s1.push(new TableOfContents("Índice de contenidos", { hyperlink: true, headingStyleRange: "1-3" }));
 s1.push(new Paragraph({ children: [new PageBreak()] }));
 
 s1.push(H1("1. Memoria técnica"));
-s1.push(H2("1.1 Datos de la vivienda (completado)"));
-s1.push(P("Se mantienen los datos de la Sesión 1 y se completan los campos necesarios para el dimensionado de la ICT. La dirección del emplazamiento no figura en el enunciado; solo afecta a la orientación de la antena UHF."));
+s1.push(H2("1.1 Datos de la edificación"));
+s1.push(P("La Tabla 1 recoge los datos de la edificación necesarios para el dimensionado de la ICT. La dirección del emplazamiento no figura en el enunciado; solo afecta a la orientación de la antena UHF."));
 s1.push(caption("Tabla", "Datos de partida para el dimensionado de la ICT."));
 s1.push(table(["Concepto", "Valor"], [
   ["Tipo de edificación", "Conjunto de 13 viviendas unifamiliares aisladas (V01–V13)"],
@@ -126,8 +150,8 @@ s1.push(table(["Concepto", "Valor"], [
   ["Recinto de telecomunicaciones", "RITU (recinto único), al tratarse de un conjunto de viviendas unifamiliares"],
 ], [3400, 5600]));
 
-s1.push(H3("1.1.1 Zonas comunes (Rev. 1)"));
-s1.push(P("El profesor indicó que una estancia común formada solo por césped y zonas verdes no justifica los servicios de telecomunicación previstos. Se mantienen las dos zonas comunes, pero con usos distintos y una edificación en cada una:"));
+s1.push(H3("1.1.1 Zonas comunes"));
+s1.push(P("Las dos estancias comunes tienen usos distintos y una edificación cada una, de modo que su registro de terminación de red y sus registros de toma quedan en el interior (anexo III 5.11):"));
 s1.push(B("**ZC1 · salón social comunitario.** Edificio existente de 12,00 × 8,00 m (96 m² construidos, 84,36 m² útiles) para reuniones, celebraciones y actividades vecinales. Se mantiene diáfano y aloja el RITU, el RTR ZC1 y el mástil de captación en cubierta."));
 s1.push(B("**ZC2 · gimnasio comunitario con jardín.** En la parcela de 14,00 × 18,00 m (252 m²) se proyecta un gimnasio de 8,00 × 6,00 m (48 m² construidos, 39,96 m² útiles), a 3,00 m de los linderos este y oeste y a 1,00 m del norte, con acceso por el camino peatonal. Los 204 m² restantes siguen siendo jardín. El RTR ZC2 se empotra en el interior del gimnasio, junto al acceso."));
 s1.push(H2("1.2 Elementos que constituyen la ICT"));
@@ -185,7 +209,14 @@ s1.push(table(["Elemento", "470", "694", "950", "2150", "FM", "DAB"], [
   ["Distribuidor 2 salidas (PAU)", ...t.DIST2.map((v) => f(v)), ...lo("DIST2").map((v) => f(v))],
   ["Toma BAT", ...t.TOMA.map((v) => f(v)), ...lo("TOMA").map((v) => f(v))],
 ], [3400, 930, 930, 930, 930, 930, 950], { aligns: [L, C, C, C, C, C, C] }));
-s1.push(P("Son hipótesis de cálculo: deben sustituirse por las hojas de características del fabricante elegido. A 2150 MHz son iguales o más desfavorables que las pérdidas orientativas del material de la asignatura (distribuidores de 2, 4 y 6 salidas: 4, 8 y 12 dB), por lo que el cálculo es conservador. La hoja de cálculo (pestaña «Niveles RTV») recalcula los niveles al cambiar la salida de cabecera. Los datos para repetir el cálculo con el programa CAST60 se recogen en el anexo de la Sesión 3."));
+s1.push(P("Son hipótesis de cálculo: deben sustituirse por las hojas de características del fabricante elegido. A 2150 MHz son iguales o más desfavorables que las pérdidas orientativas del material de la asignatura (distribuidores de 2, 4 y 6 salidas: 4, 8 y 12 dB), por lo que el cálculo es conservador. La hoja de cálculo (pestaña «Niveles RTV») recalcula los niveles al cambiar la salida de cabecera. Los datos para repetir el cálculo con el programa CAST60 (equivalencias y valores de cada pantalla) se recogen en la guía de configuración de la carpeta Sesion3/CAST60."));
+s1.push(P(CAB_TXT_1));
+s1.push(caption("Tabla", "Ganancia, relación portadora/ruido (C/N) e intermodulación (C/I) de la cabecera en la peor toma."));
+s1.push(table(["Banda", "Entrada (dBµV)", "Salida amplif. (dBµV)", "Ganancia (dB)", "C/N (dB)", "C/N mín. (dB)", "C/I (dB)", "C/I mín. (dB)", "Cumple"],
+  CAB.map((c) => [c.banda, f(c.sin, 0), f(c.out, 0), f(c.G, 0), f(c.cn), c.cnMin, f(c.ci, 0), c.ciMin === null ? "—" : c.ciMin,
+    c.cn >= c.cnMin && (c.ciMin === null || c.ci >= c.ciMin) ? "Sí" : "No"]),
+  [1900, 900, 1000, 900, 800, 900, 800, 900, 900], { aligns: [L, C, C, C, C, C, C, C, C] }));
+s1.push(P(CAB_TXT_2()));
 
 // ---------------------------------------------------------------- 1.2.2 CP
 s1.push(H3("1.2.2 Red de cables de pares (CP)"));
@@ -193,13 +224,13 @@ s1.push(P("**Punto de interconexión (RITU).** En la zona inferior del RITU se r
 s1.push(P(`**Red de distribución.** Un cable multipar de 25 pares de uso exterior por cada ramal: Norte, ${ram.Norte.total[0]} pares en uso (reserva del ${Math.round((25 - ram.Norte.total[0]) / ram.Norte.total[0] * 100)} %); Sur, ${ram.Sur.total[0]} pares en uso (reserva del ${Math.round((25 - ram.Sur.total[0]) / ram.Sur.total[0] * 100)} %). En total, 52 pares para 33 necesarios: se cumple la reserva mínima del 20 % (40 pares). ZC1 se conecta desde el RITU con una acometida de 2 pares.`));
 s1.push(P("**Puntos de distribución y red de dispersión.** En el registro de superficie de cada registro secundario se instalan regletas de 5/10 pares con conexión por desplazamiento de aislante. Desde ella parten las acometidas de 2 pares de uso exterior hasta el punto de terminación de red (PTR) de cada RTR: 2 pares por vivienda, 3 para LC1 (dos cables de acometida) y 2 para cada estancia común. La asignación de pares por registro figura en el esquema 2.7."));
 const vv = cp.vivienda;
-s1.push(P(`**Red interior de usuario.** En el RTR, el PTR se conecta a un multiplexor pasivo con al menos ${vv.conectores_RJ45} salidas, del que parten cables U/UTP categoría 6 LSFH en estrella, uno por conector. Cada vivienda tiene ${vv.registros_CPT} registros con BAT (2 en cada estancia principal y 1 en el resto, anexo III 5.13), de los que ${vv.BAT_dobles} son **BAT dobles** (anexo II 3.5.1): una en el salón, a ${f(vv.dist_FO_BATdoble_m, 2)} m de la toma de fibra, y otra en el dormitorio 1. En total, ${vv.conectores_RJ45} conectores RJ45 por vivienda, como resulta también de la plantilla de tomas del profesor (8 registros CPT). En el salón ZC1 y el gimnasio ZC2, cada par del PTR alimenta una BAT RJ45 (2 por estancia común: en el gimnasio, una para el control de accesos y otra en la pared de pantallas). En LC1 el PTR de 3 pares queda sin red interior, que realizará la propiedad cuando distribuya el local (anexo II 3.5.1 c).`));
+s1.push(P(`**Red interior de usuario.** En el RTR, el PTR se conecta a un multiplexor pasivo con al menos ${vv.conectores_RJ45} salidas, del que parten cables U/UTP categoría 6 LSFH en estrella, uno por conector. Cada vivienda tiene ${vv.registros_CPT} registros con BAT (2 en cada estancia principal y 1 en el resto, anexo III 5.13), de los que ${vv.BAT_dobles} son **BAT dobles** (anexo II 3.5.1): una en el salón, a ${f(vv.dist_FO_BATdoble_m, 2)} m de la toma de fibra, y otra en el dormitorio 1. En total, ${vv.conectores_RJ45} conectores RJ45 por vivienda, como resulta también de la plantilla de tomas de la asignatura (8 registros CPT). En el salón ZC1 y el gimnasio ZC2, cada par del PTR alimenta una BAT RJ45 (2 por estancia común: en el gimnasio, una para el control de accesos y otra en la pared de pantallas). En LC1 el PTR de 3 pares queda sin red interior, que realizará la propiedad cuando distribuya el local (anexo II 3.5.1 c).`));
 
 // ---------------------------------------------------------------- 1.2.3 CC
 s1.push(H3("1.2.3 Red de cables coaxiales (CC) para servicios TBA"));
 const tb = d.tba;
 s1.push(P(`**Topología.** Con 14 PAU de usuario más las estancias comunes, la red supera los 10 PAU que el anexo II 4.3.1 fija para conjuntos de viviendas unifamiliares: se diseña en **árbol-rama**. En ella, la atenuación entre el registro principal coaxial y el PAU más alejado no puede superar 36 dB en 86–860 MHz ni 29 dB en 5–65 MHz (anexo II 6.4.2).`));
-s1.push(P(`**Punto de interconexión (RITU).** Conectores tipo F para el operador de cable, un repartidor de 2 salidas (ramales Norte y Sur) y, en cabeza del ramal Norte, un derivador de 2 salidas (${tb.elementos.RITU.tap} dB) cuyas dos salidas alimentan las dos acometidas de ZC1. Sustituye al distribuidor de 4 salidas de la versión anterior, que añadía 8 dB a todos los usuarios.`));
+s1.push(P(`**Punto de interconexión (RITU).** Conectores tipo F para el operador de cable, un repartidor de 2 salidas (ramales Norte y Sur) y, en cabeza del ramal Norte, un derivador de 2 salidas (${tb.elementos.RITU.tap} dB) cuyas dos salidas alimentan las dos acometidas de ZC1. Se prefiere a un distribuidor de 4 salidas, que añadiría 8 dB de pérdida a todos los usuarios.`));
 s1.push(P("**Red de distribución.** Dos troncales coaxiales RG-11 de exterior (Norte y Sur) por la canalización principal y, en el registro de superficie de cada RS, un derivador de 2 salidas con retorno 5–65 MHz. En RS3 y RS7, finales de ramal, se coloca un repartidor (4 y 2 salidas), porque no hay troncal que continuar. Las salidas libres se cargan con 75 Ω. La derivación de cada RS se elige para igualar la atenuación de todos los PAU a 860 MHz sin superar el límite del camino de retorno."));
 s1.push(P(`**Red de dispersión e interior.** Una acometida RG-6 por PAU (dos por estancia común): 18 acometidas en total, como resulta de la plantilla (sin reserva). En el RTR, el PAU coaxial alimenta un distribuidor de 2 salidas del que parten las ${tp.TBA[0]} tomas TBA de la vivienda, situadas en el salón-comedor y el dormitorio 1. ZC1 y ZC2 llevan una toma TBA cada una, alimentada desde uno de sus dos PAU coaxiales; el otro queda disponible para un segundo operador. LC1 no tiene red interior coaxial (anexo II 3.5.2 b).`));
 s1.push(caption("Tabla", "Atenuación de las redes de distribución y dispersión TBA, del registro principal coaxial a la entrada de cada PAU (dB)."));
@@ -214,7 +245,7 @@ const rgo = fo.registro;
 s1.push(P(`**Punto de interconexión: registro principal óptico (RITU).** Se monta con módulos de 8, 16, 32 o 48 conectores SC/APC y dos zonas independientes. Zona de la propiedad (salida): ${rgo.mod_salida.join(" + ")} conectores para las ${rgo.salida} fibras de la red de distribución. Zona de los operadores (entrada): el doble de conectores que de salida, ${rgo.entrada} = ${rgo.mod_entrada.join(" + ")}. Con 20 PAU o menos no es necesario el armario rack de 19".`));
 s1.push(P(`**Red de distribución.** Toda la fibra es monomodo **G.657.A2**, como exige el material de la asignatura (G.657 categoría A2 o B3). Un cable de 24 fibras de uso exterior por ramal: Norte, ${ram.Norte.total[2]} fibras en uso; Sur, ${ram.Sur.total[2]} fibras en uso. ZC1 se conecta desde el RITU con un cable de 4 fibras. En total, 52 fibras instaladas para 36 necesarias: se cumplen las 44 fibras que exige la reserva del 20 %.`));
 s1.push(P(`**Red de dispersión.** En el registro de superficie de cada RS, cajas de segregación de exterior de **4 fibras** con empalmes por fusión: una por RS y dos en RS3, que reparte 8 fibras (V05, V06 y las dos acometidas de ZC2); ${rgo.n_cajas} cajas en total. De ellas parte una acometida de 2 fibras G.657.A2 por PAU hasta la roseta óptica del RTR (PAU FO, 2 conectores SC/APC); las estancias comunes reciben dos acometidas.`));
-s1.push(P("**Red interior: toma de fibra del salón.** El material de la asignatura (registros de toma, anexo III 5.13 a) y la plantilla de tomas del profesor incluyen en una estancia principal, preferiblemente el salón, un registro para toma de fibra óptica. Se instala en el salón, junto a la BAT doble, con su tubo ø20 y un cable de fibra G.657.A2 de interior desde la roseta del RTR. La versión anterior no la incluía; se corrige."));
+s1.push(P("**Red interior: toma de fibra del salón.** El material de la asignatura (registros de toma, anexo III 5.13 a) y la plantilla de tomas de la asignatura incluyen en una estancia principal, preferiblemente el salón, un registro para toma de fibra óptica. Se instala en el salón, junto a la BAT doble, con su tubo ø20 y un cable de fibra G.657.A2 de interior desde la roseta del RTR."));
 s1.push(P(`**Balance óptico.** Para el PAU más alejado (${far[0]}, ${f(fo.longitud_m, 0)} m de fibra): atenuación de la fibra a 0,40 dB/km, 3 empalmes por fusión de 0,10 dB y 2 conectores SC/APC de 0,50 dB, que suman unos ${f(fo.atenuacion_total, 2)} dB, por debajo del límite de ${f(fo.limite, 2)} dB que se toma como referencia para la red de la ICT. La longitud de fibra es la distancia sobre el trazado RITU–RTR (${f(far[1])} m, que ya incluye la subida al registro de superficie) más 4 m de coca. Las longitudes de cable del presupuesto son mayores (recorrido × 1,10 más la coca de los extremos) porque incluyen reservas de montaje, no porque cambie el trazado.`));
 
 // ---------------------------------------------------------------- 1.2.5 Canalización
@@ -223,33 +254,33 @@ s1.push(P("La canalización de la ICT es subterránea en todo su recorrido exter
 const elems = [
   ["Arqueta de entrada (AE)", `Arqueta de 400 × 400 × 600 mm (hasta 20 PAU) con tapa, en la acera del vial público frente a ZC1. Es el punto de unión con las redes de los operadores.`],
   ["Canalización externa", `4 tubos ø63 mm (de 5 a 20 PAU): 2 para TBA + STDP y 2 de reserva (anexo III 5.2). Une la AE con el punto de entrada general en el límite del conjunto (${f(d.L_externa)} m).`],
-  ["Punto de entrada general y registro de enlace (RE)", "Pasamuros en el límite de la parcela de ZC1 y registro de enlace en arqueta de 400 × 400 × 600 mm (el anexo III 5.4.1 fija un mínimo de 400 × 400 × 400 mm para arquetas; la versión anterior indicaba por error 450 × 450 × 150 mm)."],
+  ["Punto de entrada general y registro de enlace (RE)", "Pasamuros en el límite de la parcela de ZC1 y registro de enlace en arqueta de 400 × 400 × 600 mm (el anexo III 5.4.1 fija un mínimo de 400 × 400 × 400 mm para arquetas)."],
   ["Canalización de enlace inferior", `Mismos 4 tubos ø63 mm, desde el límite hasta el RITU pasando por el RE (${f(d.L_enlace)} m).`],
   ["Canalización de enlace superior", `2 tubos ø40 mm desde el mástil de la cubierta de ZC1 hasta la parte superior del RITU (${f(d.L_enlace_sup)} m).`],
   ["RITU", "Armario de 2000 × 1500 × 500 mm (alto × ancho × fondo) en el interior del salón ZC1, contra el muro norte. Supera el mínimo de la tabla de dimensiones de los RITU para 6 a 16 PAU (2000 × 1000 × 500 mm). Zona superior para la cabecera de RTV y zona inferior para los operadores. Cuadro de protección, alumbrado normal y de emergencia, 2 bases de enchufe, ventilación y anillo de tierra (esquema 2.10)."],
-  ["Canalización principal", `6 tubos ø50 mm (de 11 a 20 PAU; aquí ${d.datos.N_PAU_INFRA}): 1 RTV, 1 pares, 2 coaxiales, 1 fibra y 1 de reserva (anexo III 5.7.1; la versión anterior indicaba 1 coaxial y 2 de reserva). Va en zanja bajo las aceras con dos ramales desde RCD1 (${f(d.L_principal_total)} m de zanja) y cruza el vial interior entre RCD1 y RS8.`],
+  ["Canalización principal", `6 tubos ø50 mm (de 11 a 20 PAU; aquí ${d.datos.N_PAU_INFRA}): 1 RTV, 1 pares, 2 coaxiales, 1 fibra y 1 de reserva (anexo III 5.7.1). Va en zanja bajo las aceras con dos ramales desde RCD1 (${f(d.L_principal_total)} m de zanja) y cruza el vial interior entre RCD1 y RS8.`],
   ["RCD1 y arquetas intermedias (AI)", `Arquetas de 400 × 400 × 600 mm en la bifurcación (RCD1) y en los tramos de más de 30 m (anexo III 5.8 b y c): ${nAI} arquetas (${Object.keys(ai).join(", ")}). La separación máxima entre registros queda en ${f(Math.max(...Object.values(cp.principal_30m).map((v) => v.max_entre_registros)))} m.`],
-  ["Registros secundarios (RS1–RS8)", `Dos elementos por indicación del profesor (lámina ICT-16). Inferior: arqueta enterrada de 400 × 400 × 600 mm bajo la acera, por la que pasan los tubos de la principal. Superior: registro de 450 × 450 × 150 mm, IP55 IK10, con puerta y llave, empotrado en un murete en el lindero, sobre la medianería de cada pareja (anexo III 5.8 y 6.6 b). Aloja, en espacios separados, los derivadores RTV y TBA, las regletas de pares y la caja de segregación de fibra. Entre ambos, 4 tubos ø50 (${f(conex, 2)} m por RS).`],
+  ["Registros secundarios (RS1–RS8)", `Dos elementos (lámina ICT-16), para que los elementos de conexión no queden en una arqueta inundable. Inferior: arqueta enterrada de 400 × 400 × 600 mm bajo la acera, por la que pasan los tubos de la principal. Superior: registro de 450 × 450 × 150 mm, IP55 IK10, con puerta y llave, empotrado en un murete en el lindero, sobre la medianería de cada pareja (anexo III 5.8 y 6.6 b). Aloja, en espacios separados, los derivadores RTV y TBA, las regletas de pares y la caja de segregación de fibra. Entre ambos, 4 tubos ø50 (${f(conex, 2)} m por RS).`],
   ["Canalización secundaria", `4 tubos ø25 mm por usuario (RTV, pares, coaxial TBA y fibra) desde la base del registro de superficie hasta el RTR (${f(d.L_secundaria_total)} m). Con un máximo de 2 curvas y 15 m entre registros (anexo III 5.10), se coloca un registro de paso tipo A de 360 × 360 × 120 mm en la fachada de cada vivienda (${nRPA}) y ${nRPB} arquetas de paso en el tramo de ZC2.`],
-  ["Registro de terminación de red (RTR)", `Caja de 500 × 600 × 80 mm empotrada, siempre en el interior (anexo III 5.11): en el vestíbulo de PB de cada vivienda (centro a 1,80 m), en el muro norte de LC1, en el muro oeste del salón ZC1 y en el muro sur del gimnasio ZC2 (${d.datos.N_VIV + 3} en total). Se elimina el armario exterior IP55 de ZC2.`],
+  ["Registro de terminación de red (RTR)", `Caja de 500 × 600 × 80 mm empotrada, siempre en el interior (anexo III 5.11): en el vestíbulo de PB de cada vivienda (centro a 1,80 m), en el muro norte de LC1, en el muro oeste del salón ZC1 y en el muro sur del gimnasio ZC2 (${d.datos.N_VIV + 3} en total).`],
   ["Canalización interior de usuario", `Tubos ø20 mm empotrados, en estrella desde el RTR, uno por registro de toma: ${vv.total_registros} tubos y ${f(d.tubo20_vivienda)} m por vivienda; 5 tubos en ZC1 y 5 en ZC2.`],
   ["Registros de toma", `Cajas universales de 64 × 64 × 42 mm a 0,30 m del suelo, con base de enchufe a 500 mm o menos. Viviendas: ${vv.RTV} RTV, ${vv.registros_CPT} CPT (${vv.BAT_dobles} con BAT doble, ${vv.conectores_RJ45} conectores RJ45), ${vv.TBA} TBA, ${vv.FO} FO y ${vv.configurable} configurable (${vv.total_registros}). ZC1 y ZC2: 2 RTV, 2 RJ45 y 1 TBA cada una (mínimo 3, anexo III 5.13). LC1: ninguno (local sin distribuir).`],
 ];
 s1.push(caption("Tabla", "Elementos de la canalización y recintos de la ICT."));
 s1.push(table(["Elemento", "Descripción y dimensionado"], elems, [2600, 6400]));
-s1.push(H3("1.2.6 Comprobaciones normativas y correcciones adicionales"));
-s1.push(P("Además de las indicaciones del profesor, al revisar el proyecto con el texto del RD 346/2011 se detectaron y corrigieron estos puntos:"));
-s1.push(B("Canalización principal con tramos de 32 a 37 m sin registro: el anexo III 5.8 c) exige uno cada 30 m. Se añaden las arquetas AI1–AI6."));
-s1.push(B("Canalizaciones secundarias con 3 o 4 curvas seguidas y el tramo de ZC2 de más de 15 m: el anexo III 5.10 admite 2 curvas y 15 m entre registros de paso. Se rehacen los trazados y se añaden registros de paso."));
+s1.push(H3("1.2.6 Comprobaciones normativas"));
+s1.push(P("El diseño se ha comprobado punto por punto con el RD 346/2011, la Orden ITC/1644/2011 y el material de la asignatura. Estas comprobaciones determinan la solución adoptada:"));
+s1.push(B("Canalización principal: el anexo III 5.8 c) exige un registro cada 30 m; los tramos de 32 a 37 m llevan las arquetas intermedias AI1–AI6."));
+s1.push(B("Canalización secundaria: el anexo III 5.10 admite 2 curvas y 15 m entre registros; se dispone un registro de paso en cada fachada y dos arquetas de paso en el tramo de ZC2."));
 s1.push(B("Utilización de los 6 tubos de la principal: 2 tubos para coaxial y 1 de reserva (tabla del anexo III 5.7.1)."));
 s1.push(B("Registro de enlace en arqueta: mínimo 400 × 400 × 400 mm; se proyecta de 400 × 400 × 600 mm."));
-s1.push(B("Registros de toma en estancias comunes, antes sin definir («según uso»): mínimo 3 y al menos 1 RTV."));
-s1.push(P("**Revisión 2 (material oficial de la asignatura):**"));
+s1.push(B("Registros de toma en estancias comunes: mínimo 3 y al menos 1 RTV; se instalan 5 en cada una."));
+s1.push(P("**Material de la asignatura y anexos I y II:**"));
 s1.push(B("Red RTV por duplicado: dos troncales por ramal, dos derivadores por RS, dos acometidas por PAU, mezclador de 3 entradas y 2 salidas y distribuidor de 2 entradas en el PAU (anexo I 3.3 y 4.1.3; tema RTV)."));
 s1.push(B("Toma de fibra óptica en el salón y dos BAT dobles por vivienda (18 registros de toma)."));
 s1.push(B(`Cálculo de la atenuación TBA en árbol-rama: ${f(tb.max_directo)} dB ≤ 36 dB y ${f(tb.max_retorno)} dB ≤ 29 dB, con repartidor en el RITU y al final de cada ramal.`));
 s1.push(B("Niveles de FM y DAB en la mejor y la peor toma; fibra G.657.A2 en toda la red; registro principal óptico por módulos con entradas dobles; cajas de segregación de 4 fibras (2 en RS3)."));
-s1.push(B("Mástil: viento de 130 km/h y conductor de tierra de 25 mm². Símbolos de tomas según la presentación «Símbolos para tomas» del profesor."));
+s1.push(B("Mástil: viento de 130 km/h y conductor de tierra de 25 mm². Símbolos de tomas según la presentación «Símbolos para tomas» de la asignatura."));
 s1.push(caption("Tabla", "Comprobación de la distancia entre registros de la canalización principal."));
 s1.push(table(["Tramo", "Longitud (m)", "Máx. entre registros (m)", "Cumple ≤ 30 m"],
   Object.entries(cp.principal_30m).map(([k, v]) => [k, f(v.L), f(v.max_entre_registros), v.cumple_30m ? "Sí" : "No"]),
@@ -263,7 +294,7 @@ s1.push(table(["Tramo", "Longitud (m)", "Subtramos (m · curvas)", "Cumple"],
 const s2 = [];
 s1.push(new Paragraph({ children: [new PageBreak()] }));
 s1.push(H1("2. Planos y esquemas"));
-s1.push(P("Los planos 2.1, 2.2 y 2.3 son los de la Sesión 1 (con el salón ZC1 y el gimnasio ZC2). Los siguientes se dibujan sobre ellos, siguiendo la simbología y la gama de colores de clase: rojo para la canalización principal o red de distribución, amarillo para la canalización secundaria o red de dispersión, rosa para los RTR y blanco para las tomas. Las tomas usan los símbolos de la presentación «Símbolos para tomas» del profesor (CPT azul, CC TBA verde, CC RTV rojo, FO ocre y configurable naranja), y cada red se dibuja con el color de su servicio. Los planos 2.4, 2.5 y 2.12 se entregan con la Sesión 2; los esquemas 2.6 a 2.11, con las Sesiones 3 y 4."));
+s1.push(P("Los planos 2.1, 2.2 y 2.3 son los de la Sesión 1 (con el salón ZC1 y el gimnasio ZC2). Los siguientes se dibujan sobre ellos, siguiendo la simbología y la gama de colores de clase: rojo para la canalización principal o red de distribución, amarillo para la canalización secundaria o red de dispersión, rosa para los RTR y blanco para las tomas. Las tomas usan los símbolos de la presentación «Símbolos para tomas» de la asignatura (CPT azul, CC TBA verde, CC RTV rojo, FO ocre y configurable naranja), y cada red se dibuja con el color de su servicio. Los planos 2.4, 2.5 y 2.12 se entregan con la Sesión 2; los esquemas 2.6 a 2.11, con las Sesiones 3 y 4."));
 const planos = [
   ["2.1", "ICT_01_Conjunto_3D.png", "Esquema 2.1: esquema 3D del conjunto (ICT-01)."],
   ["2.2", "ICT_02_Plano_General_2D.png", "Esquema 2.2: plano general del complejo en planta (ICT-02)."],
@@ -315,11 +346,11 @@ s3.push(H2("3.2 Red de radiodifusión y televisión"));
 s3.push(caption("Tabla", "Especificaciones de la red RTV."));
 s3.push(table(["Elemento", "Especificación mínima", "Norma de referencia"], [
   ["Mástil", "Acero galvanizado de 3 m con garras y anclajes; resistencia a viento de 130 km/h (altura < 20 m); conductor de tierra de Cu de 25 mm²; sin vientos (≤ 3 m)", "UNE-EN 50083-1; RD 346/2011 anexo I"],
-  ["Mezclador", "3 entradas (terrestre, SAT 1, SAT 2) y 2 salidas para la red duplicada, 5–2150 MHz", "UNE-EN 50083-4"],
+  ["Mezclador", "3 entradas (terrestre, SAT 1, SAT 2) y 2 salidas para la red duplicada, 5–2150 MHz, pérdida de inserción ≤ 4 dB", "UNE-EN 50083-4"],
   ["Antena UHF", "Canales 21–48, ganancia ≥ 12 dBi, filtro LTE/5G integrado", "UNE-EN 50083"],
   ["Antenas FM y DAB+", "FM 87,5–108 MHz omnidireccional; DAB+ banda III", "UNE-EN 50083"],
-  ["Amplificador programable", "Filtros por canal UHF + entradas FM/DAB, salida ajustable ≥ 110 dBµV, figura de ruido ≤ 9 dB, fuente incluida", "UNE-EN 50083-2"],
-  ["Amplificador FI-SAT", "950–2150 MHz, salida ≥ 118 dBµV, pendiente ajustable ≥ 15 dB", "UNE-EN 50083-2"],
+  ["Amplificador programable", "Filtros por canal UHF + entradas FM/DAB, nivel máximo de salida ≥ 110 dBµV con C/I ≥ 35 dB, ganancia ajustable ≥ 45 dB, figura de ruido ≤ 9 dB, fuente incluida", "UNE-EN 50083-2"],
+  ["Amplificador FI-SAT", "950–2150 MHz, nivel máximo de salida ≥ 125 dBµV con C/I ≥ 35 dB, ganancia ≥ 50 dB, pendiente ajustable ≥ 18 dB, figura de ruido ≤ 9 dB", "UNE-EN 50083-2"],
   ["Repartidores y derivadores", "5–2400 MHz, blindados (clase A), conectores F; derivaciones de 10/15/30 dB; pérdidas ≤ las de la Tabla " + hypN, "UNE-EN 50083-4"],
   ["Cable RG-11 (troncal)", "75 Ω, conductor de Cu, doble apantallamiento, cubierta de PE para exterior; atenuación ≤ 16 dB/100 m a 2150 MHz", "UNE-EN 50117"],
   ["Cable RG-6", "75 Ω, conductor de Cu, lámina + malla; atenuación ≤ 25 dB/100 m a 2150 MHz", "UNE-EN 50117"],
@@ -350,7 +381,7 @@ s3.push(B("Al terminar se miden los niveles RTV en tomas, la continuidad y el ai
 // ============================================================= Sección 4: presupuesto
 const s4 = [];
 s4.push(H1("4. Presupuesto"));
-s4.push(P("Las mediciones se obtienen del trazado de los planos (longitud de cable = recorrido × 1,10 + coca en los extremos). Los precios unitarios son **orientativos** (material e instalación, sin IVA), estimados para este ejercicio académico; deben sustituirse por los de la base de precios o los catálogos que indique el profesor. La hoja de cálculo adjunta (pestaña «Presupuesto») recalcula los importes al cambiar cualquier precio o medición."));
+s4.push(P("Las mediciones se obtienen del trazado de los planos (longitud de cable = recorrido × 1,10 + coca en los extremos). Los precios unitarios son **orientativos** (material e instalación, sin IVA), estimados para este ejercicio académico; deben sustituirse por los de una base de precios oficial o por los del catálogo del fabricante elegido. La hoja de cálculo adjunta (pestaña «Presupuesto») recalcula los importes al cambiar cualquier precio o medición."));
 const chapters = {};
 med.items.forEach((it) => { (chapters[it[0]] = chapters[it[0]] || []).push(it); });
 let pem = 0;
@@ -379,7 +410,7 @@ s4.push(table(["Capítulo / concepto", "Importe"], resumen, [6800, 2200],
 s4.push(P(`El presupuesto total asciende a **${eur(pec + iva)}** (IVA incluido). La partida de mayor peso es la canalización principal (obra civil bajo acera), que representa en torno a un tercio del PEM.`));
 
 s4.push(H1("5. Conclusiones"));
-s4.push(P(`Las cuatro indicaciones del profesor quedan incorporadas en los planos, los esquemas, los cálculos y el presupuesto. ZC1 es un salón social y ZC2 un gimnasio con jardín, con RTR interior y servicios RTV, pares, coaxial y fibra. El local LC1 tiene servicio RTV hasta su PAU y conserva el criterio de local sin distribuir. Los registros secundarios separan el paso de cables (arqueta) de los elementos de conexión (registro de superficie). La revisión con el reglamento ha añadido ${nAI} arquetas intermedias y ${nRPA + nRPB} registros de paso. La revisión 2 incorpora la red RTV duplicada, la toma de fibra del salón, el cálculo de la red TBA y los niveles de FM y DAB. El margen RTV mínimo es de ${f(rtv.margen)} dB (TDT/SAT) y ${f(rtv.margen_lo)} dB (FM/DAB), la atenuación TBA máxima de ${f(tb.max_directo)} dB, el balance óptico de ${f(fo.atenuacion_total, 2)} dB y todas las comprobaciones automáticas se cumplen. Los precios siguen siendo orientativos y los valores de catálogo, hipótesis de cálculo.`));
+s4.push(P(`El proyecto define una ICT completa y conforme al RD 346/2011 para el conjunto residencial. ZC1 es un salón social y ZC2 un gimnasio con jardín, con RTR interior y servicios RTV, pares, coaxial y fibra. El local LC1 tiene servicio RTV hasta su PAU y conserva el criterio de local sin distribuir. Los registros secundarios separan el paso de cables (arqueta) de los elementos de conexión (registro de superficie). La canalización principal incluye ${nAI} arquetas intermedias y la secundaria ${nRPA + nRPB} registros de paso. La red RTV es duplicada, con niveles calculados en TDT, SAT, FM y DAB; hay toma de fibra en el salón y la red TBA es de árbol-rama. El margen RTV mínimo es de ${f(rtv.margen)} dB (TDT/SAT) y ${f(rtv.margen_lo)} dB (FM/DAB), la relación C/N mínima cumple con ${f(Math.min(...CAB.map((c) => c.cn - c.cnMin)))} dB de margen, la atenuación TBA máxima de ${f(tb.max_directo)} dB, el balance óptico de ${f(fo.atenuacion_total, 2)} dB y todas las comprobaciones automáticas se cumplen. Los precios siguen siendo orientativos y los valores de catálogo, hipótesis de cálculo.`));
 s4.push(H1("Bibliografía"));
 const bib = [
   "ESPAÑA. Real Decreto 346/2011, de 11 de marzo, por el que se aprueba el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones. Boletín Oficial del Estado, 1 de abril de 2011, núm. 78. Disponible en: https://www.boe.es/buscar/act.php?id=BOE-A-2011-5834",
@@ -410,8 +441,8 @@ for (const kind of ["Figura", "Tabla"]) {
   idx.push(new Paragraph({ spacing: { before: 0, after: 160 },
     children: [new TextRun({ text: kind === "Figura" ? "Índice de figuras" : "Índice de tablas", bold: true, size: 28, color: "1F3864" })] }));
   capList.filter((c) => c[0] === kind).forEach(([k, n, text]) => {
-    const t = text.length > 74 ? text.slice(0, 72).replace(/[ ,;:(]+$/, "") + "…" : text;
-    idx.push(new Paragraph({ spacing: { before: 40, after: 0 },
+    const t = text;   // título completo: el índice no recorta los pies
+    idx.push(new Paragraph({ spacing: { before: 40, after: 0 }, indent: { left: 1134, hanging: 1134, right: 567 },
       tabStops: [{ type: TabStopType.RIGHT, position: 9060, leader: "dot" }],
       children: [new TextRun({ text: `${k} ${n}. ${t}	${PAGES[`${k} ${n}`] || "–"}`, size: 20 })] }));
   });
