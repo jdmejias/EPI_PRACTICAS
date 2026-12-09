@@ -220,7 +220,7 @@
   "grupo": "Documentos",
   "comprobacion": "Memoria/Memoria_Tecnica_ICT.pdf generado",
   "resultado": "CUMPLE",
-  "detalle": "39 páginas",
+  "detalle": "40 páginas",
   "tipo": "automática"
  },
  {
@@ -437,7 +437,7 @@
   "grupo": "CAST60",
   "comprobacion": "Estado declarado coherente con los archivos reales",
   "resultado": "CUMPLE",
-  "detalle": "pendiente: 0 capturas, 0 .rtv",
+  "detalle": "pendiente: 0 capturas, 1 .rtv",
   "tipo": "automática"
  },
  {

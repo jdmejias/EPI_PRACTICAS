@@ -21,6 +21,7 @@ Conjunto de **13 viviendas unifamiliares**, un **local comercial (LC1)** y dos z
 | `Planos/` | Carpeta maestra de la que salen las copias por sesión (`INDICE_LAMINAS.md`) |
 | `Auditoria/` | Informe de auditoría técnica, resolución de tareas pendientes y matriz de rúbricas |
 | `Defensa/Guia_Defensa_ICT.pdf` | Guía didáctica para la defensa ante el profesor |
+| `Defensa/Presentacion_Final/` | Presentación de la defensa (PPTX editable de 11 diapositivas con notas y PDF), guion de la exposición, preguntas probables, material visual y generador |
 | `validacion/` | Resultados de la validación automática e integridad del material del profesor |
 | `fuentes/` | Scripts que regeneran todo (`generar_todo.ps1`) |
 
@@ -43,9 +44,9 @@ Desde esta carpeta, en PowerShell: `.\generar_todo.ps1`. Requiere Python 3 (ezdx
 
 ## Estado y limitaciones
 
-- **CAST60:** la demo v3.4.1.0 está instalada. La configuración (2 portales, un RS por planta equivalente, distancias medidas) está en `Sesion3/CAST60/Guia_Configuracion`, pero **la simulación todavía no se ha ejecutado** y no se presenta ningún resultado de CAST60. Faltan el proyecto `.rtv`, las 11 capturas y la memoria de la simulación.
+- **CAST60:** la demo v3.4.1.0 está instalada. La configuración (2 portales, un RS por planta equivalente, distancias medidas) está en `Sesion3/CAST60/Guia_Configuracion`, El grupo ha guardado el proyecto `Sesion3/CAST60/Proyecto/PRACTICACAST.rtv`, pero todavía **no se han incorporado las capturas ni los resultados**, por lo que no se presenta ningún resultado de CAST60 (tampoco en la presentación). Faltan las 11 capturas y la memoria de la simulación.
 - **Hipótesis y precios:** las pérdidas de cables y elementos pasivos son hipótesis de cálculo coherentes con el material de la asignatura, y los precios son orientativos.
 - **Visio:** no se generan archivos Visio. Los planos editables son SVG con capas y DXF.
-- **Revisión humana:** la redacción (rúbrica C16) y las diapositivas de la defensa (C5) quedan para el grupo.
+- **Revisión humana:** la redacción (rúbrica C16) y el ensayo de la defensa quedan para el grupo. En las diapositivas 6–8 los rótulos pequeños de los esquemas se leen mal desde lejos; los datos clave están repetidos en los cuadros de la derecha.
 - **Material del profesor:** se usa en local (`..\MaterialEpiProyecto`) y no se publica, porque el repositorio es público.
 - **Versiones anteriores:** recuperables en el historial de Git; la etiqueta `backup/ict-pre-consolidacion-2026-12-02` apunta a la versión anterior (`924d331`).

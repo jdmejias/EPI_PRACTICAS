@@ -33,7 +33,7 @@
 | Coherencia | Sin referencias obsoletas en Sesion2/ICT_Sesion2.pdf | CUMPLE | ninguna |
 | Documentos | Sesion3/ICT_Sesion3.pdf generado | CUMPLE | 7 páginas |
 | Coherencia | Sin referencias obsoletas en Sesion3/ICT_Sesion3.pdf | CUMPLE | ninguna |
-| Documentos | Memoria/Memoria_Tecnica_ICT.pdf generado | CUMPLE | 39 páginas |
+| Documentos | Memoria/Memoria_Tecnica_ICT.pdf generado | CUMPLE | 40 páginas |
 | Coherencia | Sin referencias obsoletas en Memoria/Memoria_Tecnica_ICT.pdf | CUMPLE | ninguna |
 | Coherencia | La memoria recoge el valor de margen RTV | CUMPLE | 3,8 |
 | Coherencia | La memoria recoge el valor de atenuación TBA | CUMPLE | 34,9 |
@@ -64,7 +64,7 @@
 | Entregables | Sesión 1: modelo 3D y cuadro de superficies | CUMPLE | OBJ/MTL y Cuadro_Superficies.xlsx/.csv |
 | Entregables | Sesión 2: detalles constructivos (ICT-07 e ICT-16) | CUMPLE | PDF, PNG y DXF de cada detalle |
 | CAST60 | Guía de configuración y valores exactos | CUMPLE | PDF, Markdown y Excel |
-| CAST60 | Estado declarado coherente con los archivos reales | CUMPLE | pendiente: 0 capturas, 0 .rtv |
+| CAST60 | Estado declarado coherente con los archivos reales | CUMPLE | pendiente: 0 capturas, 1 .rtv |
 | CAST60 | Sin resultados de CAST60 sin proyecto .rtv que los respalde | CUMPLE | no hay memoria de simulación sin .rtv |
 | CAST60 | Sin archivos del programa en el repositorio | CUMPLE | solo proyecto .rtv, capturas y documentos propios |
 | Criterio humano | Revisión visual de todas las páginas | MANUAL | hecha en esta revisión; ver informe de auditoría |
