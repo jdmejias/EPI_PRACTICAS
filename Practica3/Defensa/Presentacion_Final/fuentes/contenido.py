@@ -66,16 +66,16 @@ DIAPOSITIVAS = [
         notas=("Aquí está la canalización sobre el plano general. Los operadores llegan a la arqueta de entrada, en la acera "
                "del vial público. De ahí, con cuatro tubos de 63 milímetros, pasamos al registro de enlace y al RITU. Del RITU "
                "sale la canalización principal, en rojo: seis tubos de 50 milímetros enterrados bajo las aceras, con dos ramales "
-               "desde la arqueta RCD1. A lo largo de los ramales hay ocho registros secundarios, uno por cada pareja de casas, "
-               "y arquetas intermedias para que no haya más de 30 metros entre registros. De cada registro secundario sale la "
-               "canalización secundaria, en amarillo: cuatro tubos de 25 milímetros por usuario hasta el RTR. Cada registro "
-               "secundario es doble: una arqueta enterrada por la que pasan los tubos y, encima, un registro de superficie "
-               "estanco donde están los derivadores, las regletas y las cajas de fibra."),
-        muestra="La lámina ICT-06 (canalización y recintos sobre el plano general) y el detalle ICT-16 del registro secundario.",
+               "desde la arqueta RCD1. A lo largo de los ramales hay ocho puntos de distribución, y ninguno atiende a más de dos usuarios: ZC2 tiene el suyo propio, RS4, y el local comparte RS5 con la vivienda V07. "
+               "y arquetas intermedias para que no haya más de 30 metros entre registros. De cada punto de distribución sale la "
+               "canalización secundaria, en amarillo: cuatro tubos de 25 milímetros por usuario hasta el RTR. Cada punto "
+               "tiene dos registros físicos: la arqueta enterrada RS-I, por la que pasan los tubos, y el registro superior RS-S, "
+               "estanco, donde están los derivadores, las regletas y las cajas de fibra."),
+        muestra="La lámina ICT-06 (canalización y recintos sobre el plano general) y el detalle ICT-16 de los dos registros de cada punto (RSn-I y RSn-S).",
         explicar=["Recorrido: AE → canalización externa → RE → canalización de enlace → RITU → principal → RS → secundaria → RTR.",
                   "Número y diámetro de tubos de cada tramo.",
                   "Por qué hay arquetas intermedias (AI1–AI6) y registros de paso en las fachadas.",
-                  "La solución de registro secundario doble."],
+                  "Máximo 2 usuarios por punto: ZC2 en RS4 y LC1 con V07 en RS5.", "Los dos registros físicos de cada punto: RSn-I y RSn-S."],
         porque=("Canalización subterránea porque son casas separadas por jardines y un vial. Los 6 tubos de la principal "
                 "corresponden a 11–20 PAU (anexo III 5.7.1): 1 RTV, 1 pares, 2 coaxial, 1 fibra y 1 de reserva. El RS doble "
                 "separa el paso de cables (arqueta, que puede inundarse) de los elementos de conexión (registro IP55 IK10)."),
@@ -85,12 +85,20 @@ DIAPOSITIVAS = [
                "Principal: 6 × ø50 mm, 248 m de zanja, 2 ramales.",
                "Secundaria: 4 × ø25 mm por usuario (máx. 2 curvas y 15 m entre registros).",
                "AE, RE, RCD1 y AI: arquetas 400 × 400 × 600 mm.",
-               "RS1–RS8: arqueta 400 × 400 × 600 + registro 450 × 450 × 150 IP55 IK10, unidos por 4 × ø50.",
+               "8 puntos (RS1–RS8) = 8 arquetas RSn-I 400 × 400 × 600 + 8 registros RSn-S 450 × 450 × 150 IP55 IK10, unidos por 4 × ø50.",
+               "Agrupación: RS1 V01-V02, RS2 V03-V04, RS3 V05-V06, RS4 ZC2, RS5 LC1-V07, RS6 V08-V09, RS7 V10-V11, RS8 V12-V13; ZC1 desde el RITU.",
+               "RCD2: arqueta de cambio de dirección del ramal sur; RP-LC1: arqueta de paso de la secundaria del local.",
                "AI1–AI6 porque hay tramos de 32 a 37 m (máximo 30 m, anexo III 5.8 c).",
                "16 RTR de 500 × 600 × 80 mm."],
         preguntas=[("¿Por qué seis tubos en la canalización principal?",
                     "La tabla del anexo III 5.7.1 pide 6 tubos de 50 mm para 11 a 20 PAU. Tenemos 16 a efectos de "
                     "canalización. Se reparten: 1 RTV, 1 pares, 2 coaxial, 1 fibra y 1 de reserva."),
+                   ("¿Por qué RS3 ya no atiende a ZC2?",
+                    "Porque el profesor nos indicó que cada punto de distribución atienda como máximo a dos usuarios. RS3 tenía "
+                    "V05, V06 y ZC2. Ahora ZC2 tiene su propio punto, RS4, delante del gimnasio, a 11 m de su RTR."),
+                   ("¿El local comparte registro con una vivienda? ¿Comparten servicio?",
+                    "Comparten el punto de distribución RS5, pero no el servicio: cada uno tiene su acometida, sus pares, sus "
+                    "fibras y su propio RTR. Solo comparten la caja donde están los derivadores y regletas."),
                    ("¿Es obligatorio que el registro secundario sea doble?",
                     "No lo presentamos como obligatorio en general: es la solución que adoptamos por indicación del profesor. "
                     "La arqueta permite el paso de la principal y el registro de superficie, IP55 IK10 con llave, protege las "
@@ -135,31 +143,36 @@ DIAPOSITIVAS = [
                "de dos parabólicas. En la zona superior del RITU está la cabecera: amplificadores monocanal, amplificador de "
                "frecuencia intermedia y un mezclador de tres entradas y dos salidas, porque la red va duplicada: a cada vivienda "
                "le llegan dos cables. La topología es árbol-rama: troncales de cable RG-11 por la canalización principal, en cada "
-               "registro secundario un derivador por cable y, al final de cada ramal, un repartidor. De ahí, acometidas RG-6 "
+               "registro superior RS-S un derivador por cable y, al final de cada ramal, un repartidor. En el RITU, cada cable pasa por un repartidor que lo reparte entre los dos ramales: el mezclador solo tiene dos salidas y necesitamos cuatro troncales. De ahí, acometidas RG-6 "
                "hasta el PAU, que es un distribuidor de dos entradas. El local y las dos zonas comunes también tienen servicio. "
                "Hemos calculado los niveles en la mejor y la peor toma de cada PAU: todos están dentro de los límites, con un "
-               "margen mínimo de 3,8 dB."),
+               "margen mínimo de 4,9 dB."),
         muestra="El esquema ICT-10 y el cuadro de niveles en la mejor y la peor toma.",
         explicar=["Captación y cabecera.", "Por qué la red es doble.", "Árbol-rama: derivadores con menor derivación cuanto más lejos.",
                   "Repartidor al final de cada ramal.", "Servicio a LC1, ZC1 y ZC2.", "Resultados y márgenes."],
-        porque=("La red duplicada la exige el anexo I (3.3 y 4.1.3). La derivación decrece hacia el final (30, 15, 10 dB) para "
+        porque=("La red duplicada la exige el anexo I (3.3 y 4.1.3). La derivación decrece hacia el final (30, 20, 15 y 10 dB) para "
                 "igualar niveles. Al final del ramal se usa repartidor porque ya no hay troncal que continuar y pierde menos."),
         senalar=["El mástil y la cabecera en el RITU.", "Los dos troncales por ramal.", "Un RS con su derivador.",
-                 "El RTR de LC1 (servicio RTV en el local).", "La tabla de niveles: peor toma V12."],
+                 "El RTR de LC1 (servicio RTV en el local).", "La tabla de niveles: peor toma V13 a 2150 MHz."],
         datos=["Salida de cabecera: 96/98 dBµV (470/694 MHz), 103/118 dBµV (950/2150 MHz), FM 90, DAB 81.",
                "Límites: TDT 47–70, SAT 47–77, FM 40–70, DAB 30–70 dBµV.",
-               "Peor toma: V12, 50,8 dBµV a 950 MHz → margen 3,8 dB (TDT/SAT); FM/DAB 7,7 dB.",
+               "Peor toma: V13, dormitorio 3, 51,9 dBµV a 2150 MHz → margen 4,9 dB (TDT/SAT); FM/DAB 6,9 dB.",
+               "Mejor toma: ZC2 en TDT (63,4 dBµV) y ZC1 en satélite (71,2 dBµV a 2150 MHz).",
+               "Repartidor N/S en el RITU: 2 salidas del mezclador × 2 ramales = 4 troncales; uno por cable.",
                "32 acometidas RG-6 (2 por PAU); salidas libres con carga de 75 Ω.",
                "C/N y C/I de la cabecera cumplen; el margen más ajustado es el de satélite (3,0 dB)."],
         preguntas=[("¿Por qué la red RTV va duplicada?",
                     "El reglamento exige que a cada PAU lleguen dos cables coaxiales. Llevan las mismas señales terrestres y "
                     "pueden llevar satélites o polaridades distintas; el distribuidor de dos entradas del PAU permite elegir."),
                    ("¿Cuál es la peor toma y por qué?",
-                    "La de V12, en el ramal sur, lejos de la cabecera y con derivación de 10 dB. Da 50,8 dBµV a 950 MHz, "
-                    "3,8 dB por encima del mínimo de 47."),
+                    "La del dormitorio 3 de V13, al final del ramal sur, a 2150 MHz, donde el cable atenúa más: 51,9 dBµV, "
+                    "4,9 dB por encima del mínimo de 47. No basta con mirar la distancia: en TDT la peor es V05."),
+                   ("¿Por qué no habéis quitado los repartidores del RITU?",
+                    "Lo estudiamos: el mezclador tiene dos salidas, una por cable, y hay dos ramales, así que hacen falta cuatro "
+                    "troncales. El repartidor reparte cada cable entre norte y sur; sin él, cada ramal tendría un solo cable."),
                    ("¿Habéis usado CAST60?",
                     "Hemos modelado el conjunto en CAST60 con las equivalencias que indicó el profesor (cada hilera como un "
-                    "portal y dos viviendas por planta) y el archivo está en Sesion3/CAST60/Proyecto. Las cifras de la "
+                    "portal y dos viviendas por planta). El modelo guardado era de la agrupación anterior; la guía ya está adaptada a la nueva y la simulación está pendiente. Las cifras de la "
                     "diapositiva son de nuestro cálculo en la hoja Excel. Solo mostramos resultados de CAST60 cuando están "
                     "capturados del propio programa.")],
     ),
@@ -168,7 +181,7 @@ DIAPOSITIVAS = [
         notas=("El apartado se llama CPT, pero en nuestro proyecto la red de distribución es de cables de pares. El motivo es "
                "la distancia: el PAU más alejado, la vivienda V13, está a 159 metros del RITU, y el cable de pares trenzados "
                "categoría 6 está limitado a 100 metros. En el RITU está el punto de interconexión con las regletas. Sale un cable "
-               "de 25 pares por ramal. En cada registro secundario hay regletas, y de ellas parten acometidas de dos pares hasta "
+               "de 25 pares por ramal. Como son más de 30 pares, el Tema 3 indica cables multipares: la distribución es en árbol-rama, con una regleta en cada registro superior, y cada vivienda tiene sus pares propios; de la regleta parten acometidas de dos pares hasta "
                "el PTR de cada RTR. Dentro de la vivienda sí usamos pares trenzados: desde el PTR, un multiplexor pasivo y cable "
                "categoría 6 en estrella hasta los 10 conectores RJ45. Necesitamos 33 pares; con el 20 % de reserva, 40; "
                "instalamos 52."),
@@ -183,7 +196,14 @@ DIAPOSITIVAS = [
                "Reserva por cable: norte 11 pares, sur 8.",
                "RITU: regletas de salida 6 × 10 pares. RS: regletas de 5/10 pares por desplazamiento de aislante.",
                "Red interior: U/UTP Cat. 6 LSFH, 10 RJ45 por vivienda."],
-        preguntas=[("¿Por qué no habéis usado pares trenzados si el apartado se llama CPT?",
+        preguntas=[("¿Qué significa el límite de 30?",
+                    "Es el número de pares de la red. El Tema 3 dice que, con menos de 30 pares, se cablea en estrella con "
+                    "cables de 1 o 2 pares desde el registro principal; con 30 o más, con cables normalizados de 25, 50, 75 o "
+                    "100 pares. Tenemos 33 pares, 40 con reserva, así que van multipares en árbol-rama."),
+                   ("Si es árbol-rama, ¿las viviendas comparten línea?",
+                    "No. El multipar pasa por cada registro superior y en su regleta se sacan los pares de cada usuario. Cada "
+                    "vivienda tiene sus 2 pares desde el RITU hasta su PTR; ningún par se conecta a dos usuarios."),
+                   ("¿Por qué no habéis usado pares trenzados si el apartado se llama CPT?",
                     "Porque el PAU más alejado está a 159,1 m y el canal de pares trenzados categoría 6 está limitado a 100 m. "
                     "Por eso la distribución es de cables de pares; la red interior sí es de pares trenzados."),
                    ("¿Cómo se calcula la reserva?",
@@ -197,18 +217,18 @@ DIAPOSITIVAS = [
                "RTV, que distribuye las señales que capta la propia antena de la comunidad, esta red la alimenta un operador "
                "y es bidireccional: tiene camino de retorno entre 5 y 65 megahercios. Como hay más de 10 PAU en viviendas "
                "unifamiliares, la topología es árbol-rama. En el RITU hay un repartidor para los dos ramales y un derivador hacia "
-               "ZC1. En cada registro secundario, un derivador, y al final de cada ramal, un repartidor. Hay 18 acometidas, una "
-               "por PAU y dos por zona común, y cada vivienda tiene 2 tomas. La peor atenuación es de 34,9 dB frente a un límite "
-               "de 36, y en el retorno 27,1 frente a 29: cumple."),
+               "ZC1. En cada registro superior RS-S, un derivador, y al final de cada ramal, RS4 y RS8, un repartidor. Hay 18 acometidas, una "
+               "por PAU y dos por zona común, y cada vivienda tiene 2 tomas. La peor atenuación es de 33,6 dB frente a un límite "
+               "de 36, y en el retorno 26,8 frente a 29: cumple."),
         muestra="El esquema ICT-12 y el resumen de atenuaciones.",
         explicar=["Diferencia con la red RTV.", "Por qué árbol-rama.", "Elementos en RITU y RS.", "Acometidas y tomas.",
                   "Atenuación máxima frente a los límites."],
         porque="El anexo II 4.3.1 exige árbol-rama con más de 10 PAU en unifamiliares. Los derivadores se eligen para igualar la "
                "atenuación de todos los PAU a 860 MHz sin pasarse en el retorno.",
-        senalar=["El RITU (repartidor + derivador ZC1).", "Un derivador de RS.", "El repartidor final de RS3 y RS7.", "La tabla de atenuaciones."],
+        senalar=["El RITU (repartidor + derivador ZC1).", "Un derivador de RS.", "El repartidor final de RS4 y RS8.", "La tabla de atenuaciones."],
         datos=["18 acometidas RG-6 (13 viviendas + LC1 + 2 × ZC1 + 2 × ZC2), sin reserva (plantilla).",
                "2 tomas TBA por vivienda (salón y dormitorio 1); 1 en ZC1 y 1 en ZC2; LC1 sin red interior.",
-               "Máximo 34,9 dB en 86–860 MHz (límite 36) y 27,1 dB en 5–65 MHz (límite 29), anexo II 6.4.2.",
+               "Máximo 33,6 dB en 86–860 MHz (límite 36) y 26,8 dB en 5–65 MHz (límite 29), anexo II 6.4.2.",
                "Troncales RG-11; elementos 5–1000 MHz con retorno; salidas libres con 75 Ω."],
         preguntas=[("¿En qué se diferencia de la red RTV?",
                     "RTV reparte las señales que capta la comunidad con su propia cabecera y va duplicada. La red TBA la conecta "
@@ -222,15 +242,15 @@ DIAPOSITIVAS = [
         titulo="Red de fibra óptica (FO)",
         notas=("La red de fibra sale del registro principal óptico del RITU, que tiene dos zonas: la de los operadores, con el "
                "doble de conectores, y la de la propiedad. Por cada ramal sale un cable de 24 fibras G.657.A2. En el registro de "
-               "superficie de cada registro secundario hay cajas de segregación de 4 fibras, con empalmes por fusión, y de ellas "
+               "registro superior de cada punto hay una caja de segregación de 4 fibras, con empalmes por fusión, y de ellas "
                "salen acometidas de 2 fibras hasta la roseta óptica del RTR. En la vivienda, un cable interior lleva la fibra a la "
                "toma del salón. Necesitamos 36 fibras, 44 con la reserva del 20 %, e instalamos 52. El balance óptico del PAU "
                "más lejano, V13, es de 1,37 dB, por debajo del límite de referencia de 1,55."),
         muestra="El esquema ICT-13, el dimensionado y el balance óptico.",
         explicar=["Registro principal óptico y sus dos zonas.", "Cables de 24 fibras por ramal.",
-                  "Cajas de segregación (2 en RS3).", "Acometidas de 2 fibras y roseta.", "Cálculo del balance óptico."],
+                  "Cajas de segregación: una por punto, 8 en total.", "Acometidas de 2 fibras y roseta.", "Cálculo del balance óptico."],
         porque=("La fibra es G.657.A2 en toda la red, como pide el material de la asignatura (G.657 A2 o B3), porque admite "
-                "curvaturas pequeñas. RS3 lleva dos cajas porque reparte 8 fibras (V05, V06 y las dos acometidas de ZC2)."),
+                "curvaturas pequeñas. Con dos usuarios como máximo por punto, cada caja de 4 fibras basta (antes RS3 necesitaba dos)."),
         senalar=["El RITU con el registro principal óptico.", "Un RS con su caja de segregación.", "La roseta en el RTR.", "La cuenta del balance."],
         datos=["Demanda: 2 fibras por acometida → 36 fibras. Reserva 20 %: 43,2 → 44. Instaladas: 2 × 24 + 4 (ZC1) = 52.",
                "Registro principal: salida 48 + 8 conectores SC/APC; entrada 48 + 48 + 8 = 104.",
@@ -306,7 +326,7 @@ DIAPOSITIVAS = [
                "toma, con las cuatro redes: televisión duplicada, pares, coaxial y fibra. Todas las comprobaciones cumplen: el "
                "margen de televisión, la atenuación coaxial, el balance óptico, las distancias entre registros y las reservas. "
                "Hemos aplicado el reglamento y las indicaciones del profesor: el gimnasio en ZC2, televisión en el local y el "
-               "registro secundario doble. El presupuesto orientativo es de unos 69.500 euros con IVA. Muchas gracias por su "
+               "registro secundario doble; y en la última revisión, máximo dos usuarios por punto, ZC2 con punto propio, el local junto a V07 y la red de pares en árbol-rama. El presupuesto orientativo es de unos 71.500 euros con IVA. Muchas gracias por su "
                "atención; quedamos a su disposición para cualquier pregunta."),
         muestra="Las conclusiones, los resultados principales y el presupuesto.",
         explicar=["Las cuatro ideas finales.", "Que todo está comprobado con cifras.", "Abrir el turno de preguntas."],
@@ -360,6 +380,8 @@ PREGUNTAS_GENERALES = {
          "la antena y ajustar la cabecera, y contrastar todos los niveles con capturas de CAST60."),
         ("¿Qué cambió tras la revisión del profesor?",
          "ZC2 pasó de zona verde a gimnasio con RTR interior, el local recibió servicio RTV, los registros secundarios pasaron a "
-         "ser dobles y, al contrastar con el temario, la red RTV se duplicó y se añadió la toma de fibra del salón."),
+         "ser dobles y, al contrastar con el temario, la red RTV se duplicó y se añadió la toma de fibra del salón. En la "
+         "última revisión: máximo 2 usuarios por punto (ZC2 en RS4, LC1 con V07), dos registros físicos en todos los "
+         "esquemas, justificación de los repartidores del RITU y red de pares en árbol-rama por superar 30 pares."),
     ],
 }

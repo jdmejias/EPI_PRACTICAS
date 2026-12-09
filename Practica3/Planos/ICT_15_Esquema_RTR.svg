@@ -83,8 +83,8 @@
 <text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 15/16</text>
 <path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 2</text>
-<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">02/12/2026</text>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 3</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">09/12/2026</text>
 </g>
 <g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Títulos, cuadros y notas">
 <text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">REGISTRO DE TERMINACIÓN DE RED (RTR) · VIVIENDA TIPO</text>
@@ -141,7 +141,7 @@
 <text x="225.000" y="114.062" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Separación física entre servicios en el interior de la caja.</text>
 <text x="225.000" y="117.395" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">• Siempre en el interior de la vivienda, local o estancia</text>
 <text x="227.795" y="120.728" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">común (anexo III 5.11), entre 200 y 2300 mm del suelo.</text>
-<text x="225.000" y="131.060" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RTR DE LC1 Y DE LAS ESTANCIAS COMUNES (Rev. 1)</text>
+<text x="225.000" y="131.060" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RTR DE LC1 Y DE LAS ESTANCIAS COMUNES</text>
 <rect x="225.000" y="135.060" width="140.000" height="5.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="231.000" y="137.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RTR</text>
 <text x="238.200" y="137.560" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">Ubicación</text>
@@ -174,6 +174,6 @@
 <path d="M 237.000,150.060 L 237.000,155.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 269.000,150.060 L 269.000,155.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 331.000,150.060 L 331.000,155.060" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="225.000" y="159.060" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Todos: caja 500×600×80 empotrada, 2 bases de enchufe. Se elimina el armario exterior IP55 de ZC2.</text>
+<text x="225.000" y="159.060" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Todos: caja 500×600×80 empotrada en el interior, 2 bases de enchufe. Acometidas desde RS5-S (LC1), RITU (ZC1) y RS4-S (ZC2).</text>
 </g>
 </svg>

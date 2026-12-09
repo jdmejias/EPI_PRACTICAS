@@ -243,8 +243,8 @@
 <text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 9/16</text>
 <path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesión 2 · Canalización y red interior · Rev. 2</text>
-<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">02/12/2026</text>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesión 2 · Canalización y red interior · Rev. 3</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">09/12/2026</text>
 </g>
 <g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Leyenda, cuadros y notas">
 <text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RED INTERIOR DE USUARIO · VIVIENDA TIPO · PLANTA PRIMERA</text>

@@ -70,10 +70,13 @@ for _i, _px in enumerate([26.0, 40.0, 58.0, 72.0, 90.0, 104.0]):
     HOUSES["V%02d" % (_i + 7)] = ("S", _px)
 HOUSES["V13"] = ("S", 122.0)
 
-GROUPS = [("Pareja 1", "V01", "V02"), ("Pareja 2", "V03", "V04"),
-          ("Pareja 3", "V05", "V06"), ("Pareja 4", "V07", "V08"),
-          ("Pareja 5", "V09", "V10"), ("Pareja 6", "V11", "V12"),
-          ("Grupo 7", "V13", None)]
+# Rev. 3 (indicación del profesor): como máximo 2 usuarios por punto de distribución. El ramal sur se agrupa
+# LC1-V07, V08-V09, V10-V11 y V12-V13; ZC2 tiene punto propio.
+GROUPS = [("Grupo 1", "V01", "V02"), ("Grupo 2", "V03", "V04"),
+          ("Grupo 3", "V05", "V06"), ("Grupo 4", "ZC2", None),
+          ("Grupo 5", "LC1", "V07"), ("Grupo 6", "V08", "V09"),
+          ("Grupo 7", "V10", "V11"), ("Grupo 8", "V12", "V13")]
+GROUP_SPAN = {"LC1": ("S", 2.0, 22.0), "ZC2": ("N", 124.0, 138.0)}   # (fila, x0, x1) de los usuarios no vivienda
 
 # Local comercial y zonas comunes
 LC1 = (3.0, 5.0, 19.0, 15.0)             # 16,00 x 10,00 m, una planta
@@ -625,16 +628,22 @@ def site_texts_general(v):
 def site_groups(v):
     """Agrupación por parejas (capa propia, solo rotulación arquitectónica)."""
     L = "A-AGRUPACION"
+    def span(u):
+        if u in GROUP_SPAN:
+            return GROUP_SPAN[u]
+        row_, px_ = HOUSES[u]
+        return row_, px_, px_ + PARCEL_W
     for gname, a, b in GROUPS:
-        row, px = HOUSES[a]
+        row, x0, x1 = span(a)
         if b:
-            x0, x1 = px, px + 2 * PARCEL_W
+            x1 = span(b)[2]
             txt = "%s · %s–%s" % (gname, a, b)
         else:
-            x0, x1 = px, px + PARCEL_W
             txt = "%s · %s" % (gname, a)
         y = 46.4 if row == "N" else 3.6
         yb = 47.5 if row == "N" else 2.5
+        if a == "ZC2":                     # bajo el gimnasio, para no tapar su rótulo
+            y, yb = 37.2, 36.1
         v.line(L, [(x0 + 0.6, yb), (x1 - 0.6, yb)], stroke="#2c5d8a", sw=0.35)
         for xx in (x0 + 0.6, x1 - 0.6):
             v.line(L, [(xx, yb), (xx, yb + (-0.7 if row == "N" else 0.7))], stroke="#2c5d8a", sw=0.35)
@@ -880,18 +889,19 @@ def general_sheet():
     sh.ptext(L, x + 162, y + 53, "Escala 1:400 (A3)", 2.2)
     # cuadro de agrupación
     X, Y = 17, 262
-    sh.ptext(L, X, Y - 6.5, "AGRUPACIÓN PROPUESTA (preparación de la ICT, sin asignación técnica)", 2.6,
+    sh.ptext(L, X, Y - 6.5, "AGRUPACIÓN DE USUARIOS (máx. 2 por punto de distribución, Rev. 3)", 2.6,
              anchor="start", weight="bold")
     cols = [g[0] for g in GROUPS]
-    w = 37.0
+    w = 32.0
     for i, (gname, a, b) in enumerate(GROUPS):
         cx = X + i * w
         sh.prect(L, cx, Y - 3, w, 6, fill="#eeeeee", sw=0.2)
         sh.prect(L, cx, Y + 3, w, 6, sw=0.2)
         sh.ptext(L, cx + w / 2, Y, gname, 2.3, weight="bold")
-        sh.ptext(L, cx + w / 2, Y + 6, "%s – %s" % (a, b) if b else "V13*", 2.3)
-    sh.ptext(L, X, Y + 13, "* 13 viviendas = 6 parejas + 1 vivienda restante. Asignación resuelta en la Sesión 2: "
-             "V13 se sirve desde RS7 y el local LC1 desde RS8 (ICT-06).", 2.1, anchor="start")
+        sh.ptext(L, cx + w / 2, Y + 6, "%s – %s" % (a, b) if b else "%s*" % a, 2.3)
+    sh.ptext(L, X, Y + 13, "* ZC2 (gimnasio) tiene punto de distribución propio. 13 viviendas + LC1 + ZC2 = 15 usuarios en "
+             "8 grupos; ZC1 se sirve directamente desde el RITU. Registros RS1–RS8 en la Sesión 2 (ICT-06).", 2.1,
+             anchor="start")
     # notas
     X = 287
     sh.ptext(L, X, 180, "NOTAS", 2.8, anchor="start", weight="bold")

@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461377.523773148
+2461384.542326389
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461377.523773148
+2461384.542337963
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-183
+185
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{08821601-9C58-43CC-B7A9-7D9C25A5E079}
+{BFCA3B40-B303-43A4-B12A-E9A8EA6BED05}
   9
 $VERSIONGUID
   2
-{A75AD8F5-D266-415B-BACB-D7FCA4F78D8B}
+{441D1886-A752-4AEC-B128-D3526F21856A}
   9
 $EXTNAMES
 290
@@ -3229,7 +3229,7 @@ ACAD
   0
 APPID
   5
-180
+182
 330
 3
 100
@@ -3243,7 +3243,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-181
+183
 330
 3
 100
@@ -7231,9 +7231,11 @@ AcDbText
  30
 0.0
  40
-1.44
+1.08
   1
-RS
+RS1-S
+ 50
+90.0
  72
 1
  11
@@ -8269,7 +8271,7 @@ AcDbText
  40
 1.3679999999999999
   1
-ARQUETA ENTERRADA 400×400×600
+RS1-I · ARQUETA ENTERRADA 400×400×600
  72
 2
  11
@@ -8727,7 +8729,7 @@ AcDbText
  40
 1.3679999999999999
   1
-REGISTRO DE SUPERFICIE
+RS1-S · REGISTRO SUPERIOR
  11
 173.667
  21
@@ -9813,7 +9815,7 @@ AcDbText
  40
 1.224
   1
-Arqueta enterrada
+RS1-I: arqueta enterrada
  11
 379.0
  21
@@ -9877,7 +9879,7 @@ AcDbText
  40
 1.224
   1
-Registro de superficie en murete
+RS1-S: registro superior en murete
  11
 382.0
  21
@@ -10653,7 +10655,7 @@ AcDbText
  40
 1.656
   1
-Sesión 2 · Canalización y red interior · Rev. 2
+Sesión 2 · Canalización y red interior · Rev. 3
  11
 288.0
  21
@@ -10687,7 +10689,7 @@ AcDbText
  40
 1.656
   1
-02/12/2026
+09/12/2026
  72
 2
  11
@@ -10723,7 +10725,7 @@ AcDbText
  40
 3.5999999999999996
   1
-REGISTRO SECUNDARIO · ARQUETA ENTERRADA + REGISTRO DE SUPERFICIE
+PUNTO DE DISTRIBUCIÓN · ARQUETA ENTERRADA RSn-I + REGISTRO SUPERIOR RSn-S
  11
 20.0
  21
@@ -10757,7 +10759,7 @@ AcDbText
  40
 1.728
   1
-Detalle tipo de RS1–RS8 (Rev. 1, indicación del profesor). Elemento inferior: paso y acceso a los cables de la canalización principal. Elemento superior: alojamiento de derivadores, regletas y cajas de segregación.
+Detalle tipo de RS1–RS8 (2 usuarios como máximo por punto): 8 arquetas RSn-I + 8 registros RSn-S. RSn-I: paso y acceso a los cables de la canalización principal. Elemento superior: alojamiento de derivadores, regletas y cajas de segregación.
  11
 20.0
  21
@@ -11037,7 +11039,7 @@ AcDbText
  40
 2.016
   1
-ELEMENTOS DEL REGISTRO SECUNDARIO (CADA RS1–RS8)
+ELEMENTOS DE CADA PUNTO DE DISTRIBUCIÓN (RS1–RS8)
  11
 210.0
  21
@@ -11365,7 +11367,7 @@ AcDbText
  40
 1.3679999999999999
   1
-Inferior
+RSn-I
  11
 211.2
  21
@@ -11623,7 +11625,7 @@ AcDbText
  40
 1.3679999999999999
   1
-Superior
+RSn-S
  11
 211.2
  21
@@ -11657,7 +11659,7 @@ AcDbText
  40
 1.3679999999999999
   1
-Registro de superficie con puerta y llave
+Registro superior con puerta y llave
  11
 231.2
  21
@@ -12911,7 +12913,7 @@ AcDbText
  40
 1.44
   1
-1. Requisito del profesor: diferenciar en cada punto de distribución un elemento enterrado y otro en superficie.
+1. Requisito del profesor: cada punto de distribución (máx. 2 usuarios) tiene 2 registros físicos, RSn-I enterrado y RSn-S en superficie.
  11
 20.0
  21
@@ -13154,6 +13156,74 @@ AcDbText
 20.0
  21
 64.30000000000001
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+180
+330
+17
+100
+AcDbEntity
+  8
+P-LEYENDA
+420
+0
+100
+AcDbText
+ 10
+20.0
+ 20
+61.19999999999999
+ 30
+0.0
+ 40
+1.44
+  1
+6. Situación (Rev. 3): norte, RS1-S a RS3-S en la medianería de cada pareja y RS4-S frente a ZC2; sur, RS5-S a RS8-S
+ 11
+20.0
+ 21
+61.19999999999999
+ 31
+0.0
+100
+AcDbText
+ 73
+2
+  0
+TEXT
+  5
+181
+330
+17
+100
+AcDbEntity
+  8
+P-LEYENDA
+420
+0
+100
+AcDbText
+ 10
+22.6
+ 20
+58.099999999999994
+ 30
+0.0
+ 40
+1.44
+  1
+en las franjas verdes de 4 m entre parejas (LC1-V07, V08-V09, V10-V11, V12-V13). La arqueta RSn-I queda enfrente.
+ 11
+22.6
+ 21
+58.099999999999994
  31
 0.0
 100
@@ -14251,7 +14321,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-182
+184
   0
 DICTIONARYVAR
   5
@@ -14263,7 +14333,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-02T11:34:14.271360+00:00
+1.4.5 @ 2026-12-09T12:00:57.990313+00:00
   0
 VISUALSTYLE
   5
@@ -14967,7 +15037,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-182
+184
 330
 2D
 100
@@ -14975,7 +15045,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-02T11:34:14.303644+00:00
+1.4.5 @ 2026-12-09T12:00:58.021079+00:00
   0
 ENDSEC
   0

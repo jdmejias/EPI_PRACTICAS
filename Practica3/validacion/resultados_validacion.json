@@ -3,28 +3,28 @@
   "grupo": "RTV",
   "comprobacion": "Niveles TDT 47-70 dBµV",
   "resultado": "CUMPLE",
-  "detalle": "51.3 – 60.3",
+  "detalle": "53.7 – 63.4",
   "tipo": "automática"
  },
  {
   "grupo": "RTV",
   "comprobacion": "Niveles SAT 47-77 dBµV",
   "resultado": "CUMPLE",
-  "detalle": "50.8 – 73.2",
+  "detalle": "51.9 – 71.2",
   "tipo": "automática"
  },
  {
   "grupo": "RTV",
   "comprobacion": "Niveles FM 40-70 dBµV",
   "resultado": "CUMPLE",
-  "detalle": "48.5 – 62.3",
+  "detalle": "47.9 – 63.1",
   "tipo": "automática"
  },
  {
   "grupo": "RTV",
   "comprobacion": "Niveles DAB 30-70 dBµV",
   "resultado": "CUMPLE",
-  "detalle": "38.4 – 50.4",
+  "detalle": "37.4 – 50.3",
   "tipo": "automática"
  },
  {
@@ -45,14 +45,14 @@
   "grupo": "TBA",
   "comprobacion": "Atenuación 86-860 MHz ≤ 36 dB (árbol-rama)",
   "resultado": "CUMPLE",
-  "detalle": "34.9 dB",
+  "detalle": "33.6 dB",
   "tipo": "automática"
  },
  {
   "grupo": "TBA",
   "comprobacion": "Atenuación 5-65 MHz ≤ 29 dB (árbol-rama)",
   "resultado": "CUMPLE",
-  "detalle": "27.1 dB",
+  "detalle": "26.8 dB",
   "tipo": "automática"
  },
  {
@@ -73,7 +73,7 @@
   "grupo": "FO",
   "comprobacion": "Cajas de segregación de 4 fibras suficientes en cada RS",
   "resultado": "CUMPLE",
-  "detalle": "{'RS1': 1, 'RS2': 1, 'RS3': 2, 'RS4': 1, 'RS5': 1, 'RS6': 1, 'RS7': 1, 'RS8': 1}",
+  "detalle": "{'RS1': 1, 'RS2': 1, 'RS3': 1, 'RS4': 1, 'RS5': 1, 'RS6': 1, 'RS7': 1, 'RS8': 1}",
   "tipo": "automática"
  },
  {
@@ -108,7 +108,7 @@
   "grupo": "Canalización",
   "comprobacion": "Principal: ≤ 30 m entre registros",
   "resultado": "CUMPLE",
-  "detalle": "máx. 22.0 m",
+  "detalle": "máx. 21.9 m",
   "tipo": "automática"
  },
  {
@@ -157,7 +157,147 @@
   "grupo": "Mediciones",
   "comprobacion": "Códigos de partida únicos y correlativos",
   "resultado": "CUMPLE",
-  "detalle": "63 partidas",
+  "detalle": "62 partidas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Exactamente 13 viviendas, 1 local y 2 zonas comunes edificadas",
+  "resultado": "CUMPLE",
+  "detalle": "13 viv., 1 local, 2 EC",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Todos los usuarios servidos una sola vez (sin omisiones ni duplicados)",
+  "resultado": "CUMPLE",
+  "detalle": "16 usuarios",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Ningún punto de distribución atiende a más de 2 usuarios",
+  "resultado": "CUMPLE",
+  "detalle": "RS1:2, RS2:2, RS3:2, RS4:1, RS5:2, RS6:2, RS7:2, RS8:2",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "ZC2 tiene su propio punto de distribución",
+  "resultado": "CUMPLE",
+  "detalle": "RS4",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "El local LC1 comparte punto con una vivienda",
+  "resultado": "CUMPLE",
+  "detalle": "LC1, V07",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Cada punto tiene sus 2 registros físicos (RSn-I y RSn-S) con nombre único",
+  "resultado": "CUMPLE",
+  "detalle": "8 arquetas RSn-I + 8 registros RSn-S",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Presupuesto: 1 registro superior por punto y arquetas = RCD1 + RCD2 + RSn-I + AI",
+  "resultado": "CUMPLE",
+  "detalle": "8 registros superiores · 16 arquetas enterradas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Identificadores de registros únicos",
+  "resultado": "CUMPLE",
+  "detalle": "30 identificadores",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Las cuatro redes usan los mismos puntos de distribución",
+  "resultado": "CUMPLE",
+  "detalle": "RS1, RS2, RS3, RS4, RS5, RS6, RS7, RS8",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Conexiones realizables: salidas = usuarios + cargas de 75 Ω (RTV y TBA)",
+  "resultado": "CUMPLE",
+  "detalle": "RTV OK · TBA OK",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Sin elementos de 4 salidas innecesarios (máx. 2 usuarios por punto)",
+  "resultado": "CUMPLE",
+  "detalle": "todos los derivadores y repartidores son de 2 salidas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Una única cabecera RTV (1 mezclador 3E/2S y 1 equipo de amplificación)",
+  "resultado": "CUMPLE",
+  "detalle": "1 mezclador · 1 equipo monocanal",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Repartidores del RITU justificados: 2 salidas de mezclador × 2 ramales = 4 troncales",
+  "resultado": "CUMPLE",
+  "detalle": "1 repartidor por cable en el RITU",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Criterio de los 30 pares aplicado (≥ 30 → multipares en árbol-rama)",
+  "resultado": "CUMPLE",
+  "detalle": "40 pares con reserva ≥ 30",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Cable multipar de 25 pares suficiente en cada ramal con reserva del 20 %",
+  "resultado": "CUMPLE",
+  "detalle": "Norte 14×1,2=16.8 · Sur 17×1,2=20.4",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Mejor y peor toma identificadas en cada PAU con su estancia",
+  "resultado": "CUMPLE",
+  "detalle": "16 PAU",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Excel general: hoja Ramales con 2 usuarios como máximo por punto",
+  "resultado": "CUMPLE",
+  "detalle": "8 puntos",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Presupuesto (PDF) = mediciones del diseño",
+  "resultado": "CUMPLE",
+  "detalle": "71.509,88 €",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Presentación final con exactamente 11 diapositivas",
+  "resultado": "CUMPLE",
+  "detalle": "11 diapositivas",
+  "tipo": "automática"
+ },
+ {
+  "grupo": "Rev. 3",
+  "comprobacion": "Guía de las cinco correcciones del profesor",
+  "resultado": "CUMPLE",
+  "detalle": "Defensa/Guia_Correcciones_Profesor.pdf",
   "tipo": "automática"
  },
  {
@@ -220,7 +360,7 @@
   "grupo": "Documentos",
   "comprobacion": "Memoria/Memoria_Tecnica_ICT.pdf generado",
   "resultado": "CUMPLE",
-  "detalle": "40 páginas",
+  "detalle": "41 páginas",
   "tipo": "automática"
  },
  {
@@ -234,14 +374,14 @@
   "grupo": "Coherencia",
   "comprobacion": "La memoria recoge el valor de margen RTV",
   "resultado": "CUMPLE",
-  "detalle": "3,8",
+  "detalle": "4,9",
   "tipo": "automática"
  },
  {
   "grupo": "Coherencia",
   "comprobacion": "La memoria recoge el valor de atenuación TBA",
   "resultado": "CUMPLE",
-  "detalle": "34,9",
+  "detalle": "33,6",
   "tipo": "automática"
  },
  {
@@ -437,7 +577,7 @@
   "grupo": "CAST60",
   "comprobacion": "Estado declarado coherente con los archivos reales",
   "resultado": "CUMPLE",
-  "detalle": "pendiente: 0 capturas, 1 .rtv",
+  "detalle": "pendiente: 0 capturas, 0 .rtv",
   "tipo": "automática"
  },
  {
@@ -465,7 +605,7 @@
   "grupo": "Criterio humano",
   "comprobacion": "Simulación CAST60",
   "resultado": "MANUAL",
-  "detalle": "programa instalado; simulación pendiente de ejecutar en la interfaz gráfica; guía en Sesion3/CAST60",
+  "detalle": "programa instalado; simulación de la Rev. 3 pendiente de ejecutar en la interfaz gráfica (guía actualizada en Sesion3/CAST60; el .rtv del 04/12 es de la agrupación anterior)",
   "tipo": "manual"
  },
  {

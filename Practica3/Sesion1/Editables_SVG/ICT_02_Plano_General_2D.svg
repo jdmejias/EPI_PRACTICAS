@@ -115,31 +115,35 @@
 <path d="M 116.000,36.250 L 183.000,36.250" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 116.000,36.250 L 116.000,38.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 183.000,36.250 L 183.000,38.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="149.500" y="39.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Pareja 1 · V01–V02</text>
+<text x="149.500" y="39.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 1 · V01–V02</text>
 <path d="M 196.000,36.250 L 263.000,36.250" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 196.000,36.250 L 196.000,38.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 263.000,36.250 L 263.000,38.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="229.500" y="39.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Pareja 2 · V03–V04</text>
+<text x="229.500" y="39.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 2 · V03–V04</text>
 <path d="M 276.000,36.250 L 343.000,36.250" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 276.000,36.250 L 276.000,38.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 343.000,36.250 L 343.000,38.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="309.500" y="39.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Pareja 3 · V05–V06</text>
-<path d="M 116.000,148.750 L 183.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 116.000,148.750 L 116.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 183.000,148.750 L 183.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="149.500" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Pareja 4 · V07–V08</text>
-<path d="M 196.000,148.750 L 263.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 196.000,148.750 L 196.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 263.000,148.750 L 263.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="229.500" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Pareja 5 · V09–V10</text>
-<path d="M 276.000,148.750 L 343.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 276.000,148.750 L 276.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 343.000,148.750 L 343.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="309.500" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Pareja 6 · V11–V12</text>
-<path d="M 356.000,148.750 L 388.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<path d="M 356.000,148.750 L 356.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="309.500" y="39.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 3 · V05–V06</text>
+<path d="M 361.000,64.750 L 393.000,64.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 361.000,64.750 L 361.000,66.500" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 393.000,64.750 L 393.000,66.500" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="377.000" y="62.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 4 · ZC2</text>
+<path d="M 56.000,148.750 L 148.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 56.000,148.750 L 56.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 148.000,148.750 L 148.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="102.000" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 5 · LC1–V07</text>
+<path d="M 151.000,148.750 L 228.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 151.000,148.750 L 151.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 228.000,148.750 L 228.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="189.500" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 6 · V08–V09</text>
+<path d="M 231.000,148.750 L 308.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 231.000,148.750 L 231.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 308.000,148.750 L 308.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="269.500" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 7 · V10–V11</text>
+<path d="M 311.000,148.750 L 388.000,148.750" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M 311.000,148.750 L 311.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
 <path d="M 388.000,148.750 L 388.000,147.000" fill="none" stroke="#2c5d8a" stroke-width="0.350" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="372.000" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 7 · V13</text>
+<text x="349.500" y="146.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#2c5d8a" stroke="#ffffff" stroke-width="0.77" stroke-linejoin="round" paint-order="stroke">Grupo 8 · V12–V13</text>
 </g>
 <g id="A-COTAS" inkscape:groupmode="layer" inkscape:label="A-COTAS | Cotas" style="display:inline">
 <path d="M 49.500,156.000 L 49.500,163.000" fill="none" stroke="#000" stroke-width="0.130" stroke-linejoin="miter" stroke-miterlimit="4"/>
@@ -340,36 +344,40 @@
 <text x="207.000" y="243.200" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20</text>
 <text x="210.000" y="239.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">m</text>
 <text x="179.000" y="249.000" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Escala 1:400 (A3)</text>
-<text x="17.000" y="255.500" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">AGRUPACIÓN PROPUESTA (preparación de la ICT, sin asignación técnica)</text>
-<rect x="17.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="17.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="35.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Pareja 1</text>
-<text x="35.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V01 – V02</text>
-<rect x="54.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="54.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="72.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Pareja 2</text>
-<text x="72.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V03 – V04</text>
-<rect x="91.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="91.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="109.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Pareja 3</text>
-<text x="109.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V05 – V06</text>
-<rect x="128.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="128.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="146.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Pareja 4</text>
-<text x="146.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V07 – V08</text>
-<rect x="165.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="165.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="183.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Pareja 5</text>
-<text x="183.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V09 – V10</text>
-<rect x="202.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="202.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="220.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Pareja 6</text>
-<text x="220.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V11 – V12</text>
-<rect x="239.000" y="259.000" width="37.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<rect x="239.000" y="265.000" width="37.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
-<text x="257.500" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 7</text>
-<text x="257.500" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V13*</text>
-<text x="17.000" y="275.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">* 13 viviendas = 6 parejas + 1 vivienda restante. Asignación resuelta en la Sesión 2: V13 se sirve desde RS7 y el local LC1 desde RS8 (ICT-06).</text>
+<text x="17.000" y="255.500" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">AGRUPACIÓN DE USUARIOS (máx. 2 por punto de distribución, Rev. 3)</text>
+<rect x="17.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="17.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="33.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 1</text>
+<text x="33.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V01 – V02</text>
+<rect x="49.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="49.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="65.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 2</text>
+<text x="65.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V03 – V04</text>
+<rect x="81.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="81.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="97.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 3</text>
+<text x="97.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V05 – V06</text>
+<rect x="113.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="113.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="129.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 4</text>
+<text x="129.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">ZC2*</text>
+<rect x="145.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="145.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="161.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 5</text>
+<text x="161.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">LC1 – V07</text>
+<rect x="177.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="177.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="193.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 6</text>
+<text x="193.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V08 – V09</text>
+<rect x="209.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="209.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="225.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 7</text>
+<text x="225.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V10 – V11</text>
+<rect x="241.000" y="259.000" width="32.000" height="6.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<rect x="241.000" y="265.000" width="32.000" height="6.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<text x="257.000" y="262.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">Grupo 8</text>
+<text x="257.000" y="268.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V12 – V13</text>
+<text x="17.000" y="275.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">* ZC2 (gimnasio) tiene punto de distribución propio. 13 viviendas + LC1 + ZC2 = 15 usuarios en 8 grupos; ZC1 se sirve directamente desde el RITU. Registros RS1–RS8 en la Sesión 2 (ICT-06).</text>
 <text x="287.000" y="180.000" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">NOTAS</text>
 <text x="287.000" y="186.500" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">1. Cotas en metros. Dimensiones de diseño propuestas</text>
 <text x="289.795" y="189.940" font-family="Arial, Helvetica, sans-serif" font-size="2.15" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">(hipótesis), mantenidas en todos los planos y en el 3D.</text>

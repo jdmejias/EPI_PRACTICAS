@@ -3,52 +3,81 @@
 <title>ICT-12 - Esquema red coaxial TBA</title>
 <rect id="fondo" x="0" y="0" width="420" height="297" fill="#ffffff"/>
 <g id="ICT-ESQUEMA" inkscape:groupmode="layer" inkscape:label="ICT-ESQUEMA | Esquema de principio: equipos, registros y cables">
-<rect x="20.000" y="98.000" width="62.000" height="64.000" fill="#eaf3fb" stroke="#1d4e89" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 82.000,130.000 L 100.000,130.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 100.000,88.000 L 100.000,170.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="100.000" cy="130.000" r="2.200" fill="#e6e6e6" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 100.000,88.000 L 258.000,88.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 100.000,170.000 L 285.000,170.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="153.000" y="83.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 160.000,83.000 L 160.000,70.500 L 149.500,70.500 L 149.500,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 160.000,83.000 L 160.000,70.500 L 170.500,70.500 L 170.500,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="198.000" y="83.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 205.000,83.000 L 205.000,70.500 L 194.500,70.500 L 194.500,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 205.000,83.000 L 205.000,70.500 L 215.500,70.500 L 215.500,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="251.000" y="83.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 258.000,83.000 L 258.000,70.500 L 237.000,70.500 L 237.000,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 258.000,83.000 L 258.000,70.500 L 258.000,70.500 L 258.000,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 258.000,83.000 L 258.000,70.500 L 279.000,70.500 L 279.000,58.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="153.000" y="165.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 160.000,175.000 L 160.000,183.500 L 149.500,183.500 L 149.500,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 160.000,175.000 L 160.000,183.500 L 170.500,183.500 L 170.500,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="198.000" y="165.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 205.000,175.000 L 205.000,183.500 L 194.500,183.500 L 194.500,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 205.000,175.000 L 205.000,183.500 L 215.500,183.500 L 215.500,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="243.000" y="165.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 250.000,175.000 L 250.000,183.500 L 239.500,183.500 L 239.500,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<path d="M 250.000,175.000 L 250.000,183.500 L 260.500,183.500 L 260.500,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="278.000" y="165.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 285.000,175.000 L 285.000,183.500 L 285.000,183.500 L 285.000,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="118.000" y="165.000" width="14.000" height="10.000" fill="#eef5e8" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 125.000,175.000 L 125.000,183.500 L 125.000,183.500 L 125.000,192.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
-<rect x="140.000" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="161.000" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="185.000" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="206.000" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="227.500" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="248.500" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="269.500" y="44.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="140.000" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="161.000" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="185.000" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="206.000" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="230.000" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="251.000" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="275.500" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="115.500" y="192.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="31.500" y="188.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 41.000,162.000 L 41.000,188.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<rect x="20.000" y="98.000" width="62.000" height="62.000" fill="#eaf3fb" stroke="#1d4e89" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 82.000,129.000 L 100.000,129.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100.000,96.000 L 100.000,162.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="97.800" y="126.800" width="4.400" height="4.400" fill="#e6e6e6" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="97.800" y="159.800" width="4.400" height="4.400" fill="#e6e6e6" stroke="#000" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100.000,96.000 L 130.500,96.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 141.500,96.000 L 176.500,96.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 187.500,96.000 L 222.500,96.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 233.500,96.000 L 268.500,96.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100.000,162.000 L 130.500,162.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 141.500,162.000 L 176.500,162.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 187.500,162.000 L 222.500,162.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 233.500,162.000 L 268.500,162.000" fill="none" stroke="#548235" stroke-width="0.900" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 133.800,93.000 L 133.800,84.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 138.200,84.500 L 138.200,93.000" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="130.500" y="93.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="127.000" y="73.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 136.000,73.500 L 136.000,63.750 L 125.500,63.750 L 125.500,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 136.000,73.500 L 136.000,63.750 L 146.500,63.750 L 146.500,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 179.800,93.000 L 179.800,84.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 184.200,84.500 L 184.200,93.000" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="176.500" y="93.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="173.000" y="73.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 182.000,73.500 L 182.000,63.750 L 171.500,63.750 L 171.500,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 182.000,73.500 L 182.000,63.750 L 192.500,63.750 L 192.500,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 225.800,93.000 L 225.800,84.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 230.200,84.500 L 230.200,93.000" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="222.500" y="93.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="219.000" y="73.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 228.000,73.500 L 228.000,63.750 L 217.500,63.750 L 217.500,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 228.000,73.500 L 228.000,63.750 L 238.500,63.750 L 238.500,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 271.800,93.000 L 271.800,84.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="268.500" y="93.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="265.000" y="73.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 274.000,73.500 L 274.000,63.750 L 274.000,63.750 L 274.000,54.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 133.800,165.000 L 133.800,173.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 138.200,173.500 L 138.200,165.000" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="130.500" y="159.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="127.000" y="173.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 136.000,184.500 L 136.000,190.250 L 125.500,190.250 L 125.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 136.000,184.500 L 136.000,190.250 L 146.500,190.250 L 146.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 179.800,165.000 L 179.800,173.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 184.200,173.500 L 184.200,165.000" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="176.500" y="159.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="173.000" y="173.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 182.000,184.500 L 182.000,190.250 L 171.500,190.250 L 171.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 182.000,184.500 L 182.000,190.250 L 192.500,190.250 L 192.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 225.800,165.000 L 225.800,173.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 230.200,173.500 L 230.200,165.000" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="222.500" y="159.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="219.000" y="173.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 228.000,184.500 L 228.000,190.250 L 217.500,190.250 L 217.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 228.000,184.500 L 228.000,190.250 L 238.500,190.250 L 238.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 271.800,165.000 L 271.800,173.500" fill="none" stroke="#548235" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="268.500" y="159.000" width="11.000" height="6.000" fill="#ffffff" stroke="#000" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.2,0.5"/>
+<rect x="265.000" y="173.500" width="18.000" height="11.000" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.550" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 274.000,184.500 L 274.000,190.250 L 263.500,190.250 L 263.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<path d="M 274.000,184.500 L 274.000,190.250 L 284.500,190.250 L 284.500,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
+<rect x="116.000" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="137.000" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="162.000" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="183.000" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="208.000" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="229.000" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="264.500" y="40.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="116.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="137.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="162.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="183.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="208.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="229.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="254.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="275.000" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="31.500" y="196.000" width="19.000" height="14.000" fill="#fde3df" stroke="#7a1f14" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 41.000,160.000 L 41.000,196.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
 </g>
 <g id="ICT-TEXTOS" inkscape:groupmode="layer" inkscape:label="ICT-TEXTOS | Rótulos">
 <text x="51.000" y="102.000" font-family="Arial, Helvetica, sans-serif" font-size="3.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1d4e89">RITU (ZC1)</text>
@@ -62,98 +91,115 @@
 <text x="22.500" y="129.525" font-family="Arial, Helvetica, sans-serif" font-size="2.05" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">sin reserva (plantilla del profesor)</text>
 <text x="22.500" y="132.600" font-family="Arial, Helvetica, sans-serif" font-size="2.05" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Árbol-rama: &gt; 10 PAU en unifamiliares</text>
 <text x="22.500" y="135.675" font-family="Arial, Helvetica, sans-serif" font-size="2.05" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">(anexo II 4.3.1)</text>
-<text x="103.400" y="130.100" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RCD1</text>
-<text x="130.000" y="85.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 52,4 m</text>
-<text x="182.500" y="85.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
-<text x="231.500" y="85.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
-<text x="97.500" y="88.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#548235">Ramal Norte</text>
-<text x="117.000" y="167.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 23,7 m</text>
-<text x="142.500" y="172.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 37,2 m</text>
-<text x="182.500" y="172.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
-<text x="227.500" y="172.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
-<text x="267.500" y="172.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">RG-11 · 22,0 m</text>
-<text x="97.500" y="170.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#548235">Ramal Sur</text>
-<text x="91.000" y="127.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">2 × RG-11</text>
-<text x="160.000" y="85.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS1</text>
-<text x="160.000" y="89.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 20 dB</text>
-<text x="149.500" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="170.500" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="205.000" y="85.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS2</text>
-<text x="205.000" y="89.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 15 dB</text>
-<text x="194.500" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="215.500" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="258.000" y="85.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS3</text>
-<text x="258.000" y="89.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Rep. 4 s. (final)</text>
-<text x="237.000" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="258.000" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="279.000" y="68.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">2 × RG-6</text>
-<text x="160.000" y="167.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS4</text>
-<text x="160.000" y="171.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 20 dB</text>
-<text x="149.500" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="170.500" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="205.000" y="167.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS5</text>
-<text x="205.000" y="171.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 15 dB</text>
-<text x="194.500" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="215.500" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="250.000" y="167.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS6</text>
-<text x="250.000" y="171.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 10 dB</text>
-<text x="239.500" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="260.500" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="285.000" y="167.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS7</text>
-<text x="285.000" y="171.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Rep. 2 s. (final)</text>
-<text x="285.000" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="125.000" y="167.800" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS8</text>
-<text x="125.000" y="171.900" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 20 dB</text>
-<text x="125.000" y="185.500" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
-<text x="149.500" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V01</text>
-<text x="149.500" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="149.500" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="170.500" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V02</text>
-<text x="170.500" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="170.500" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="194.500" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V03</text>
-<text x="194.500" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="194.500" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="215.500" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V04</text>
-<text x="215.500" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="215.500" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="237.000" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V05</text>
-<text x="237.000" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="237.000" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="258.000" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V06</text>
-<text x="258.000" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="258.000" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="279.000" y="46.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR ZC2</text>
-<text x="279.000" y="50.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 PAU coaxiales</text>
-<text x="279.000" y="52.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1 toma TBA</text>
-<text x="149.500" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V07</text>
-<text x="149.500" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="149.500" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="170.500" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V08</text>
-<text x="170.500" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="170.500" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="194.500" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V09</text>
-<text x="194.500" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="194.500" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="215.500" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V10</text>
-<text x="215.500" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="215.500" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="239.500" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V11</text>
-<text x="239.500" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="239.500" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="260.500" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V12</text>
-<text x="260.500" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="260.500" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="285.000" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V13</text>
-<text x="285.000" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="285.000" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
-<text x="125.000" y="194.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR LC1</text>
-<text x="125.000" y="198.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
-<text x="125.000" y="200.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">sin red interior</text>
-<text x="41.000" y="190.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR ZC1</text>
-<text x="41.000" y="194.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 PAU coaxiales</text>
-<text x="41.000" y="196.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1 toma TBA</text>
-<text x="42.500" y="175.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.54" stroke-linejoin="round" paint-order="stroke">2 × RG-6</text>
+<text x="103.400" y="129.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RCD1</text>
+<text x="103.400" y="159.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RCD2</text>
+<text x="118.000" y="98.900" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 52,4 m</text>
+<text x="159.000" y="98.900" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
+<text x="205.000" y="98.900" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
+<text x="251.000" y="98.900" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 21,8 m</text>
+<text x="96.000" y="96.000" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#548235">Ramal Norte</text>
+<text x="118.000" y="159.700" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 44,9 m</text>
+<text x="159.000" y="159.700" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
+<text x="205.000" y="159.700" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
+<text x="251.000" y="159.700" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">RG-11 · 32,0 m</text>
+<text x="96.000" y="165.600" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="bold" text-anchor="end" dominant-baseline="central" fill="#548235">Ramal Sur</text>
+<text x="91.000" y="126.600" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.61" stroke-linejoin="round" paint-order="stroke">2 × RG-11</text>
+<text x="139.600" y="89.350" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube y baja</text>
+<text x="136.000" y="96.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS1-I</text>
+<text x="136.000" y="77.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS1-S</text>
+<text x="136.000" y="81.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 20 dB</text>
+<text x="125.500" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="146.500" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="185.600" y="89.350" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube y baja</text>
+<text x="182.000" y="96.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS2-I</text>
+<text x="182.000" y="77.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS2-S</text>
+<text x="182.000" y="81.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 15 dB</text>
+<text x="171.500" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="192.500" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="231.600" y="89.350" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube y baja</text>
+<text x="228.000" y="96.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS3-I</text>
+<text x="228.000" y="77.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS3-S</text>
+<text x="228.000" y="81.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 10 dB</text>
+<text x="217.500" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="238.500" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="277.600" y="89.350" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube</text>
+<text x="274.000" y="96.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS4-I</text>
+<text x="274.000" y="77.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS4-S</text>
+<text x="274.000" y="81.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Rep. 2 s. (final)</text>
+<text x="274.000" y="61.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">2 × RG-6</text>
+<text x="139.600" y="169.850" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube y baja</text>
+<text x="136.000" y="162.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS5-I</text>
+<text x="136.000" y="177.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS5-S</text>
+<text x="136.000" y="181.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 20 dB</text>
+<text x="125.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="146.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="185.600" y="169.850" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube y baja</text>
+<text x="182.000" y="162.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS6-I</text>
+<text x="182.000" y="177.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS6-S</text>
+<text x="182.000" y="181.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 15 dB</text>
+<text x="171.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="192.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="231.600" y="169.850" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube y baja</text>
+<text x="228.000" y="162.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS7-I</text>
+<text x="228.000" y="177.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS7-S</text>
+<text x="228.000" y="181.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. · 10 dB</text>
+<text x="217.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="238.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="277.600" y="169.850" font-family="Arial, Helvetica, sans-serif" font-size="1.35" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#555" stroke="#ffffff" stroke-width="0.47" stroke-linejoin="round" paint-order="stroke">sube</text>
+<text x="274.000" y="162.800" font-family="Arial, Helvetica, sans-serif" font-size="1.80" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">RS8-I</text>
+<text x="274.000" y="177.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#1b5e20">RS8-S</text>
+<text x="274.000" y="181.200" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Rep. 2 s. (final)</text>
+<text x="263.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="284.500" y="192.850" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.52" stroke-linejoin="round" paint-order="stroke">RG-6</text>
+<text x="125.500" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V01</text>
+<text x="125.500" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="125.500" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="146.500" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V02</text>
+<text x="146.500" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="146.500" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="171.500" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V03</text>
+<text x="171.500" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="171.500" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="192.500" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V04</text>
+<text x="192.500" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="192.500" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="217.500" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V05</text>
+<text x="217.500" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="217.500" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="238.500" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V06</text>
+<text x="238.500" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="238.500" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="274.000" y="42.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR ZC2</text>
+<text x="274.000" y="46.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 PAU coaxiales</text>
+<text x="274.000" y="48.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1 toma TBA</text>
+<text x="125.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR LC1</text>
+<text x="125.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="125.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">sin red interior</text>
+<text x="146.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V07</text>
+<text x="146.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="146.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="171.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V08</text>
+<text x="171.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="171.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="192.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V09</text>
+<text x="192.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="192.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="217.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V10</text>
+<text x="217.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="217.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="238.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V11</text>
+<text x="238.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="238.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="263.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V12</text>
+<text x="263.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="263.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="284.500" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR V13</text>
+<text x="284.500" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">PAU coaxial</text>
+<text x="284.500" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Dist. 2 s. → 2 tomas</text>
+<text x="41.000" y="198.600" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#7a1f14">RTR ZC1</text>
+<text x="41.000" y="202.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2 PAU coaxiales</text>
+<text x="41.000" y="204.325" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1 toma TBA</text>
+<text x="42.500" y="178.000" font-family="Arial, Helvetica, sans-serif" font-size="1.55" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#548235" stroke="#ffffff" stroke-width="0.54" stroke-linejoin="round" paint-order="stroke">2 × RG-6</text>
 </g>
 <g id="P-MARCO" inkscape:groupmode="layer" inkscape:label="P-MARCO | Marco y cajetín">
 <rect x="10.000" y="10.000" width="400.000" height="277.000" fill="none" stroke="#000" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
@@ -172,12 +218,12 @@
 <text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 12/16</text>
 <path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 2</text>
-<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">02/12/2026</text>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 3</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">09/12/2026</text>
 </g>
 <g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Títulos, leyenda, cuadros y notas">
 <text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">ESQUEMA DE LA RED DE CABLES COAXIALES (CC) · SERVICIOS TBA</text>
-<text x="20.000" y="26.000" font-family="Arial, Helvetica, sans-serif" font-size="2.50" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Red en árbol-rama de 5–1000 MHz con retorno: troncales RG-11 por la canalización principal, derivadores en el registro de superficie de cada RS y una acometida RG-6 por PAU (dos en estancias comunes).</text>
+<text x="20.000" y="26.000" font-family="Arial, Helvetica, sans-serif" font-size="2.50" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Red en árbol-rama de 5–1000 MHz con retorno: troncales RG-11 por la principal (arquetas RSn-I), un derivador en cada registro superior RSn-S (repartidor al final de ramal) y una acometida RG-6 por PAU (dos en estancias comunes).</text>
 <text x="300.000" y="36.000" font-family="Arial, Helvetica, sans-serif" font-size="2.50" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">ATENUACIÓN RITU → PAU (dB) · anexo II 6.4.2</text>
 <rect x="300.000" y="39.000" width="88.000" height="4.000" fill="#eeeeee" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="41.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#000">PAU</text>
@@ -253,10 +299,10 @@
 <text x="306.000" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V05</text>
 <text x="318.000" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS3</text>
 <text x="330.000" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16,0</text>
-<text x="355.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,4</text>
-<text x="368.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,3</text>
-<text x="381.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,6</text>
+<text x="342.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,0</text>
+<text x="355.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,4</text>
+<text x="368.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,3</text>
+<text x="381.500" y="61.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">33,6</text>
 <path d="M 312.000,59.000 L 312.000,63.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,59.000 L 324.000,63.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,59.000 L 336.000,63.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -267,10 +313,10 @@
 <text x="306.000" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V06</text>
 <text x="318.000" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS3</text>
 <text x="330.000" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16,0</text>
-<text x="355.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,3</text>
-<text x="368.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,3</text>
-<text x="381.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,5</text>
+<text x="342.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,0</text>
+<text x="355.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,3</text>
+<text x="368.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,3</text>
+<text x="381.500" y="65.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">33,5</text>
 <path d="M 312.000,63.000 L 312.000,67.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,63.000 L 324.000,67.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,63.000 L 336.000,67.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -279,12 +325,12 @@
 <path d="M 375.000,63.000 L 375.000,67.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="67.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">ZC2</text>
-<text x="318.000" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS3</text>
+<text x="318.000" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS4</text>
 <text x="330.000" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">2</text>
-<text x="342.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16,3</text>
-<text x="355.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">19,0</text>
-<text x="368.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">21,1</text>
-<text x="381.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,5</text>
+<text x="342.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">13,1</text>
+<text x="355.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">15,8</text>
+<text x="368.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,4</text>
+<text x="381.500" y="69.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,2</text>
 <path d="M 312.000,67.000 L 312.000,71.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,67.000 L 324.000,71.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,67.000 L 336.000,71.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -293,12 +339,12 @@
 <path d="M 375.000,67.000 L 375.000,71.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="71.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">LC1</text>
-<text x="318.000" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS8</text>
+<text x="318.000" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS5</text>
 <text x="330.000" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">24,3</text>
-<text x="355.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">24,9</text>
-<text x="368.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,0</text>
-<text x="381.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">28,0</text>
+<text x="342.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">24,7</text>
+<text x="355.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">26,0</text>
+<text x="368.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">26,3</text>
+<text x="381.500" y="73.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">32,9</text>
 <path d="M 312.000,71.000 L 312.000,75.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,71.000 L 324.000,75.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,71.000 L 336.000,75.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -307,12 +353,12 @@
 <path d="M 375.000,71.000 L 375.000,75.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="75.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V07</text>
-<text x="318.000" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS4</text>
+<text x="318.000" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS5</text>
 <text x="330.000" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,6</text>
-<text x="355.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">27,1</text>
-<text x="368.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">27,9</text>
-<text x="381.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,7</text>
+<text x="342.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">24,5</text>
+<text x="355.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,7</text>
+<text x="368.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,9</text>
+<text x="381.500" y="77.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,5</text>
 <path d="M 312.000,75.000 L 312.000,79.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,75.000 L 324.000,79.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,75.000 L 336.000,79.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -321,12 +367,12 @@
 <path d="M 375.000,75.000 L 375.000,79.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="79.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V08</text>
-<text x="318.000" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS4</text>
+<text x="318.000" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS6</text>
 <text x="330.000" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,6</text>
-<text x="355.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">27,1</text>
-<text x="368.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">27,9</text>
-<text x="381.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,8</text>
+<text x="342.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,8</text>
+<text x="355.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,5</text>
+<text x="368.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">23,3</text>
+<text x="381.500" y="81.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,5</text>
 <path d="M 312.000,79.000 L 312.000,83.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,79.000 L 324.000,83.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,79.000 L 336.000,83.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -335,12 +381,12 @@
 <path d="M 375.000,79.000 L 375.000,83.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="83.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V09</text>
-<text x="318.000" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS5</text>
+<text x="318.000" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS6</text>
 <text x="330.000" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">21,9</text>
-<text x="355.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">23,8</text>
-<text x="368.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,3</text>
-<text x="381.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,8</text>
+<text x="342.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,8</text>
+<text x="355.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,5</text>
+<text x="368.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">23,3</text>
+<text x="381.500" y="85.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,6</text>
 <path d="M 312.000,83.000 L 312.000,87.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,83.000 L 324.000,87.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,83.000 L 336.000,87.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -349,12 +395,12 @@
 <path d="M 375.000,83.000 L 375.000,87.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="87.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V10</text>
-<text x="318.000" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS5</text>
+<text x="318.000" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS7</text>
 <text x="330.000" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">21,9</text>
-<text x="355.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">23,9</text>
-<text x="368.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">25,3</text>
-<text x="381.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,8</text>
+<text x="342.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">17,0</text>
+<text x="355.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">19,3</text>
+<text x="368.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,7</text>
+<text x="381.500" y="89.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,6</text>
 <path d="M 312.000,87.000 L 312.000,91.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,87.000 L 324.000,91.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,87.000 L 336.000,91.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -363,12 +409,12 @@
 <path d="M 375.000,87.000 L 375.000,91.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="91.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V11</text>
-<text x="318.000" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS6</text>
+<text x="318.000" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS7</text>
 <text x="330.000" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,1</text>
-<text x="355.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,6</text>
-<text x="368.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,7</text>
-<text x="381.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,8</text>
+<text x="342.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">17,0</text>
+<text x="355.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">19,3</text>
+<text x="368.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,7</text>
+<text x="381.500" y="93.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">31,6</text>
 <path d="M 312.000,91.000 L 312.000,95.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,91.000 L 324.000,95.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,91.000 L 336.000,95.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -377,12 +423,12 @@
 <path d="M 375.000,91.000 L 375.000,95.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="95.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V12</text>
-<text x="318.000" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS6</text>
+<text x="318.000" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS8</text>
 <text x="330.000" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,1</text>
-<text x="355.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">20,7</text>
-<text x="368.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">22,7</text>
-<text x="381.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">34,9</text>
+<text x="342.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">12,2</text>
+<text x="355.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">15,0</text>
+<text x="368.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">17,1</text>
+<text x="381.500" y="97.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">30,6</text>
 <path d="M 312.000,95.000 L 312.000,99.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,95.000 L 324.000,99.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,95.000 L 336.000,99.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -391,12 +437,12 @@
 <path d="M 375.000,95.000 L 375.000,99.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="300.000" y="99.000" width="88.000" height="4.000" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="306.000" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">V13</text>
-<text x="318.000" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS7</text>
+<text x="318.000" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">RS8</text>
 <text x="330.000" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
-<text x="342.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">13,2</text>
-<text x="355.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">16,1</text>
-<text x="368.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">18,7</text>
-<text x="381.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">32,4</text>
+<text x="342.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">12,2</text>
+<text x="355.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">15,1</text>
+<text x="368.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">17,1</text>
+<text x="381.500" y="101.000" font-family="Arial, Helvetica, sans-serif" font-size="1.75" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">30,7</text>
 <path d="M 312.000,99.000 L 312.000,103.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 324.000,99.000 L 324.000,103.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 336.000,99.000 L 336.000,103.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
@@ -417,8 +463,8 @@
 <path d="M 349.000,103.000 L 349.000,107.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 362.000,103.000 L 362.000,107.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 375.000,103.000 L 375.000,107.000" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="300.000" y="111.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Frecuencias en MHz. Máximo: 34,9 dB (86–860, límite 36)</text>
-<text x="300.000" y="113.850" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">y 27,1 dB (5–65, límite 29): CUMPLE.</text>
+<text x="300.000" y="111.000" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Frecuencias en MHz. Máximo: 33,6 dB (86–860, límite 36)</text>
+<text x="300.000" y="113.850" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">y 26,8 dB (5–65, límite 29): CUMPLE.</text>
 <text x="300.000" y="116.700" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hasta la entrada del PAU; distribuidor 2 s. del</text>
 <text x="300.000" y="119.550" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">PAU (4 dB) en la red interior. Hipótesis de</text>
 <text x="300.000" y="122.400" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">catálogo en la memoria (1.2.3).</text>
@@ -427,10 +473,12 @@
 <text x="33.000" y="229.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Troncal coaxial RG-11 (red de distribución)</text>
 <path d="M 20.000,235.000 L 30.000,235.000" fill="none" stroke="#548235" stroke-width="0.450" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1.6,0.6"/>
 <text x="33.000" y="235.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Acometida coaxial RG-6 (red de dispersión)</text>
-<rect x="132.500" y="227.200" width="5.000" height="3.600" fill="#eef5e8" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="143.000" y="229.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RS: derivador o repartidor TBA en el registro de superficie</text>
-<rect x="132.500" y="233.200" width="5.000" height="3.600" fill="#fde3df" stroke="#7a1f14" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="143.000" y="235.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTR con PAU coaxial y distribuidor 2 s.</text>
+<rect x="132.500" y="227.200" width="5.000" height="3.600" fill="#eef5e8" stroke="#1b5e20" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143.000" y="229.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RSn-S: derivador o repartidor TBA</text>
+<rect x="132.500" y="233.200" width="5.000" height="3.600" fill="#ffffff" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="143.000" y="235.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RSn-I: arqueta enterrada (paso)</text>
+<rect x="227.500" y="227.200" width="5.000" height="3.600" fill="#fde3df" stroke="#7a1f14" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.000" y="229.000" font-family="Arial, Helvetica, sans-serif" font-size="2.10" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">RTR con PAU coaxial y distribuidor 2 s.</text>
 <text x="20.000" y="243.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Elementos pasivos aptos para 5–1000 MHz con camino de retorno (5–65 MHz).</text>
 <text x="20.000" y="246.100" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Salidas libres cargadas con 75 Ω. Al final de cada ramal, repartidor (sin troncal que continuar). Red interior: 2 tomas TBA por vivienda.</text>
 </g>

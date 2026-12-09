@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Validación automática y reproducible del proyecto ICT (Rev. 2).
+Validación automática y reproducible del proyecto ICT (Rev. 3).
 Comprueba cálculos, límites normativos, coherencia entre JSON, Excel y PDF, referencias obsoletas, archivos
 generados y la integridad del material del profesor. Escribe validacion/resultados_validacion.json y .md.
 
@@ -82,6 +82,77 @@ check("Mediciones", "Registros de toma = 13 × 18 + 10 (EC)", n_reg == 13 * viv[
 codes = [it[1] for it in items]
 check("Mediciones", "Códigos de partida únicos y correlativos", len(codes) == len(set(codes)), "%d partidas" % len(codes))
 
+# ------------------------------------------------------------------ Rev. 3: segunda revisión del profesor
+pd_ = d["puntos_distribucion"]
+dat = d["datos"]
+check("Rev. 3", "Exactamente 13 viviendas, 1 local y 2 zonas comunes edificadas",
+      (dat["N_VIV"], dat["N_LOC"], dat["N_EC"]) == (13, 1, 2), "%d viv., %d local, %d EC" % (dat["N_VIV"], dat["N_LOC"], dat["N_EC"]))
+servidos = [u for v in pd_.values() for u in v["usuarios"]] + ["ZC1"]
+esperados = ["V%02d" % i for i in range(1, 14)] + ["LC1", "ZC1", "ZC2"]
+check("Rev. 3", "Todos los usuarios servidos una sola vez (sin omisiones ni duplicados)",
+      sorted(servidos) == sorted(esperados), "%d usuarios" % len(servidos))
+check("Rev. 3", "Ningún punto de distribución atiende a más de 2 usuarios",
+      max(len(v["usuarios"]) for v in pd_.values()) <= 2,
+      ", ".join("%s:%d" % (k, len(v["usuarios"])) for k, v in pd_.items()))
+check("Rev. 3", "ZC2 tiene su propio punto de distribución",
+      any(v["usuarios"] == ["ZC2"] for v in pd_.values()), [k for k, v in pd_.items() if "ZC2" in v["usuarios"]][0])
+check("Rev. 3", "El local LC1 comparte punto con una vivienda",
+      any("LC1" in v["usuarios"] and any(u.startswith("V") for u in v["usuarios"]) for v in pd_.values()),
+      [", ".join(v["usuarios"]) for v in pd_.values() if "LC1" in v["usuarios"]][0])
+ids = [v["inferior"] for v in pd_.values()] + [v["superior"] for v in pd_.values()]
+check("Rev. 3", "Cada punto tiene sus 2 registros físicos (RSn-I y RSn-S) con nombre único",
+      len(ids) == 2 * len(pd_) and len(set(ids)) == len(ids) and all(i.endswith(("-I", "-S")) for i in ids),
+      "%d arquetas RSn-I + %d registros RSn-S" % (len(pd_), len(pd_)))
+q = lambda txt: sum(it[4] for it in items if txt in it[2])
+check("Rev. 3", "Presupuesto: 1 registro superior por punto y arquetas = RCD1 + RCD2 + RSn-I + AI",
+      q("Registro secundario superior") == len(pd_) and
+      q("Arqueta enterrada") == 2 + len(pd_) + len(d["arquetas_intermedias"]),
+      "%d registros superiores · %d arquetas enterradas" % (q("Registro secundario superior"), q("Arqueta enterrada")))
+nombres = list(pd_) + list(d["arquetas_intermedias"]) + list(d["registros_paso"]) + ["RCD1", "RCD2"]
+check("Rev. 3", "Identificadores de registros únicos", len(nombres) == len(set(nombres)), "%d identificadores" % len(nombres))
+redes = {"RTV": set(rtv["derivadores"]) - {"RITU"}, "TBA": set(tb["elementos"]) - {"RITU"},
+         "FO": set(fo["registro"]["cajas"]), "CP": set(d["cp"]["regletas_rs"]),
+         "Ramales": {rs for v in d["ramales"].values() for rs in v["per_rs"]}}
+check("Rev. 3", "Las cuatro redes usan los mismos puntos de distribución",
+      all(v == set(pd_) for v in redes.values()), ", ".join(sorted(pd_)))
+ok_rtv = all(v["salidas"] - len(v["paus"]) == v["cargas"] >= 0 for k, v in rtv["derivadores"].items() if k != "RITU")
+ok_tba = all(v["salidas"] - v["acometidas"] == v["cargas"] >= 0 for v in tb["elementos"].values())
+check("Rev. 3", "Conexiones realizables: salidas = usuarios + cargas de 75 Ω (RTV y TBA)", ok_rtv and ok_tba,
+      "RTV %s · TBA %s" % ("OK" if ok_rtv else "revisar", "OK" if ok_tba else "revisar"))
+check("Rev. 3", "Sin elementos de 4 salidas innecesarios (máx. 2 usuarios por punto)",
+      all(v["salidas"] == 2 for v in rtv["derivadores"].values()) and all(v["salidas"] == 2 for v in tb["elementos"].values()),
+      "todos los derivadores y repartidores son de 2 salidas")
+check("Rev. 3", "Una única cabecera RTV (1 mezclador 3E/2S y 1 equipo de amplificación)",
+      q("Mezclador 3 entradas") == 1 and q("Amplificadores monocanal") == 1, "1 mezclador · 1 equipo monocanal")
+check("Rev. 3", "Repartidores del RITU justificados: 2 salidas de mezclador × 2 ramales = 4 troncales",
+      len(d["ramales"]) == 2 and q("Repartidor 2 salidas 5–2400 MHz") >= 2, "1 repartidor por cable en el RITU")
+cpt = d["cp"]
+check("Rev. 3", "Criterio de los 30 pares aplicado (≥ 30 → multipares en árbol-rama)",
+      cpt["multipar"] == (cpt["pares_con_reserva"] >= cpt["umbral"]) and cpt["multipar"],
+      "%d pares con reserva ≥ %d" % (cpt["pares_con_reserva"], cpt["umbral"]))
+check("Rev. 3", "Cable multipar de 25 pares suficiente en cada ramal con reserva del 20 %",
+      all(v["total"][0] * 1.2 <= 25 for v in d["ramales"].values()),
+      " · ".join("%s %d×1,2=%.1f" % (k, v["total"][0], v["total"][0] * 1.2) for k, v in d["ramales"].items()))
+check("Rev. 3", "Mejor y peor toma identificadas en cada PAU con su estancia",
+      all(len(r) == 12 and r[11] for r in rows) and pairs == {(p, t) for p in paus for t in ("mejor", "peor")},
+      "%d PAU" % len(paus))
+_xl = load_workbook(ROOT / "Calculos" / "Calculo_ICT.xlsx")
+_wr = _xl["Ramales"]
+_us = [c.value for c in _wr["H"][1:] if isinstance(c.value, int)]
+check("Rev. 3", "Excel general: hoja Ramales con 2 usuarios como máximo por punto", _us and max(_us) <= 2,
+      "%d puntos" % len(_us))
+_pres = "\n".join(pg.get_text() for pg in pymupdf.open(ROOT / "Presupuesto" / "Presupuesto_y_Mediciones.pdf"))
+_pem = sum(it[4] * it[5] for it in items)
+_tot = "{:,.2f}".format(_pem * 1.19 * 1.21).replace(",", "X").replace(".", ",").replace("X", ".")
+check("Rev. 3", "Presupuesto (PDF) = mediciones del diseño", _tot in _pres, _tot + " €")
+_pp = ROOT / "Defensa" / "Presentacion_Final" / "Presentacion_Final_ICT.pptx"
+if _pp.exists():
+    from pptx import Presentation as _Prs
+    check("Rev. 3", "Presentación final con exactamente 11 diapositivas", len(_Prs(str(_pp)).slides) == 11,
+          "%d diapositivas" % len(_Prs(str(_pp)).slides))
+check("Rev. 3", "Guía de las cinco correcciones del profesor",
+      (ROOT / "Defensa" / "Guia_Correcciones_Profesor.pdf").exists(), "Defensa/Guia_Correcciones_Profesor.pdf")
+
 # ------------------------------------------------------------------ Excel (fórmulas de las plantillas)
 for f, cells in (("Sesion3/Calculos/Calculo_Cables_FO_CPoCPT_CC_TBA_proyecto.xlsx", {"B1": 13, "B2": 1, "B3": 2}),
                  ("Sesion3/Calculos/Calculo_Tomas_CC_RTV_CPT_CC_TBA_FO_proyecto.xlsx", {"B2": 2, "B3": 4, "B11": 13, "B12": 1})):
@@ -102,7 +173,10 @@ pdfs = {"Sesion1/ICT_Sesion1.pdf": 6, "Sesion2/ICT_Sesion2.pdf": 6, "Sesion3/ICT
 OBSOLETO = [(r"G\.652", "fibra G.652"), (r"64 conect", "repartidor de 64 conectores"),
             (r"armario exterior estanco", "armario exterior de ZC2"), (r"distribuidor de 4 salidas 5", "distribuidor TBA 4 s."),
             (r"no se añade ninguna", "toma FO negada"), (r"8 BAT RJ45", "8 BAT"), (r"pasivo 8 RJ45", "multiplexor 8 RJ45"), (r"17/viv", "17 registros por vivienda"),
-            (r"17 tubos", "17 tubos por vivienda"), (r"Sesión 1, Rev. 1", "referencia a Rev. 1")]
+            (r"17 tubos", "17 tubos por vivienda"), (r"Sesión 1, Rev. 1", "referencia a Rev. 1"),
+            (r"V05, V06,? (y )?ZC2", "RS3 con tres usuarios"), (r"[Rr]epartidor(es)? de 4 salidas", "repartidor de 4 s."),
+            (r"(dos|2) en RS3", "dos cajas en RS3"), (r"RS8 \(LC1\)|LC1 desde RS8", "LC1 en RS8"),
+            (r"estrella por ramales", "CP en estrella por ramales")]
 for f, n in pdfs.items():
     p = ROOT / f
     if not p.exists():
@@ -199,7 +273,8 @@ check("CAST60", "Sin archivos del programa en el repositorio",
 
 # ------------------------------------------------------------------ revisiones que requieren criterio humano
 for n, det in (("Revisión visual de todas las páginas", "hecha en esta revisión; ver informe de auditoría"),
-               ("Simulación CAST60", "programa instalado; simulación pendiente de ejecutar en la interfaz gráfica; guía en Sesion3/CAST60"),
+               ("Simulación CAST60", "programa instalado; simulación de la Rev. 3 pendiente de ejecutar en la interfaz gráfica "
+                                     "(guía actualizada en Sesion3/CAST60; el .rtv del 04/12 es de la agrupación anterior)"),
                ("Valores de catálogo y precios", "hipótesis de cálculo y precios orientativos")):
     res.append({"grupo": "Criterio humano", "comprobacion": n, "resultado": "MANUAL", "detalle": det, "tipo": "manual"})
 

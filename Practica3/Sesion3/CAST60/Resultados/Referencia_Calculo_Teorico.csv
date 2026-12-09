@@ -1,20 +1,20 @@
 ﻿# Cálculo teórico de la memoria (hipótesis de catálogo). NO son resultados de CAST60.
 Banda;Criterio;Usuario;Registro;Toma;Acometida (m);Interior (m);Salida cabecera (dBuV);Nivel (dBuV);Atenuación (dB);Límites (dBuV);Margen (dB)
-TDT 470 MHz;Mejor nivel / menor atenuación;ZC2;RS3;Sala · pared de pantallas (norte);35,9;8,7;96;60,3;35,7;47–70;9,7
-TDT 470 MHz;Peor nivel / mayor atenuación;V12;RS6;Dormitorio 3 (P1);16,2;5,8;96;53,3;42,7;47–70;6,3
-TDT 470 MHz;Menor margen frente a los límites;V12;RS6;Dormitorio 3 (P1);16,2;5,8;96;53,3;42,7;47–70;6,3
-TDT 694 MHz;Mejor nivel / menor atenuación;ZC2;RS3;Sala · pared de pantallas (norte);35,9;8,7;98;59,2;38,8;47–70;10,8
-TDT 694 MHz;Peor nivel / mayor atenuación;V12;RS6;Dormitorio 3 (P1);16,2;5,8;98;52,5;45,5;47–70;5,5
-TDT 694 MHz;Menor margen frente a los límites;V12;RS6;Dormitorio 3 (P1);16,2;5,8;98;52,5;45,5;47–70;5,5
-SAT FI 950 MHz;Mejor nivel / menor atenuación;ZC1;RITU;Salón · zona de reuniones;8,9;4,1;103;60,4;42,6;47–77;13,4
-SAT FI 950 MHz;Peor nivel / mayor atenuación;V12;RS6;Dormitorio 3 (P1);16,2;5,8;103;50,8;52,2;47–77;3,8
-SAT FI 950 MHz;Menor margen frente a los límites;V12;RS6;Dormitorio 3 (P1);16,2;5,8;103;50,8;52,2;47–77;3,8
-SAT FI 2150 MHz;Mejor nivel / menor atenuación;ZC1;RITU;Salón · zona de reuniones;8,9;4,1;118;73,2;44,8;47–77;3,8
-SAT FI 2150 MHz;Peor nivel / mayor atenuación;V13;RS7;Dormitorio 3 (P1);12,2;5,8;118;51,1;66,9;47–77;4,1
-SAT FI 2150 MHz;Menor margen frente a los límites;ZC1;RITU;Salón · zona de reuniones;8,9;4,1;118;73,2;44,8;47–77;3,8
-FM 100 MHz;Mejor nivel / menor atenuación;ZC2;RS3;Sala · pared de pantallas (norte);35,9;8,7;90;62,3;27,7;40–70;7,7
-FM 100 MHz;Peor nivel / mayor atenuación;ZC1;RITU;Salón · zona de celebraciones;8,9;13,8;90;49,9;40,1;40–70;9,9
-FM 100 MHz;Menor margen frente a los límites;ZC2;RS3;Sala · pared de pantallas (norte);35,9;8,7;90;62,3;27,7;40–70;7,7
-DAB 200 MHz;Mejor nivel / menor atenuación;ZC2;RS3;Sala · pared de pantallas (norte);35,9;8,7;81;50,4;30,6;30–70;19,6
-DAB 200 MHz;Peor nivel / mayor atenuación;ZC1;RITU;Salón · zona de celebraciones;8,9;13,8;81;40,4;40,6;30–70;10,4
-DAB 200 MHz;Menor margen frente a los límites;ZC1;RITU;Salón · zona de celebraciones;8,9;13,8;81;40,4;40,6;30–70;10,4
+TDT 470 MHz;Mejor nivel / menor atenuación;ZC2;RS4;Sala · pared de pantallas (norte);13,2;8,7;96;63,4;32,6;47–70;6,6
+TDT 470 MHz;Peor nivel / mayor atenuación;V05;RS3;Dormitorio 3 (P1);16,2;5,8;96;54,3;41,7;47–70;7,3
+TDT 470 MHz;Menor margen frente a los límites;ZC2;RS4;Sala · pared de pantallas (norte);13,2;8,7;96;63,4;32,6;47–70;6,6
+TDT 694 MHz;Mejor nivel / menor atenuación;ZC2;RS4;Sala · pared de pantallas (norte);13,2;8,7;98;62,4;35,6;47–70;7,6
+TDT 694 MHz;Peor nivel / mayor atenuación;V05;RS3;Dormitorio 3 (P1);16,2;5,8;98;53,7;44,3;47–70;6,7
+TDT 694 MHz;Menor margen frente a los límites;V05;RS3;Dormitorio 3 (P1);16,2;5,8;98;53,7;44,3;47–70;6,7
+SAT FI 950 MHz;Mejor nivel / menor atenuación;V08;RS6;Dormitorio 2 (P1);17,7;3,7;103;60,8;42,2;47–77;13,8
+SAT FI 950 MHz;Peor nivel / mayor atenuación;V05;RS3;Dormitorio 3 (P1);16,2;5,8;103;52,2;50,8;47–77;5,2
+SAT FI 950 MHz;Menor margen frente a los límites;V05;RS3;Dormitorio 3 (P1);16,2;5,8;103;52,2;50,8;47–77;5,2
+SAT FI 2150 MHz;Mejor nivel / menor atenuación;ZC1;RITU;Salón · zona de reuniones;8,9;4,1;116;71,2;44,8;47–77;5,8
+SAT FI 2150 MHz;Peor nivel / mayor atenuación;V13;RS8;Dormitorio 3 (P1);18,2;5,8;116;51,9;64,1;47–77;4,9
+SAT FI 2150 MHz;Menor margen frente a los límites;V13;RS8;Dormitorio 3 (P1);18,2;5,8;116;51,9;64,1;47–77;4,9
+FM 100 MHz;Mejor nivel / menor atenuación;ZC2;RS4;Sala · pared de pantallas (norte);13,2;8,7;88;63,1;24,9;40–70;6,9
+FM 100 MHz;Peor nivel / mayor atenuación;ZC1;RITU;Salón · zona de celebraciones;8,9;13,8;88;47,9;40,1;40–70;7,9
+FM 100 MHz;Menor margen frente a los límites;ZC2;RS4;Sala · pared de pantallas (norte);13,2;8,7;88;63,1;24,9;40–70;6,9
+DAB 200 MHz;Mejor nivel / menor atenuación;ZC2;RS4;Sala · pared de pantallas (norte);13,2;8,7;78;50,3;27,7;30–70;19,7
+DAB 200 MHz;Peor nivel / mayor atenuación;ZC1;RITU;Salón · zona de celebraciones;8,9;13,8;78;37,4;40,6;30–70;7,4
+DAB 200 MHz;Menor margen frente a los límites;ZC1;RITU;Salón · zona de celebraciones;8,9;13,8;78;37,4;40,6;30–70;7,4

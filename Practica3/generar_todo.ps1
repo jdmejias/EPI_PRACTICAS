@@ -32,6 +32,14 @@ foreach ($pasada in 1, 2) {
     Paso "." $LO @("fuentes\documentos\exportar_memoria_pdf.py", "Memoria\Memoria_Tecnica_ICT.docx", "Memoria\Memoria_Tecnica_ICT.pdf")
     Paso "." "python" @("fuentes\documentos\paginas_indices.py", "Memoria\Memoria_Tecnica_ICT.pdf", "validacion\paginas_pies.json")
 }
+# presentación de la defensa (11 diapositivas, PDF, guion y preguntas) y guía de las correcciones del profesor
+Paso "." "python" @("Defensa\Presentacion_Final\fuentes\generar_presentacion.py")
+Paso "." "python" @("fuentes\documentos\generar_guia_correcciones.py")
+# validación y documentos de apoyo: dos pasadas, porque cada uno lee la salida del otro (presupuesto en PDF y
+# tabla de resultados de la validación)
+foreach ($pasada in 1, 2) {
+    & python "fuentes\validacion\validar.py" 2>&1 | ForEach-Object { "$_" }
+    Paso "." "python" @("fuentes\documentos\generar_documentos.py")
+}
 Paso "." "python" @("fuentes\validacion\validar.py")
-Paso "." "python" @("fuentes\documentos\generar_documentos.py")
 Write-Output "Proyecto regenerado y validado."

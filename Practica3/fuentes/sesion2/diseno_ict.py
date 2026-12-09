@@ -25,6 +25,16 @@ Pendiente_por_revisar.txt):
   * Atenuación de la red TBA en árbol-rama (≤ 36 dB en 86-860 MHz y ≤ 29 dB en 5-65 MHz, anexo II 6.4.2).
   * Niveles FM (40-70 dBµV) y DAB (30-70 dBµV) en la mejor y la peor toma (anexo I, 4.5).
   * Fibra G.657.A2 en toda la red; registro principal óptico por módulos; cajas de segregación de 4 fibras.
+
+Rev. 3 (09/12/2026), segunda revisión del profesor:
+  * Cada punto de distribución atiende como máximo a 2 usuarios. RS3 deja de servir a ZC2, que tiene su propio
+    punto (RS4) frente al gimnasio; el local LC1 comparte punto con V07 (RS5) y el ramal sur se reagrupa en
+    parejas (RS5 LC1-V07, RS6 V08-V09, RS7 V10-V11, RS8 V12-V13), con los RS del sur en las franjas verdes.
+  * Cada punto de distribución son dos registros físicos: RSn-I (arqueta enterrada bajo la acera, paso de la
+    canalización principal) y RSn-S (registro de superficie con los elementos de distribución).
+  * Nueva arqueta de cambio de dirección RCD2 en el arranque del ramal sur (antes la hacía RS8).
+  * Red de pares: más de 30 pares -> cables multipares de 25 pares con puntos de distribución (regletas) en los
+    RS, es decir, distribución en árbol-rama con pares dedicados a cada usuario (Tema 3, red CP).
 """
 import json
 import math
@@ -67,21 +77,33 @@ RITU = (4.3, 42.2, 5.8, 42.7)     # armario RITU 1500 (ancho) x 500 (fondo), mur
 RITU_IN = (4.6, 42.7)             # entrada canalización de enlace inferior
 RITU_OUT = (5.05, 42.2)           # salida canalización principal
 MASTIL = (6.6, 41.6)              # mástil de captación en cubierta de ZC1
-RCD1 = (2.8, 29.25)               # registro de cambio de dirección (acera norte)
+RCD1 = (2.8, 29.25)               # registro de cambio de dirección (acera norte, bifurcación N/S)
+RCD2 = (2.8, 20.75)               # Rev. 3: cambio de dirección del ramal sur tras cruzar el vial interior
 
-RS = OrderedDict([                # registros secundarios (arquetas 400x400x600) en aceras
-    ("RS1", (40.0, 29.25)), ("RS2", (72.0, 29.25)), ("RS3", (104.0, 29.25)),
-    ("RS4", (40.0, 20.75)), ("RS5", (72.0, 20.75)), ("RS6", (104.0, 20.75)),
-    ("RS7", (126.0, 20.75)), ("RS8", (2.8, 20.75)),
+# Rev. 3: puntos de distribución (como máximo 2 usuarios cada uno, indicación del profesor).
+# (x, y) = arqueta enterrada RSn-I bajo la acera. Norte: medianería de cada pareja y frente de ZC2.
+# Sur: franjas verdes de 4 m entre parcelas (x = 22-26, 54-58, 86-90, 118-122), para que cada pareja quede
+# a ambos lados del registro.
+RS = OrderedDict([
+    ("RS1", (40.0, 29.25)), ("RS2", (72.0, 29.25)), ("RS3", (104.0, 29.25)), ("RS4", (125.85, 29.25)),
+    ("RS5", (24.0, 20.75)), ("RS6", (56.0, 20.75)), ("RS7", (88.0, 20.75)), ("RS8", (120.0, 20.75)),
 ])
-RS_PAU = OrderedDict([            # asignación (grupos de la Sesión 1 + LC1 + ZC2)
-    ("RS1", ["V01", "V02"]), ("RS2", ["V03", "V04"]), ("RS3", ["V05", "V06", "ZC2"]),
-    ("RS4", ["V07", "V08"]), ("RS5", ["V09", "V10"]), ("RS6", ["V11", "V12"]),
-    ("RS7", ["V13"]), ("RS8", ["LC1"]),
+RS_PAU = OrderedDict([            # usuarios de cada punto de distribución (máximo 2)
+    ("RS1", ["V01", "V02"]), ("RS2", ["V03", "V04"]), ("RS3", ["V05", "V06"]), ("RS4", ["ZC2"]),
+    ("RS5", ["LC1", "V07"]), ("RS6", ["V08", "V09"]), ("RS7", ["V10", "V11"]), ("RS8", ["V12", "V13"]),
 ])
-# Registro secundario de superficie (450x450x150, IP55 IK10) empotrado en un murete de fábrica en el
-# frente de parcela, sobre la medianería de cada pareja; la arqueta enterrada queda bajo la acera.
+MAX_USUARIOS_PD = 2
+# Registro secundario superior RSn-S (450x450x150, IP55 IK10) empotrado en un murete de fábrica en el frente de
+# parcela; la arqueta enterrada RSn-I queda bajo la acera, enfrente. Se comunican con 4 tubos ø50.
 RS_SUP = OrderedDict((k, (x, 30.15 if y > 25 else 19.85)) for k, (x, y) in RS.items())
+
+
+def rs_inf(rs):
+    return rs + "-I"
+
+
+def rs_sup(rs):
+    return rs + "-S"
 H_RS_SUP = 0.50                    # base del registro de superficie sobre la rasante (m)
 PROF_ARQ = 0.45                    # profundidad del eje de los tubos de conexión (arqueta 400x400x600)
 
@@ -92,8 +114,9 @@ def conexion_len(rs):
     return abs(y1 - y0) + abs(x1 - x0) + PROF_ARQ + H_RS_SUP + 0.15
 
 
-RAMALES = OrderedDict([("Norte", ["RS1", "RS2", "RS3"]),
-                       ("Sur", ["RS8", "RS4", "RS5", "RS6", "RS7"])])
+RAMALES = OrderedDict([("Norte", ["RS1", "RS2", "RS3", "RS4"]),
+                       ("Sur", ["RS5", "RS6", "RS7", "RS8"])])
+RAMAL_ORIGEN = {"Norte": "RCD1", "Sur": "RCD2"}   # registro del que arranca cada ramal
 
 # canalización principal (trazado por tramos)
 PRINCIPAL = OrderedDict([
@@ -101,13 +124,29 @@ PRINCIPAL = OrderedDict([
     ("RCD1-RS1", [RCD1, RS["RS1"]]),
     ("RS1-RS2", [RS["RS1"], RS["RS2"]]),
     ("RS2-RS3", [RS["RS2"], RS["RS3"]]),
-    ("RCD1-RS8", [RCD1, RS["RS8"]]),
-    ("RS8-RS4", [RS["RS8"], RS["RS4"]]),
-    ("RS4-RS5", [RS["RS4"], RS["RS5"]]),
+    ("RS3-RS4", [RS["RS3"], RS["RS4"]]),
+    ("RCD1-RCD2", [RCD1, RCD2]),
+    ("RCD2-RS5", [RCD2, RS["RS5"]]),
     ("RS5-RS6", [RS["RS5"], RS["RS6"]]),
     ("RS6-RS7", [RS["RS6"], RS["RS7"]]),
+    ("RS7-RS8", [RS["RS7"], RS["RS8"]]),
 ])
 MAX_TRAMO = 30.0                                  # anexo III, 5.8 c): registro cada 30 m
+
+
+def seg_name(ramal, k):
+    """Tramo de canalización principal que llega al k-ésimo RS del ramal."""
+    rss = RAMALES[ramal]
+    return "%s-%s" % (RAMAL_ORIGEN[ramal] if k == 0 else rss[k - 1], rss[k])
+
+
+def L_cabeza(ramal):
+    """Longitud de canalización principal desde el RITU hasta el registro donde arranca el ramal (m)."""
+    return plen(PRINCIPAL["RITU-RCD1"]) + (plen(PRINCIPAL["RCD1-RCD2"]) if ramal == "Sur" else 0.0)
+
+
+def ramal_de(rs):
+    return next(k for k, v in RAMALES.items() if rs in v)
 
 
 def arquetas_intermedias():
@@ -154,28 +193,30 @@ def secundaria_path(rs, pau):
         rx, ry = rtr_world(pau)
         return [(x0, y0), (ex, y0), (ex, ey), (ex, ry), (rx, ry)]
     if pau == "LC1":
+        # Rev. 3: desde RS5-S por la franja delantera de la explanada de LC1; arqueta de paso RP-LC1 a mitad de
+        # recorrido (tramos ≤ 15 m) y entrada por el muro norte del local hasta su RTR.
         rx, ry = rtr_world("LC1")
-        return [(x0, y0), (rx, y0), (rx, ry)]
+        return [(x0, y0), RP_LC1, (rx, y0), (rx, ry)]
     if pau == "ZC2":
+        # Rev. 3: RS4-S en el frente de la parcela de ZC2, enfrente del RTR del gimnasio: tramo recto
         rx, ry = rtr_world("ZC2")
-        xm = round((x0 + rx) / 2, 2)                 # arqueta de paso intermedia (tramo > 15 m)
-        return [(x0, y0), (x0, 29.75), (xm, 29.75), (rx, 29.75), (rx, GYM[1]), (rx, ry)]
+        return [(x0, y0), (rx, ry)]
     raise KeyError(pau)
+
+
+RP_LC1 = (12.0, 19.85)            # arqueta de paso de la secundaria de LC1 (Rev. 3)
 
 
 def registros_paso():
     """Registros de paso de la canalización secundaria (anexo III, 5.10): uno en la fachada de cada vivienda
-    (separa el tramo enterrado, con 2 curvas, del tramo interior hasta el RTR) y dos arquetas en el tramo
-    de ZC2 (más de 15 m y cambio de dirección)."""
+    (separa el tramo enterrado, con 2 curvas, del tramo interior hasta el RTR) y una arqueta de paso en el
+    recorrido de LC1 (más de 15 m desde RS5-S)."""
     out = OrderedDict()
     for v in HOUSES:
         row, px = HOUSES[v]
         out["RP-" + v] = {"tipo": "Registro de paso tipo A 360×360×120 empotrado en fachada",
                           "pos": to_world(row, px, *ENTRY_LOCAL), "sirve": v}
-    rx, _ = rtr_world("ZC2")
-    x0 = RS_SUP["RS3"][0]
-    out["RP-ZC2a"] = {"tipo": "Arqueta de paso 400×400×600", "pos": (round((x0 + rx) / 2, 2), 29.75), "sirve": "ZC2"}
-    out["RP-ZC2b"] = {"tipo": "Arqueta de paso 400×400×600", "pos": (rx, 29.75), "sirve": "ZC2"}
+    out["RP-LC1"] = {"tipo": "Arqueta de paso 400×400×600", "pos": RP_LC1, "sirve": "LC1"}
     return out
 
 
@@ -213,12 +254,10 @@ def route_to(pau):
     if pau == "ZC1":
         return plen(ZC1_PATH), ["RITU-RTR ZC1"]
     rs = next(k for k, v in RS_PAU.items() if pau in v)
-    ramal = next(k for k, v in RAMALES.items() if rs in v)
-    chain = ["RITU-RCD1"]
-    prev = "RCD1"
-    for r in RAMALES[ramal]:
-        chain.append("%s-%s" % (prev, r))
-        prev = r
+    ramal = ramal_de(rs)
+    chain = ["RITU-RCD1"] + (["RCD1-RCD2"] if ramal == "Sur" else [])
+    for k, r in enumerate(RAMALES[ramal]):
+        chain.append(seg_name(ramal, k))
         if r == rs:
             break
     L = sum(plen(PRINCIPAL[c]) for c in chain) + conexion_len(rs) + plen(secundaria_path(rs, pau))
@@ -426,8 +465,8 @@ def rtv_levels(S):
     for ramal, rss in RAMALES.items():
         acc = list(REP2) if ramal == "Sur" else [REP2[i] + D2_INS[i] for i in range(4)]
         for k, rs in enumerate(rss):
-            seg = "RCD1-%s" % rs if k == 0 else "%s-%s" % (rss[k - 1], rs)
-            Ltr = plen(PRINCIPAL[seg]) + (plen(PRINCIPAL["RITU-RCD1"]) if k == 0 else 0.0) + 1.5
+            seg = seg_name(ramal, k)
+            Ltr = plen(PRINCIPAL[seg]) + (L_cabeza(ramal) if k == 0 else 0.0) + 1.5
             Ltr += 2 * conexion_len(rs)          # subida y bajada del troncal al registro de superficie
             acc = [acc[i] + ATT_RG11[i] * Ltr / 100.0 for i in range(4)]
             paus = [p for p in RS_PAU[rs] if needs(p)[3] > 0]
@@ -499,8 +538,8 @@ def rtv_low(taps, S_lo):
     for ramal, rss in RAMALES.items():
         acc = list(LO["REP2"]) if ramal == "Sur" else [LO["REP2"][i] + LO["D2"][i] for i in range(2)]
         for k, rs in enumerate(rss):
-            seg = "RCD1-%s" % rs if k == 0 else "%s-%s" % (rss[k - 1], rs)
-            Ltr = plen(PRINCIPAL[seg]) + (plen(PRINCIPAL["RITU-RCD1"]) if k == 0 else 0.0) + 1.5 + 2 * conexion_len(rs)
+            seg = seg_name(ramal, k)
+            Ltr = plen(PRINCIPAL[seg]) + (L_cabeza(ramal) if k == 0 else 0.0) + 1.5 + 2 * conexion_len(rs)
             acc = [acc[i] + LO["RG11"][i] * Ltr / 100.0 for i in range(2)]
             ts = taps[rs]
             four = ts["salidas"] == 4
@@ -547,8 +586,8 @@ def tba_atten():
     def ramal(rss, acc0, choose):
         res, acc, taps = OrderedDict(), list(acc0), OrderedDict()
         for k, rs in enumerate(rss):
-            seg = "RCD1-%s" % rs if k == 0 else "%s-%s" % (rss[k - 1], rs)
-            Ltr = plen(PRINCIPAL[seg]) + (plen(PRINCIPAL["RITU-RCD1"]) if k == 0 else 0.0) + 1.5 + 2 * conexion_len(rs)
+            seg = seg_name(ramal_de(rs), k)
+            Ltr = plen(PRINCIPAL[seg]) + (L_cabeza(ramal_de(rs)) if k == 0 else 0.0) + 1.5 + 2 * conexion_len(rs)
             acc = [acc[i] + TBA["RG11"][i] * Ltr / 100.0 for i in range(4)]
             n_acom = sum(needs(p)[1] for p in RS_PAU[rs])
             four = n_acom > 2
@@ -639,6 +678,50 @@ FO_BUDGET = OrderedDict([("Atenuación fibra (0,40 dB/km)", None), ("Empalmes po
                          ("Conectores SC/APC (2 x 0,50 dB)", 1.00)])
 
 
+# ------------------------------------------------------------ red de pares: criterio de los 30 pares (Rev. 3)
+UMBRAL_PARES = 30     # Tema 3 (red CP): con menos de 30 pares, estrella con cables de 1 o 2 pares desde el
+                      # registro principal; si no, cables normalizados de 25, 50, 75 o 100 pares.
+
+
+def regletas_rs():
+    """Regleta del punto de distribución de pares de cada RSn-S: 5 pares si basta, si no 10 pares."""
+    return OrderedDict((rs, 5 if sum(needs(p)[0] for p in ps) < 5 else 10) for rs, ps in RS_PAU.items())
+
+
+def cp_topologia():
+    c = calc_cables()["CP_pares"]
+    multipar = c[2] >= UMBRAL_PARES
+    return OrderedDict(
+        pares_demandados=c[0], pares_con_reserva=c[2], umbral=UMBRAL_PARES, multipar=multipar,
+        topologia=("árbol-rama: un cable multipar de 25 pares por ramal con puntos de distribución (regletas) en "
+                   "cada RSn-S; cada usuario tiene sus pares propios" if multipar else
+                   "estrella: cables de 1 o 2 pares desde el registro principal"),
+        regletas_rs=regletas_rs())
+
+
+def puntos_distribucion():
+    """Resumen de cada punto de distribución: usuarios, registros físicos y elementos alojados en RSn-S."""
+    _, taps, _ = rtv_levels(choose_head())
+    te = tba_atten()["elementos"]
+    cajas = fo_registro()["cajas"]
+    reg = regletas_rs()
+    out = OrderedDict()
+    for rs, ps in RS_PAU.items():
+        t = taps[rs]
+        rtv = ("2 × repartidor %d s." % t["salidas"]) if t["elemento"] == "repartidor" else \
+            ("2 × derivador %d s. %d dB" % (t["salidas"], t["tap"]))
+        e = te[rs]
+        tba = ("repartidor %d s." % e["salidas"]) if e["elemento"] == "repartidor" else \
+            ("derivador %d s. %d dB" % (e["salidas"], e["tap"]))
+        out[rs] = OrderedDict(ramal=ramal_de(rs), usuarios=ps, inferior=rs_inf(rs), superior=rs_sup(rs),
+                              pos_inferior=RS[rs], pos_superior=RS_SUP[rs], conexion_m=round(conexion_len(rs), 2),
+                              rtv=rtv, tba=tba, pares="regleta %d pares (%d en uso)" % (
+                                  reg[rs], sum(needs(p)[0] for p in ps)),
+                              fo="%d caja(s) de segregación de 4 fibras (%d en uso)" % (
+                                  cajas[rs], sum(needs(p)[2] for p in ps)))
+    return out
+
+
 # ------------------------------------------------------------ mediciones y presupuesto
 def cab(L, extra=3.0):
     """Longitud de cable a pedir: recorrido + 10 % + coca en extremos (m, redondeo al metro)."""
@@ -648,10 +731,11 @@ def cab(L, extra=3.0):
 def mediciones():
     conex = sum(conexion_len(r) for r in RS)            # tubos ø50 arqueta -> registro de superficie
     ramal_conex = {ram: sum(2 * conexion_len(r) for r in rss) for ram, rss in RAMALES.items()}
-    tN = sum(plen(PRINCIPAL[k]) for k in ("RITU-RCD1", "RCD1-RS1", "RS1-RS2", "RS2-RS3"))
-    tS = sum(plen(PRINCIPAL[k]) for k in ("RITU-RCD1", "RCD1-RS8", "RS8-RS4", "RS4-RS5", "RS5-RS6", "RS6-RS7"))
+    tN = L_cabeza("Norte") + sum(plen(PRINCIPAL[seg_name("Norte", k)]) for k in range(len(RAMALES["Norte"])))
+    tS = L_cabeza("Sur") + sum(plen(PRINCIPAL[seg_name("Sur", k)]) for k in range(len(RAMALES["Sur"])))
     # troncal (un cable por ramal): zanja + subida/bajada en cada registro de superficie + coca de 1,5 m por registro
-    trunk = cab(tN + ramal_conex["Norte"], 3 + 1.5 * 3) + cab(tS + ramal_conex["Sur"], 3 + 1.5 * 5)
+    trunk = (cab(tN + ramal_conex["Norte"], 3 + 1.5 * len(RAMALES["Norte"]))
+             + cab(tS + ramal_conex["Sur"], 3 + 1.5 * len(RAMALES["Sur"])))
     acom = {}
     for rs, ps in RS_PAU.items():
         for p in ps:
@@ -708,14 +792,14 @@ def mediciones():
                   "bases, bandejas, anillo de tierra)", "ud", 1, 1850.0),
           (C, "", "Canalización principal 6 tubos ø50 en acera (zanja, prisma de hormigón, guías, reposición)",
            "m", round(sum(plen(v) for v in PRINCIPAL.values()), 1), 58.0),
-          (C, "", "Arqueta enterrada 400×400×600 mm con tapa B125 (RCD1, RS1–RS8 y %d intermedias)" % n_ai,
-           "ud", 1 + len(RS) + n_ai, 150.0),
-          (C, "", "Registro secundario de superficie 450×450×150 mm IP55 IK10 con cerradura, "
+          (C, "", "Arqueta enterrada 400×400×600 mm con tapa B125 (RCD1, RCD2, RS1-I a RS8-I y %d intermedias)"
+                  % n_ai, "ud", 2 + len(RS) + n_ai, 150.0),
+          (C, "", "Registro secundario superior 450×450×150 mm IP55 IK10 con cerradura (RS1-S a RS8-S), "
                   "empotrado en murete de fábrica", "ud", len(RS), 185.0),
           (C, "", "Conexión arqueta–registro de superficie 4 tubos ø50 (en murete y zanja)", "m", round(conex, 1), 30.0),
           (C, "", "Registro de paso tipo A 360×360×120 mm en fachada (entrada de la secundaria)", "ud",
            sum(1 for v in registros_paso().values() if "tipo A" in v["tipo"]), 25.0),
-          (C, "", "Arqueta de paso 400×400×600 mm en canalización secundaria (ZC2)", "ud",
+          (C, "", "Arqueta de paso 400×400×600 mm en canalización secundaria (RP-LC1)", "ud",
            sum(1 for v in registros_paso().values() if "Arqueta" in v["tipo"]), 150.0),
           (C, "", "Canalización secundaria 4 tubos ø25 (zanja, tubos y guías)", "m",
            round(sum(plen(secundaria_path(r, p)) for r, ps in RS_PAU.items() for p in ps) + plen(ZC1_PATH), 1), 24.0),
@@ -746,7 +830,10 @@ def mediciones():
     C = "3. Red de cables de pares (CP)"
     I += [(C, "", "Regleta de salida de 10 pares (RITU)", "ud", 6, 12.0),
           (C, "", "Cable multipar 25 pares de uso exterior", "m", trunk, 3.8),
-          (C, "", "Regletas de 5/10 pares (punto de distribución en el registro de superficie)", "ud", len(RS), 30.0),
+          (C, "", "Regleta de 5 pares (punto de distribución en RSn-S, hasta 4 pares)", "ud",
+           sum(1 for v in regletas_rs().values() if v == 5), 22.0),
+          (C, "", "Regleta de 10 pares (punto de distribución en RS5-S: LC1 + V07, 5 pares)", "ud",
+           sum(1 for v in regletas_rs().values() if v == 10), 30.0),
           (C, "", "Cable de acometida de 2 pares de uso exterior", "m", acom_cp, 0.6),
           (C, "", "Punto de terminación de red (PTR)", "ud", N_VIV + 3, 9.0),
           (C, "", "Multiplexor pasivo con %d salidas RJ45 como mínimo (viviendas)" % rj_viv, "ud", N_VIV, 45.0),
@@ -810,6 +897,9 @@ def comprobaciones():
             sec["%s-%s" % (rs, p)] = {"L": round(plen(secundaria_path(rs, p)), 2), "tramos": tr,
                                       "cumple": all(c <= 2 and L <= 15.0 for L, c in tr)}
     out["secundaria"] = sec
+    out["usuarios_por_punto"] = OrderedDict((rs, len(ps)) for rs, ps in RS_PAU.items())
+    out["max_usuarios_por_punto"] = max(len(ps) for ps in RS_PAU.values())
+    out["cumple_max_2_usuarios"] = out["max_usuarios_por_punto"] <= MAX_USUARIOS_PD
     out["pau_infra"] = N_PAU_INFRA
     out["tubos_principal"] = "6 (11 a 20 PAU): 1 RTV, 1 pares, 2 coaxiales, 1 fibra, 1 reserva"
     out["tomas_ec"] = OrderedDict((k, OrderedDict((s_, sum(1 for _, sv, _, _ in v if sv == s_))
@@ -893,6 +983,9 @@ def main_data():
         fo=dict(longitud_m=round(dist[far] + 4.0, 1), atenuacion_total=fo_tot, limite=1.55, registro=fo_registro()),
         tba=tba_atten(),
         comprobaciones=comprobaciones(),
+        puntos_distribucion=puntos_distribucion(),
+        cp=cp_topologia(),
+        registros_cambio_direccion=OrderedDict([("RCD1", RCD1), ("RCD2", RCD2)]),
     )
     _CACHE["data"] = data
     return data

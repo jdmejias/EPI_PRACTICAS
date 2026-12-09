@@ -31,6 +31,21 @@
 <path d="M 60.000,202.333 L 160.000,202.333" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 52.000,48.000 L 52.000,181.333" fill="none" stroke="#000" stroke-width="0.200" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="154.000" cy="53.000" r="2.200" fill="#fffbe0" stroke="#000" stroke-width="0.300" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="215.000" y="157.055" width="26.000" height="22.000" fill="#e3edfb" stroke="#333" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 241.000,162.055 L 255.000,162.055" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="255.000" y="159.055" width="20.000" height="6.000" fill="#fdecec" stroke="#333" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 265.000,165.055 L 265.000,167.255" fill="none" stroke="#c0392b" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 275.000,162.055 L 285.000,162.055" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="285.000" y="159.055" width="16.000" height="6.000" fill="#fdecec" stroke="#333" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,160.255 L 311.000,160.255" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,163.855 L 311.000,163.855" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 241.000,174.055 L 255.000,174.055" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="255.000" y="171.055" width="20.000" height="6.000" fill="#fdecec" stroke="#333" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 265.000,177.055 L 265.000,179.255" fill="none" stroke="#c0392b" stroke-width="0.400" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 275.000,174.055 L 285.000,174.055" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="285.000" y="171.055" width="16.000" height="6.000" fill="#fdecec" stroke="#333" stroke-width="0.350" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,172.255 L 311.000,172.255" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 301.000,175.855 L 311.000,175.855" fill="none" stroke="#c0392b" stroke-width="0.600" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <g id="ICT-TEXTOS" inkscape:groupmode="layer" inkscape:label="ICT-TEXTOS | Rótulos">
 <text x="164.000" y="81.333" font-family="Arial, Helvetica, sans-serif" font-size="2.40" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#1f5fbf">ZONA SUPERIOR · RTV</text>
@@ -71,6 +86,20 @@
 <text x="49.500" y="114.667" font-family="Arial, Helvetica, sans-serif" font-size="2.20" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000" transform="rotate(-90.00 49.500 114.667)">2000</text>
 <text x="110.000" y="43.000" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000"></text>
 <text x="150.000" y="53.000" font-family="Arial, Helvetica, sans-serif" font-size="1.70" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">alumbrado + emergencia</text>
+<text x="228.000" y="165.055" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Mezclador</text>
+<text x="228.000" y="167.715" font-family="Arial, Helvetica, sans-serif" font-size="1.90" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">3 entr. / 2 sal.</text>
+<text x="248.000" y="160.855" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#c0392b">cable A</text>
+<text x="265.000" y="162.755" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. 30 dB</text>
+<text x="267.000" y="167.055" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#c0392b">→ ZC1 (A)</text>
+<text x="293.000" y="162.755" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Rep. 2 s.</text>
+<text x="312.000" y="160.855" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#c0392b">troncal N-A</text>
+<text x="312.000" y="164.455" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#c0392b">troncal S-A</text>
+<text x="248.000" y="172.855" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#c0392b">cable B</text>
+<text x="265.000" y="174.755" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Der. 2 s. 30 dB</text>
+<text x="267.000" y="179.055" font-family="Arial, Helvetica, sans-serif" font-size="1.50" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#c0392b">→ ZC1 (B)</text>
+<text x="293.000" y="174.755" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">Rep. 2 s.</text>
+<text x="312.000" y="172.855" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#c0392b">troncal N-B</text>
+<text x="312.000" y="176.455" font-family="Arial, Helvetica, sans-serif" font-size="1.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#c0392b">troncal S-B</text>
 </g>
 <g id="P-MARCO" inkscape:groupmode="layer" inkscape:label="P-MARCO | Marco y cajetín">
 <rect x="10.000" y="10.000" width="400.000" height="277.000" fill="none" stroke="#000" stroke-width="0.700" stroke-linejoin="round" stroke-linecap="round"/>
@@ -89,8 +118,8 @@
 <text x="380.000" y="274.250" font-family="Arial, Helvetica, sans-serif" font-size="2.60" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Hoja: 14/16</text>
 <path d="M 332.000,270.000 L 332.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 377.000,270.000 L 377.000,278.500" fill="none" stroke="#000" stroke-width="0.250" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 2</text>
-<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">02/12/2026</text>
+<text x="288.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">Sesiones 3-4 · Esquemas de red, RITU y RTR · Rev. 3</text>
+<text x="407.000" y="282.750" font-family="Arial, Helvetica, sans-serif" font-size="2.30" font-weight="normal" text-anchor="end" dominant-baseline="central" fill="#000">09/12/2026</text>
 </g>
 <g id="P-LEYENDA" inkscape:groupmode="layer" inkscape:label="P-LEYENDA | Títulos, cuadros y notas">
 <text x="20.000" y="19.000" font-family="Arial, Helvetica, sans-serif" font-size="5.00" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">RECINTO DE INSTALACIONES DE TELECOMUNICACIÓN ÚNICO (RITU)</text>
@@ -159,5 +188,9 @@
 <text x="330.500" y="141.655" font-family="Arial, Helvetica, sans-serif" font-size="2.00" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#000">1</text>
 <path d="M 245.000,139.255 L 245.000,144.055" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 323.000,139.255 L 323.000,144.055" fill="none" stroke="#000" stroke-width="0.150" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.000" y="153.055" font-family="Arial, Helvetica, sans-serif" font-size="2.80" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#000">CONEXIONADO DE LA DISTRIBUCIÓN RTV EN EL RITU (Rev. 3)</text>
+<text x="215.000" y="183.055" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">El mezclador da 2 salidas (una por cable de la red doble) y hay 2 ramales: hacen falta 4</text>
+<text x="215.000" y="185.980" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">troncales (N-A, N-B, S-A, S-B). Cada repartidor de 2 salidas reparte un cable entre los</text>
+<text x="215.000" y="188.905" font-family="Arial, Helvetica, sans-serif" font-size="1.95" font-weight="normal" text-anchor="start" dominant-baseline="central" fill="#000">dos ramales; sin él, cada cable solo llegaría a un ramal y se perdería la red doble.</text>
 </g>
 </svg>

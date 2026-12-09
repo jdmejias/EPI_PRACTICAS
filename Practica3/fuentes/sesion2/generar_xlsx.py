@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Hoja de cálculo general del proyecto ICT (Rev. 2): cables (plantilla del profesor), ramales, niveles RTV
+"""Hoja de cálculo general del proyecto ICT (Rev. 3): cables (plantilla del profesor), ramales, niveles RTV
 (TDT, SAT, FM y DAB), atenuación TBA, tomas, registro óptico, comprobaciones y presupuesto.
 Uso: python generar_xlsx.py <salida.xlsx>"""
 import os
@@ -103,20 +103,38 @@ ws["A16"] = "Fibras instaladas (2 cables de 24 + ZC1 4)"
 ws["B16"] = "=24+24+4"
 ws["A17"] = "¿Cubre la necesidad con reserva?"
 ws["B17"] = '=IF(B16>=D9,"Sí","No")'
+# Rev. 3: criterio de los 30 pares (Tema 3, red CP)
+ws["A19"] = "Topología de la red de pares (Rev. 3)"
+ws["A19"].font = BOLD
+ws["A20"] = "Umbral de pares (Tema 3)"
+ws["B20"] = D.UMBRAL_PARES
+ws["B20"].font = BLUE
+ws["A21"] = "Pares de la red (con reserva)"
+ws["B21"] = "=A9"
+ws["A22"] = "Distribución"
+ws["B22"] = ('=IF(B21<B20,"Estrella: cables de 1 o 2 pares desde el registro principal",'
+             '"Árbol-rama: cables multipares de 25/50/75/100 pares con regletas en los RS")')
+ws["B22"].font = BOLD
+ws["G22"] = ("Tema 3: si el número de pares es < 30, estrella con cables de 1 o 2 pares; si no, cables normalizados "
+             "de 25, 50, 75 o 100 pares. Cada usuario mantiene sus pares propios.")
 setw(ws, {"A": 38, "B": 26, "C": 22, "D": 22, "E": 18, "F": 3, "G": 50})
 
 # ------------------------------------------------------------------ 2. Ramales
 ws = wb.create_sheet("Ramales")
-hdr(ws, 1, ["Ramal", "Registro", "PAU / estancia", "Pares CP", "Acom. TBA", "Fibras FO", "Acom. RTV"])
+hdr(ws, 1, ["Ramal", "Registro", "PAU / estancia", "Pares CP", "Acom. TBA", "Fibras FO", "Acom. RTV",
+            "Nº usuarios", "¿≤ 2 usuarios?", "Registro inferior", "Registro superior"])
 r = 2
 first = {}
 for ram, dd in d["ramales"].items():
     first[ram] = r
     for rs, t in dd["per_rs"].items():
-        vals = [ram, rs, ", ".join(D.RS_PAU[rs])] + list(t)
+        vals = [ram, rs, ", ".join(D.RS_PAU[rs])] + list(t) + [len(D.RS_PAU[rs])]
         for j, v in enumerate(vals):
             c = ws.cell(row=r, column=1 + j, value=v)
             c.border, c.font = BOX, BLUE if j >= 3 else NORM
+        ws.cell(row=r, column=9, value='=IF(H%d<=2,"Sí","NO")' % r).border = BOX
+        ws.cell(row=r, column=10, value=D.rs_inf(rs)).border = BOX
+        ws.cell(row=r, column=11, value=D.rs_sup(rs)).border = BOX
         r += 1
     ws.cell(row=r, column=1, value="Total ramal " + ram).font = BOLD
     for j in range(4, 8):
@@ -242,8 +260,7 @@ ws["A1"].font = BOLD
 hdr(ws, 3, ["Elemento (hipótesis de cálculo)"] + ["%d MHz" % f for f in tb["F"]])
 r = 4
 for k, lab in (("RG11", "Cable RG-11 (dB/100 m)"), ("RG6", "Cable RG-6 (dB/100 m)"), ("D2", "Derivador 2 s. (paso)"),
-               ("D4", "Derivador 4 s. (paso)"), ("REP2", "Repartidor 2 s."), ("REP4", "Repartidor 4 s."),
-               ("PAU", "Distribuidor 2 s. del PAU (red interior)")):
+               ("REP2", "Repartidor 2 s."), ("PAU", "Distribuidor 2 s. del PAU (red interior)")):
     ws.cell(row=r, column=1, value=lab).border = BOX
     for j, v in enumerate(tb["tablas"][k]):
         c = ws.cell(row=r, column=2 + j, value=v)

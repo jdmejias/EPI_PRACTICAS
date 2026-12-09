@@ -56,10 +56,16 @@
      2
     ],
     "RS3": [
-     6,
      4,
-     8,
-     3
+     2,
+     4,
+     2
+    ],
+    "RS4": [
+     2,
+     2,
+     4,
+     1
     ]
    },
    "total": [
@@ -71,20 +77,8 @@
   },
   "Sur": {
    "per_rs": {
-    "RS8": [
-     3,
-     1,
-     2,
-     1
-    ],
-    "RS4": [
-     4,
-     2,
-     4,
-     2
-    ],
     "RS5": [
-     4,
+     5,
      2,
      4,
      2
@@ -96,10 +90,16 @@
      2
     ],
     "RS7": [
+     4,
      2,
-     1,
+     4,
+     2
+    ],
+    "RS8": [
+     4,
      2,
-     1
+     4,
+     2
     ]
    },
    "total": [
@@ -117,16 +117,16 @@
   "V04": 100.2,
   "V05": 132.6,
   "V06": 132.2,
-  "V07": 76.7,
-  "V08": 77.1,
-  "V09": 108.7,
-  "V10": 109.1,
-  "V11": 140.7,
-  "V12": 141.1,
+  "V07": 63.1,
+  "V08": 94.7,
+  "V09": 95.1,
+  "V10": 126.7,
+  "V11": 127.1,
+  "V12": 158.7,
   "V13": 159.1,
-  "LC1": 31.7,
+  "LC1": 72.5,
   "ZC1": 6.9,
-  "ZC2": 152.3
+  "ZC2": 151.5
  },
  "pau_mas_alejado": [
   "V13",
@@ -140,13 +140,14 @@
   "RCD1-RS1": 37.2,
   "RS1-RS2": 32.0,
   "RS2-RS3": 32.0,
-  "RCD1-RS8": 8.5,
-  "RS8-RS4": 37.2,
-  "RS4-RS5": 32.0,
+  "RS3-RS4": 21.85,
+  "RCD1-RCD2": 8.5,
+  "RCD2-RS5": 21.2,
   "RS5-RS6": 32.0,
-  "RS6-RS7": 22.0
+  "RS6-RS7": 32.0,
+  "RS7-RS8": 32.0
  },
- "L_principal_total": 248.1,
+ "L_principal_total": 263.95,
  "L_secundaria": {
   "RS1-V01": 14.21,
   "RS1-V02": 13.75,
@@ -154,17 +155,17 @@
   "RS2-V04": 13.75,
   "RS3-V05": 14.21,
   "RS3-V06": 13.75,
-  "RS3-ZC2": 33.86,
-  "RS4-V07": 13.75,
-  "RS4-V08": 14.21,
-  "RS5-V09": 13.75,
-  "RS5-V10": 14.21,
-  "RS6-V11": 13.75,
-  "RS6-V12": 14.21,
-  "RS7-V13": 10.21,
-  "RS8-LC1": 5.99
+  "RS4-ZC2": 11.21,
+  "RS5-LC1": 25.59,
+  "RS5-V07": 16.21,
+  "RS6-V08": 15.75,
+  "RS6-V09": 16.21,
+  "RS7-V10": 15.75,
+  "RS7-V11": 16.21,
+  "RS8-V12": 15.75,
+  "RS8-V13": 16.21
  },
- "L_secundaria_total": 224.73,
+ "L_secundaria_total": 239.68,
  "L_zc1": 6.91,
  "L_conexion": {
   "RS1": 2.0,
@@ -190,23 +191,23 @@
    30.15
   ],
   "RS4": [
-   40.0,
-   19.85
+   125.85,
+   30.15
   ],
   "RS5": [
-   72.0,
+   24.0,
    19.85
   ],
   "RS6": [
-   104.0,
+   56.0,
    19.85
   ],
   "RS7": [
-   126.0,
+   88.0,
    19.85
   ],
   "RS8": [
-   2.8,
+   120.0,
    19.85
   ]
  },
@@ -239,27 +240,27 @@
    "L_sub": 16.0
   },
   "AI4": {
-   "tramo": "RS8-RS4",
+   "tramo": "RS5-RS6",
    "pos": [
-    21.4,
+    40.0,
     20.75
    ],
-   "L_tramo": 37.2,
-   "L_sub": 18.6
+   "L_tramo": 32.0,
+   "L_sub": 16.0
   },
   "AI5": {
-   "tramo": "RS4-RS5",
+   "tramo": "RS6-RS7",
    "pos": [
-    56.0,
+    72.0,
     20.75
    ],
    "L_tramo": 32.0,
    "L_sub": 16.0
   },
   "AI6": {
-   "tramo": "RS5-RS6",
+   "tramo": "RS7-RS8",
    "pos": [
-    88.0,
+    104.0,
     20.75
    ],
    "L_tramo": 32.0,
@@ -371,21 +372,13 @@
    ],
    "sirve": "V13"
   },
-  "RP-ZC2a": {
+  "RP-LC1": {
    "tipo": "Arqueta de paso 400×400×600",
    "pos": [
-    114.92,
-    29.75
+    12.0,
+    19.85
    ],
-   "sirve": "ZC2"
-  },
-  "RP-ZC2b": {
-   "tipo": "Arqueta de paso 400×400×600",
-   "pos": [
-    125.85,
-    29.75
-   ],
-   "sirve": "ZC2"
+   "sirve": "LC1"
   }
  },
  "riu": {
@@ -572,9 +565,9 @@
    96,
    98,
    103,
-   118
+   116
   ],
-  "margen": 3.8,
+  "margen": 4.9,
   "filas": [
    [
     "ZC1",
@@ -585,9 +578,9 @@
     55.6,
     57.2,
     60.4,
-    73.2,
-    50.3,
-    41.1,
+    71.2,
+    48.3,
+    38.1,
     "Salón · zona de reuniones"
    ],
    [
@@ -599,9 +592,9 @@
     54.5,
     55.9,
     58.9,
-    70.8,
-    49.9,
-    40.4,
+    68.8,
+    47.9,
+    37.4,
     "Salón · zona de celebraciones"
    ],
    [
@@ -613,9 +606,9 @@
     57.8,
     58.4,
     59.0,
-    66.7,
-    55.3,
-    45.0,
+    64.7,
+    53.3,
+    42.0,
     "Dormitorio 2 (P1)"
    ],
    [
@@ -627,9 +620,9 @@
     57.5,
     58.1,
     58.7,
-    66.2,
-    55.2,
-    44.9,
+    64.2,
+    53.2,
+    41.9,
     "Dormitorio 3 (P1)"
    ],
    [
@@ -641,9 +634,9 @@
     57.8,
     58.4,
     59.1,
-    66.9,
-    55.3,
-    45.0,
+    64.9,
+    53.3,
+    42.0,
     "Dormitorio 2 (P1)"
    ],
    [
@@ -655,9 +648,9 @@
     57.6,
     58.2,
     58.8,
-    66.4,
-    55.2,
-    44.9,
+    64.4,
+    53.2,
+    41.9,
     "Dormitorio 3 (P1)"
    ],
    [
@@ -669,9 +662,9 @@
     58.6,
     58.7,
     58.3,
-    63.2,
-    57.6,
-    46.8,
+    61.2,
+    55.6,
+    43.8,
     "Dormitorio 2 (P1)"
    ],
    [
@@ -683,9 +676,9 @@
     58.4,
     58.4,
     57.9,
-    62.7,
-    57.5,
-    46.7,
+    60.7,
+    55.5,
+    43.7,
     "Dormitorio 3 (P1)"
    ],
    [
@@ -697,9 +690,9 @@
     58.7,
     58.8,
     58.3,
-    63.4,
-    57.7,
-    46.8,
+    61.4,
+    55.7,
+    43.8,
     "Dormitorio 2 (P1)"
    ],
    [
@@ -711,9 +704,9 @@
     58.5,
     58.5,
     58.0,
-    62.9,
-    57.6,
-    46.7,
+    60.9,
+    55.6,
+    43.7,
     "Dormitorio 3 (P1)"
    ],
    [
@@ -722,12 +715,12 @@
     "mejor",
     16.2,
     3.7,
-    56.5,
-    56.0,
-    53.5,
-    54.7,
-    57.0,
-    45.6,
+    54.5,
+    54.0,
+    52.5,
+    52.7,
+    53.0,
+    40.6,
     "Dormitorio 2 (P1)"
    ],
    [
@@ -736,12 +729,12 @@
     "peor",
     16.2,
     5.8,
-    56.3,
-    55.7,
-    53.2,
-    54.2,
-    56.9,
-    45.5,
+    54.3,
+    53.7,
+    52.2,
+    52.2,
+    52.9,
+    40.5,
     "Dormitorio 3 (P1)"
    ],
    [
@@ -750,12 +743,12 @@
     "mejor",
     15.7,
     3.7,
-    56.6,
-    56.1,
-    53.6,
-    54.9,
-    57.0,
-    45.7,
+    54.6,
+    54.1,
+    52.6,
+    52.9,
+    53.0,
+    40.7,
     "Dormitorio 2 (P1)"
    ],
    [
@@ -764,264 +757,264 @@
     "peor",
     15.7,
     5.8,
-    56.3,
-    55.8,
-    53.3,
-    54.4,
-    56.9,
-    45.5,
+    54.3,
+    53.8,
+    52.3,
+    52.4,
+    52.9,
+    40.5,
     "Dormitorio 3 (P1)"
    ],
    [
     "ZC2",
-    "RS3",
+    "RS4",
     "mejor",
-    35.9,
+    13.2,
     8.7,
-    60.3,
-    59.2,
-    57.1,
-    56.6,
-    62.3,
-    50.4,
+    63.4,
+    62.4,
+    60.5,
+    58.4,
+    63.1,
+    50.3,
     "Sala · pared de pantallas (norte)"
    ],
    [
     "ZC2",
-    "RS3",
+    "RS4",
     "peor",
-    35.9,
+    13.2,
     12.3,
+    63.0,
+    61.9,
     59.9,
-    58.7,
-    56.5,
-    55.7,
-    62.1,
-    50.1,
+    57.5,
+    62.9,
+    50.0,
     "Sala · pared de pantallas (norte)"
    ],
    [
     "LC1",
-    "RS8",
+    "RS5",
     "mejor",
-    8.0,
+    27.6,
     3.0,
-    53.7,
-    55.0,
-    57.8,
-    69.1,
-    49.6,
-    39.9,
+    60.1,
+    60.6,
+    62.6,
+    68.8,
+    56.0,
+    44.6,
     "toma futura cercana (hipótesis)"
    ],
    [
     "LC1",
-    "RS8",
+    "RS5",
     "peor",
-    8.0,
+    27.6,
     25.0,
-    51.3,
-    52.1,
-    54.3,
-    63.6,
-    48.5,
-    38.4,
+    57.7,
+    57.6,
+    59.0,
+    63.3,
+    54.9,
+    43.1,
     "toma futura lejana (hipótesis)"
    ],
    [
     "V07",
-    "RS4",
+    "RS5",
     "mejor",
-    15.7,
+    18.2,
     3.7,
-    56.8,
-    57.3,
-    57.7,
-    64.6,
-    54.9,
-    44.4,
+    54.6,
+    55.3,
+    56.4,
+    62.9,
+    49.9,
+    38.7,
     "Dormitorio 2 (P1)"
    ],
    [
     "V07",
-    "RS4",
+    "RS5",
     "peor",
-    15.7,
+    18.2,
     5.8,
-    56.6,
-    57.0,
-    57.4,
-    64.1,
-    54.8,
-    44.3,
+    54.3,
+    55.0,
+    56.1,
+    62.4,
+    49.8,
+    38.6,
     "Dormitorio 3 (P1)"
    ],
    [
     "V08",
-    "RS4",
+    "RS6",
     "mejor",
-    16.2,
+    17.7,
     3.7,
-    56.8,
-    57.2,
-    57.6,
-    64.5,
-    54.8,
-    44.4,
-    "Dormitorio 2 (P1)"
-   ],
-   [
-    "V08",
-    "RS4",
-    "peor",
-    16.2,
-    5.8,
-    56.6,
-    56.9,
-    57.3,
-    64.0,
-    54.7,
-    44.2,
-    "Dormitorio 3 (P1)"
-   ],
-   [
-    "V09",
-    "RS5",
-    "mejor",
-    15.7,
-    3.7,
-    57.7,
-    57.6,
-    56.9,
-    61.1,
-    57.2,
-    46.2,
-    "Dormitorio 2 (P1)"
-   ],
-   [
-    "V09",
-    "RS5",
-    "peor",
-    15.7,
-    5.8,
-    57.5,
-    57.3,
-    56.6,
-    60.6,
-    57.1,
-    46.1,
-    "Dormitorio 3 (P1)"
-   ],
-   [
-    "V10",
-    "RS5",
-    "mejor",
-    16.2,
-    3.7,
-    57.6,
-    57.5,
-    56.9,
-    61.0,
-    57.2,
-    46.2,
-    "Dormitorio 2 (P1)"
-   ],
-   [
-    "V10",
-    "RS5",
-    "peor",
-    16.2,
-    5.8,
-    57.4,
-    57.2,
-    56.5,
     60.5,
-    57.1,
-    46.0,
+    60.6,
+    60.8,
+    64.6,
+    57.3,
+    45.5,
+    "Dormitorio 2 (P1)"
+   ],
+   [
+    "V08",
+    "RS6",
+    "peor",
+    17.7,
+    5.8,
+    60.3,
+    60.4,
+    60.4,
+    64.1,
+    57.2,
+    45.4,
+    "Dormitorio 3 (P1)"
+   ],
+   [
+    "V09",
+    "RS6",
+    "mejor",
+    18.2,
+    3.7,
+    60.4,
+    60.6,
+    60.7,
+    64.4,
+    57.3,
+    45.5,
+    "Dormitorio 2 (P1)"
+   ],
+   [
+    "V09",
+    "RS6",
+    "peor",
+    18.2,
+    5.8,
+    60.2,
+    60.3,
+    60.4,
+    63.9,
+    57.2,
+    45.4,
+    "Dormitorio 3 (P1)"
+   ],
+   [
+    "V10",
+    "RS7",
+    "mejor",
+    17.7,
+    3.7,
+    56.4,
+    55.9,
+    55.0,
+    56.1,
+    54.7,
+    42.4,
+    "Dormitorio 2 (P1)"
+   ],
+   [
+    "V10",
+    "RS7",
+    "peor",
+    17.7,
+    5.8,
+    56.1,
+    55.7,
+    54.7,
+    55.6,
+    54.6,
+    42.2,
     "Dormitorio 3 (P1)"
    ],
    [
     "V11",
-    "RS6",
-    "mejor",
-    15.7,
-    3.7,
-    53.6,
-    52.9,
-    51.2,
-    52.6,
-    54.6,
-    43.0,
-    "Dormitorio 2 (P1)"
-   ],
-   [
-    "V11",
-    "RS6",
-    "peor",
-    15.7,
-    5.8,
-    53.4,
-    52.6,
-    50.9,
-    52.1,
-    54.5,
-    42.9,
-    "Dormitorio 3 (P1)"
-   ],
-   [
-    "V12",
-    "RS6",
-    "mejor",
-    16.2,
-    3.7,
-    53.5,
-    52.8,
-    51.1,
-    52.5,
-    54.6,
-    43.0,
-    "Dormitorio 2 (P1)"
-   ],
-   [
-    "V12",
-    "RS6",
-    "peor",
-    16.2,
-    5.8,
-    53.3,
-    52.5,
-    50.8,
-    52.0,
-    54.5,
-    42.9,
-    "Dormitorio 3 (P1)"
-   ],
-   [
-    "V13",
     "RS7",
     "mejor",
-    12.2,
+    18.2,
     3.7,
-    56.5,
-    55.5,
-    52.5,
-    51.6,
-    58.5,
-    46.5,
-    "Dormitorio 2 (P1)"
-   ],
-   [
-    "V13",
-    "RS7",
-    "peor",
-    12.2,
-    5.8,
     56.3,
-    55.3,
-    52.2,
-    51.1,
-    58.4,
-    46.4,
+    55.9,
+    54.9,
+    55.9,
+    54.6,
+    42.3,
+    "Dormitorio 2 (P1)"
+   ],
+   [
+    "V11",
+    "RS7",
+    "peor",
+    18.2,
+    5.8,
+    56.1,
+    55.6,
+    54.6,
+    55.4,
+    54.5,
+    42.2,
+    "Dormitorio 3 (P1)"
+   ],
+   [
+    "V12",
+    "RS8",
+    "mejor",
+    17.7,
+    3.7,
+    58.2,
+    57.3,
+    54.8,
+    52.6,
+    58.0,
+    45.2,
+    "Dormitorio 2 (P1)"
+   ],
+   [
+    "V12",
+    "RS8",
+    "peor",
+    17.7,
+    5.8,
+    58.0,
+    57.0,
+    54.4,
+    52.1,
+    57.9,
+    45.0,
+    "Dormitorio 3 (P1)"
+   ],
+   [
+    "V13",
+    "RS8",
+    "mejor",
+    18.2,
+    3.7,
+    58.2,
+    57.2,
+    54.7,
+    52.4,
+    58.0,
+    45.1,
+    "Dormitorio 2 (P1)"
+   ],
+   [
+    "V13",
+    "RS8",
+    "peor",
+    18.2,
+    5.8,
+    58.0,
+    56.9,
+    54.4,
+    51.9,
+    57.9,
+    45.0,
     "Dormitorio 3 (P1)"
    ]
   ],
@@ -1062,50 +1055,37 @@
     "cargas": 0
    },
    "RS3": {
-    "tap": null,
-    "elemento": "repartidor",
-    "final": true,
-    "tipo": "Repartidor 4 salidas",
-    "salidas": 4,
-    "paus": [
-     "V05",
-     "V06",
-     "ZC2"
-    ],
-    "cargas": 1
-   },
-   "RS8": {
-    "tap": 30,
-    "elemento": "derivador",
-    "final": false,
-    "tipo": "Derivador 2 salidas",
-    "salidas": 2,
-    "paus": [
-     "LC1"
-    ],
-    "cargas": 1
-   },
-   "RS4": {
-    "tap": 15,
-    "elemento": "derivador",
-    "final": false,
-    "tipo": "Derivador 2 salidas",
-    "salidas": 2,
-    "paus": [
-     "V07",
-     "V08"
-    ],
-    "cargas": 0
-   },
-   "RS5": {
     "tap": 10,
     "elemento": "derivador",
     "final": false,
     "tipo": "Derivador 2 salidas",
     "salidas": 2,
     "paus": [
-     "V09",
-     "V10"
+     "V05",
+     "V06"
+    ],
+    "cargas": 0
+   },
+   "RS4": {
+    "tap": null,
+    "elemento": "repartidor",
+    "final": true,
+    "tipo": "Repartidor 2 salidas",
+    "salidas": 2,
+    "paus": [
+     "ZC2"
+    ],
+    "cargas": 1
+   },
+   "RS5": {
+    "tap": 20,
+    "elemento": "derivador",
+    "final": false,
+    "tipo": "Derivador 2 salidas",
+    "salidas": 2,
+    "paus": [
+     "LC1",
+     "V07"
     ],
     "cargas": 0
    },
@@ -1116,21 +1096,34 @@
     "tipo": "Derivador 2 salidas",
     "salidas": 2,
     "paus": [
-     "V11",
-     "V12"
+     "V08",
+     "V09"
     ],
     "cargas": 0
    },
    "RS7": {
+    "tap": 10,
+    "elemento": "derivador",
+    "final": false,
+    "tipo": "Derivador 2 salidas",
+    "salidas": 2,
+    "paus": [
+     "V10",
+     "V11"
+    ],
+    "cargas": 0
+   },
+   "RS8": {
     "tap": null,
     "elemento": "repartidor",
     "final": true,
     "tipo": "Repartidor 2 salidas",
     "salidas": 2,
     "paus": [
+     "V12",
      "V13"
     ],
-    "cargas": 1
+    "cargas": 0
    }
   },
   "limites": {
@@ -1152,10 +1145,10 @@
    ]
   },
   "S_lo": [
-   90,
-   81
+   88,
+   78
   ],
-  "margen_lo": 7.7,
+  "margen_lo": 6.9,
   "tablas_lo": {
    "RG11": [
     3.0,
@@ -1266,12 +1259,12 @@
   }
  },
  "mediciones": {
-  "trunkN": 116.4,
-  "trunkS": 146.9,
-  "cable_troncal": 344,
+  "trunkN": 138.2,
+  "trunkS": 140.9,
+  "cable_troncal": 361,
   "conexion_total": 16.0,
-  "cargas_rtv": 8,
-  "cargas_tba": 2,
+  "cargas_rtv": 4,
+  "cargas_tba": 0,
   "rj45_vivienda": 10,
   "rj45_ec": 4,
   "acometidas_rtv": 32,
@@ -1321,21 +1314,21 @@
     "1.06",
     "Canalización principal 6 tubos ø50 en acera (zanja, prisma de hormigón, guías, reposición)",
     "m",
-    248.1,
+    263.9,
     58.0
    ],
    [
     "1. Canalizaciones, recintos y registros",
     "1.07",
-    "Arqueta enterrada 400×400×600 mm con tapa B125 (RCD1, RS1–RS8 y 6 intermedias)",
+    "Arqueta enterrada 400×400×600 mm con tapa B125 (RCD1, RCD2, RS1-I a RS8-I y 6 intermedias)",
     "ud",
-    15,
+    16,
     150.0
    ],
    [
     "1. Canalizaciones, recintos y registros",
     "1.08",
-    "Registro secundario de superficie 450×450×150 mm IP55 IK10 con cerradura, empotrado en murete de fábrica",
+    "Registro secundario superior 450×450×150 mm IP55 IK10 con cerradura (RS1-S a RS8-S), empotrado en murete de fábrica",
     "ud",
     8,
     185.0
@@ -1359,9 +1352,9 @@
    [
     "1. Canalizaciones, recintos y registros",
     "1.11",
-    "Arqueta de paso 400×400×600 mm en canalización secundaria (ZC2)",
+    "Arqueta de paso 400×400×600 mm en canalización secundaria (RP-LC1)",
     "ud",
-    2,
+    1,
     150.0
    ],
    [
@@ -1369,7 +1362,7 @@
     "1.12",
     "Canalización secundaria 4 tubos ø25 (zanja, tubos y guías)",
     "m",
-    224.7,
+    239.7,
     24.0
    ],
    [
@@ -1465,20 +1458,12 @@
     "2.09",
     "Repartidor 2 salidas 5–2400 MHz (RITU: 1 por cable; final de ramal)",
     "ud",
-    4,
+    6,
     9.0
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
     "2.10",
-    "Repartidor 4 salidas 5–2400 MHz (final de ramal, 1 por cable)",
-    "ud",
-    2,
-    14.0
-   ],
-   [
-    "2. Red de radiodifusión y televisión (RTV)",
-    "2.11",
     "Derivador 2 salidas 5–2400 MHz (RITU y RS, 1 por cable)",
     "ud",
     14,
@@ -1486,23 +1471,23 @@
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
-    "2.12",
+    "2.11",
     "Cable coaxial RG-11 de exterior (2 troncales por ramal)",
     "m",
-    688,
+    722,
     2.4
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
-    "2.13",
+    "2.12",
     "Cable coaxial RG-6 (2 acometidas por PAU y red interior)",
     "m",
-    1182,
+    1220,
     0.95
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
-    "2.14",
+    "2.13",
     "PAU RTV: distribuidor de 2 entradas y 6 salidas (viviendas)",
     "ud",
     13,
@@ -1510,7 +1495,7 @@
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
-    "2.15",
+    "2.14",
     "PAU RTV: distribuidor de 2 entradas y 2 salidas (LC1, ZC1, ZC2)",
     "ud",
     3,
@@ -1518,7 +1503,7 @@
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
-    "2.16",
+    "2.15",
     "Toma BAT RTV (R-TV-SAT)",
     "ud",
     82,
@@ -1526,10 +1511,10 @@
    ],
    [
     "2. Red de radiodifusión y televisión (RTV)",
-    "2.17",
+    "2.16",
     "Carga 75 Ω",
     "ud",
-    8,
+    4,
     1.5
    ],
    [
@@ -1545,28 +1530,36 @@
     "3.02",
     "Cable multipar 25 pares de uso exterior",
     "m",
-    344,
+    361,
     3.8
    ],
    [
     "3. Red de cables de pares (CP)",
     "3.03",
-    "Regletas de 5/10 pares (punto de distribución en el registro de superficie)",
+    "Regleta de 5 pares (punto de distribución en RSn-S, hasta 4 pares)",
     "ud",
-    8,
-    30.0
+    7,
+    22.0
    ],
    [
     "3. Red de cables de pares (CP)",
     "3.04",
-    "Cable de acometida de 2 pares de uso exterior",
-    "m",
-    331,
-    0.6
+    "Regleta de 10 pares (punto de distribución en RS5-S: LC1 + V07, 5 pares)",
+    "ud",
+    1,
+    30.0
    ],
    [
     "3. Red de cables de pares (CP)",
     "3.05",
+    "Cable de acometida de 2 pares de uso exterior",
+    "m",
+    372,
+    0.6
+   ],
+   [
+    "3. Red de cables de pares (CP)",
+    "3.06",
     "Punto de terminación de red (PTR)",
     "ud",
     16,
@@ -1574,7 +1567,7 @@
    ],
    [
     "3. Red de cables de pares (CP)",
-    "3.06",
+    "3.07",
     "Multiplexor pasivo con 10 salidas RJ45 como mínimo (viviendas)",
     "ud",
     13,
@@ -1582,7 +1575,7 @@
    ],
    [
     "3. Red de cables de pares (CP)",
-    "3.07",
+    "3.08",
     "Cable U/UTP cat. 6 LSFH (red interior, 1 por conector)",
     "m",
     870,
@@ -1590,7 +1583,7 @@
    ],
    [
     "3. Red de cables de pares (CP)",
-    "3.08",
+    "3.09",
     "BAT RJ45 cat. 6 simple",
     "ud",
     82,
@@ -1598,7 +1591,7 @@
    ],
    [
     "3. Red de cables de pares (CP)",
-    "3.09",
+    "3.10",
     "BAT RJ45 cat. 6 doble",
     "ud",
     26,
@@ -1625,36 +1618,28 @@
     "4.03",
     "Repartidor TBA 2 salidas (final de ramal)",
     "ud",
-    1,
+    2,
     9.0
    ],
    [
     "4. Red de cables coaxiales (CC - TBA)",
     "4.04",
-    "Repartidor TBA 4 salidas (final de ramal)",
-    "ud",
-    1,
-    14.0
-   ],
-   [
-    "4. Red de cables coaxiales (CC - TBA)",
-    "4.05",
     "Cable coaxial RG-11 de exterior (troncales)",
     "m",
-    344,
+    361,
     2.4
    ],
    [
     "4. Red de cables coaxiales (CC - TBA)",
-    "4.06",
+    "4.05",
     "Cable coaxial RG-6 (acometidas y red interior)",
     "m",
-    576,
+    570,
     0.95
    ],
    [
     "4. Red de cables coaxiales (CC - TBA)",
-    "4.07",
+    "4.06",
     "PAU coaxial con distribuidor 2 salidas (viviendas)",
     "ud",
     13,
@@ -1662,7 +1647,7 @@
    ],
    [
     "4. Red de cables coaxiales (CC - TBA)",
-    "4.08",
+    "4.07",
     "PAU coaxial (LC1, ZC1 ×2, ZC2 ×2)",
     "ud",
     5,
@@ -1670,7 +1655,7 @@
    ],
    [
     "4. Red de cables coaxiales (CC - TBA)",
-    "4.09",
+    "4.08",
     "Toma TBA coaxial",
     "ud",
     28,
@@ -1678,10 +1663,10 @@
    ],
    [
     "4. Red de cables coaxiales (CC - TBA)",
-    "4.10",
+    "4.09",
     "Carga 75 Ω",
     "ud",
-    2,
+    0,
     1.5
    ],
    [
@@ -1705,7 +1690,7 @@
     "5.03",
     "Cable 24 fibras monomodo G.657.A2 de uso exterior",
     "m",
-    344,
+    361,
     2.4
    ],
    [
@@ -1721,7 +1706,7 @@
     "5.05",
     "Caja de segregación óptica de 4 fibras (en el registro de superficie)",
     "ud",
-    9,
+    8,
     55.0
    ],
    [
@@ -1729,7 +1714,7 @@
     "5.06",
     "Cable de acometida 2 fibras G.657.A2",
     "m",
-    351,
+    345,
     0.55
    ],
    [
@@ -1803,14 +1788,14 @@
    "cajas": {
     "RS1": 1,
     "RS2": 1,
-    "RS3": 2,
+    "RS3": 1,
     "RS4": 1,
     "RS5": 1,
     "RS6": 1,
     "RS7": 1,
     "RS8": 1
    },
-   "n_cajas": 9
+   "n_cajas": 8
   }
  },
  "tba": {
@@ -1845,80 +1830,80 @@
    ],
    [
     "V05",
-    16.0,
-    18.4,
-    20.3,
-    31.6
+    18.0,
+    20.4,
+    22.3,
+    33.6
    ],
    [
     "V06",
-    16.0,
-    18.3,
+    18.0,
     20.3,
-    31.5
+    22.3,
+    33.5
    ],
    [
     "ZC2",
-    16.3,
-    19.0,
-    21.1,
-    34.5
+    13.1,
+    15.8,
+    18.4,
+    31.2
    ],
    [
     "LC1",
-    24.3,
-    24.9,
-    25.0,
-    28.0
+    24.7,
+    26.0,
+    26.3,
+    32.9
    ],
    [
     "V07",
-    25.6,
-    27.1,
-    27.9,
-    34.7
+    24.5,
+    25.7,
+    25.9,
+    31.5
    ],
    [
     "V08",
-    25.6,
-    27.1,
-    27.9,
-    34.8
+    20.8,
+    22.5,
+    23.3,
+    31.5
    ],
    [
     "V09",
-    21.9,
-    23.8,
-    25.3,
-    34.8
+    20.8,
+    22.5,
+    23.3,
+    31.6
    ],
    [
     "V10",
-    21.9,
-    23.9,
-    25.3,
-    34.8
+    17.0,
+    19.3,
+    20.7,
+    31.6
    ],
    [
     "V11",
-    18.1,
-    20.6,
-    22.7,
-    34.8
+    17.0,
+    19.3,
+    20.7,
+    31.6
    ],
    [
     "V12",
-    18.1,
-    20.7,
-    22.7,
-    34.9
+    12.2,
+    15.0,
+    17.1,
+    30.6
    ],
    [
     "V13",
-    13.2,
-    16.1,
-    18.7,
-    32.4
+    12.2,
+    15.1,
+    17.1,
+    30.7
    ],
    [
     "ZC1",
@@ -1951,50 +1936,50 @@
     "cargas": 0
    },
    "RS3": {
-    "elemento": "repartidor",
-    "tap": null,
-    "salidas": 4,
-    "acometidas": 4,
-    "cargas": 0
-   },
-   "RS8": {
-    "elemento": "derivador",
-    "tap": 20,
-    "salidas": 2,
-    "acometidas": 1,
-    "cargas": 1
-   },
-   "RS4": {
-    "elemento": "derivador",
-    "tap": 20,
-    "salidas": 2,
-    "acometidas": 2,
-    "cargas": 0
-   },
-   "RS5": {
-    "elemento": "derivador",
-    "tap": 15,
-    "salidas": 2,
-    "acometidas": 2,
-    "cargas": 0
-   },
-   "RS6": {
     "elemento": "derivador",
     "tap": 10,
     "salidas": 2,
     "acometidas": 2,
     "cargas": 0
    },
-   "RS7": {
+   "RS4": {
     "elemento": "repartidor",
     "tap": null,
     "salidas": 2,
-    "acometidas": 1,
-    "cargas": 1
+    "acometidas": 2,
+    "cargas": 0
+   },
+   "RS5": {
+    "elemento": "derivador",
+    "tap": 20,
+    "salidas": 2,
+    "acometidas": 2,
+    "cargas": 0
+   },
+   "RS6": {
+    "elemento": "derivador",
+    "tap": 15,
+    "salidas": 2,
+    "acometidas": 2,
+    "cargas": 0
+   },
+   "RS7": {
+    "elemento": "derivador",
+    "tap": 10,
+    "salidas": 2,
+    "acometidas": 2,
+    "cargas": 0
+   },
+   "RS8": {
+    "elemento": "repartidor",
+    "tap": null,
+    "salidas": 2,
+    "acometidas": 2,
+    "cargas": 0
    }
   },
-  "max_retorno": 27.1,
-  "max_directo": 34.9,
+  "max_retorno": 26.8,
+  "max_directo": 33.6,
   "cumple": true,
   "F": [
    5,
@@ -2069,19 +2054,19 @@
     "max_entre_registros": 16.0,
     "cumple_30m": true
    },
-   "RCD1-RS8": {
+   "RS3-RS4": {
+    "L": 21.85,
+    "max_entre_registros": 21.85,
+    "cumple_30m": true
+   },
+   "RCD1-RCD2": {
     "L": 8.5,
     "max_entre_registros": 8.5,
     "cumple_30m": true
    },
-   "RS8-RS4": {
-    "L": 37.2,
-    "max_entre_registros": 18.6,
-    "cumple_30m": true
-   },
-   "RS4-RS5": {
-    "L": 32.0,
-    "max_entre_registros": 16.0,
+   "RCD2-RS5": {
+    "L": 21.2,
+    "max_entre_registros": 21.2,
     "cumple_30m": true
    },
    "RS5-RS6": {
@@ -2090,8 +2075,13 @@
     "cumple_30m": true
    },
    "RS6-RS7": {
-    "L": 22.0,
-    "max_entre_registros": 22.0,
+    "L": 32.0,
+    "max_entre_registros": 16.0,
+    "cumple_30m": true
+   },
+   "RS7-RS8": {
+    "L": 32.0,
+    "max_entre_registros": 16.0,
     "cumple_30m": true
    }
   },
@@ -2180,29 +2170,35 @@
     ],
     "cumple": true
    },
-   "RS3-ZC2": {
-    "L": 33.86,
+   "RS4-ZC2": {
+    "L": 11.21,
     "tramos": [
      [
-      11.32,
-      2
-     ],
-     [
-      10.93,
-      0
-     ],
-     [
-      11.61,
-      0
+      11.21,
+      1
      ]
     ],
     "cumple": true
    },
-   "RS4-V07": {
-    "L": 13.75,
+   "RS5-LC1": {
+    "L": 25.59,
     "tramos": [
      [
-      10.62,
+      12.0,
+      1
+     ],
+     [
+      13.59,
+      1
+     ]
+    ],
+    "cumple": true
+   },
+   "RS5-V07": {
+    "L": 16.21,
+    "tramos": [
+     [
+      13.08,
       2
      ],
      [
@@ -2212,11 +2208,11 @@
     ],
     "cumple": true
    },
-   "RS4-V08": {
-    "L": 14.21,
+   "RS6-V08": {
+    "L": 15.75,
     "tramos": [
      [
-      11.08,
+      12.62,
       2
      ],
      [
@@ -2226,11 +2222,11 @@
     ],
     "cumple": true
    },
-   "RS5-V09": {
-    "L": 13.75,
+   "RS6-V09": {
+    "L": 16.21,
     "tramos": [
      [
-      10.62,
+      13.08,
       2
      ],
      [
@@ -2240,11 +2236,11 @@
     ],
     "cumple": true
    },
-   "RS5-V10": {
-    "L": 14.21,
+   "RS7-V10": {
+    "L": 15.75,
     "tramos": [
      [
-      11.08,
+      12.62,
       2
      ],
      [
@@ -2254,11 +2250,11 @@
     ],
     "cumple": true
    },
-   "RS6-V11": {
-    "L": 13.75,
+   "RS7-V11": {
+    "L": 16.21,
     "tramos": [
      [
-      10.62,
+      13.08,
       2
      ],
      [
@@ -2268,11 +2264,11 @@
     ],
     "cumple": true
    },
-   "RS6-V12": {
-    "L": 14.21,
+   "RS8-V12": {
+    "L": 15.75,
     "tramos": [
      [
-      11.08,
+      12.62,
       2
      ],
      [
@@ -2282,31 +2278,33 @@
     ],
     "cumple": true
    },
-   "RS7-V13": {
-    "L": 10.21,
+   "RS8-V13": {
+    "L": 16.21,
     "tramos": [
      [
-      7.08,
+      13.08,
       2
      ],
      [
       3.13,
       1
-     ]
-    ],
-    "cumple": true
-   },
-   "RS8-LC1": {
-    "L": 5.99,
-    "tramos": [
-     [
-      5.99,
-      2
      ]
     ],
     "cumple": true
    }
   },
+  "usuarios_por_punto": {
+   "RS1": 2,
+   "RS2": 2,
+   "RS3": 2,
+   "RS4": 1,
+   "RS5": 2,
+   "RS6": 2,
+   "RS7": 2,
+   "RS8": 2
+  },
+  "max_usuarios_por_punto": 2,
+  "cumple_max_2_usuarios": true,
   "pau_infra": 16,
   "tubos_principal": "6 (11 a 20 PAU): 1 RTV, 1 pares, 2 coaxiales, 1 fibra, 1 reserva",
   "tomas_ec": {
@@ -2322,8 +2320,8 @@
    }
   },
   "tba": {
-   "max_directo": 34.9,
-   "max_retorno": 27.1,
+   "max_directo": 33.6,
+   "max_retorno": 26.8,
    "cumple": true
   },
   "vivienda": {
@@ -2337,5 +2335,209 @@
    "total_registros": 18,
    "dist_FO_BATdoble_m": 0.4
   }
+ },
+ "puntos_distribucion": {
+  "RS1": {
+   "ramal": "Norte",
+   "usuarios": [
+    "V01",
+    "V02"
+   ],
+   "inferior": "RS1-I",
+   "superior": "RS1-S",
+   "pos_inferior": [
+    40.0,
+    29.25
+   ],
+   "pos_superior": [
+    40.0,
+    30.15
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × derivador 2 s. 15 dB",
+   "tba": "derivador 2 s. 20 dB",
+   "pares": "regleta 5 pares (4 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS2": {
+   "ramal": "Norte",
+   "usuarios": [
+    "V03",
+    "V04"
+   ],
+   "inferior": "RS2-I",
+   "superior": "RS2-S",
+   "pos_inferior": [
+    72.0,
+    29.25
+   ],
+   "pos_superior": [
+    72.0,
+    30.15
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × derivador 2 s. 10 dB",
+   "tba": "derivador 2 s. 15 dB",
+   "pares": "regleta 5 pares (4 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS3": {
+   "ramal": "Norte",
+   "usuarios": [
+    "V05",
+    "V06"
+   ],
+   "inferior": "RS3-I",
+   "superior": "RS3-S",
+   "pos_inferior": [
+    104.0,
+    29.25
+   ],
+   "pos_superior": [
+    104.0,
+    30.15
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × derivador 2 s. 10 dB",
+   "tba": "derivador 2 s. 10 dB",
+   "pares": "regleta 5 pares (4 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS4": {
+   "ramal": "Norte",
+   "usuarios": [
+    "ZC2"
+   ],
+   "inferior": "RS4-I",
+   "superior": "RS4-S",
+   "pos_inferior": [
+    125.85,
+    29.25
+   ],
+   "pos_superior": [
+    125.85,
+    30.15
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × repartidor 2 s.",
+   "tba": "repartidor 2 s.",
+   "pares": "regleta 5 pares (2 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS5": {
+   "ramal": "Sur",
+   "usuarios": [
+    "LC1",
+    "V07"
+   ],
+   "inferior": "RS5-I",
+   "superior": "RS5-S",
+   "pos_inferior": [
+    24.0,
+    20.75
+   ],
+   "pos_superior": [
+    24.0,
+    19.85
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × derivador 2 s. 20 dB",
+   "tba": "derivador 2 s. 20 dB",
+   "pares": "regleta 10 pares (5 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS6": {
+   "ramal": "Sur",
+   "usuarios": [
+    "V08",
+    "V09"
+   ],
+   "inferior": "RS6-I",
+   "superior": "RS6-S",
+   "pos_inferior": [
+    56.0,
+    20.75
+   ],
+   "pos_superior": [
+    56.0,
+    19.85
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × derivador 2 s. 10 dB",
+   "tba": "derivador 2 s. 15 dB",
+   "pares": "regleta 5 pares (4 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS7": {
+   "ramal": "Sur",
+   "usuarios": [
+    "V10",
+    "V11"
+   ],
+   "inferior": "RS7-I",
+   "superior": "RS7-S",
+   "pos_inferior": [
+    88.0,
+    20.75
+   ],
+   "pos_superior": [
+    88.0,
+    19.85
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × derivador 2 s. 10 dB",
+   "tba": "derivador 2 s. 10 dB",
+   "pares": "regleta 5 pares (4 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  },
+  "RS8": {
+   "ramal": "Sur",
+   "usuarios": [
+    "V12",
+    "V13"
+   ],
+   "inferior": "RS8-I",
+   "superior": "RS8-S",
+   "pos_inferior": [
+    120.0,
+    20.75
+   ],
+   "pos_superior": [
+    120.0,
+    19.85
+   ],
+   "conexion_m": 2.0,
+   "rtv": "2 × repartidor 2 s.",
+   "tba": "repartidor 2 s.",
+   "pares": "regleta 5 pares (4 en uso)",
+   "fo": "1 caja(s) de segregación de 4 fibras (4 en uso)"
+  }
+ },
+ "cp": {
+  "pares_demandados": 33,
+  "pares_con_reserva": 40,
+  "umbral": 30,
+  "multipar": true,
+  "topologia": "árbol-rama: un cable multipar de 25 pares por ramal con puntos de distribución (regletas) en cada RSn-S; cada usuario tiene sus pares propios",
+  "regletas_rs": {
+   "RS1": 5,
+   "RS2": 5,
+   "RS3": 5,
+   "RS4": 5,
+   "RS5": 10,
+   "RS6": 5,
+   "RS7": 5,
+   "RS8": 5
+  }
+ },
+ "registros_cambio_direccion": {
+  "RCD1": [
+   2.8,
+   29.25
+  ],
+  "RCD2": [
+   2.8,
+   20.75
+  ]
  }
 }

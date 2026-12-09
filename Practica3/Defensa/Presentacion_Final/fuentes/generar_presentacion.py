@@ -39,7 +39,9 @@ PDF = SALIDA / "Presentacion_Final_ICT.pdf"
 CAPTURAS = RAIZ / "Sesion3" / "CAST60" / "Capturas"
 
 D = json.loads((RAIZ / "Calculos" / "diseno_ict.json").read_text(encoding="utf-8"))
-PRESUPUESTO = {"PEM": "48.242,19 €", "TOTAL": "69.463,93 €"}   # memoria Rev. 2, capítulo 4
+_PEM = sum(it[4] * it[5] for it in D["mediciones"]["items"])        # mismas mediciones que la memoria (cap. 4)
+_eur = lambda v: "{:,.2f}".format(v).replace(",", "X").replace(".", ",").replace("X", ".") + " €"
+PRESUPUESTO = {"PEM": _eur(_PEM), "TOTAL": _eur(_PEM * 1.19 * 1.21)}
 
 # ---------------------------------------------------------------- estilo
 NAVY = "1F3864"
@@ -315,9 +317,9 @@ def construir(img):
     L.etiqueta(ax - 1.5, ay - 1.25, 1.75, 0.36, "RITU (en ZC1)", NAVY, size=12)
     L.linea(ax - 0.62, ay - 0.89, ax, ay - 0.02, NAVY, 1.75)
     nx, ny = P(905, 255)
-    L.etiqueta(nx - 1.9, ny - 0.18, 3.8, 0.38, "Ramal Norte · V01–V06 y ZC2 (RS1–RS3)", COL["CP"], size=12)
+    L.etiqueta(nx - 1.9, ny - 0.18, 3.8, 0.38, "Ramal Norte · V01–V06 y ZC2 (RS1–RS4)", COL["CP"], size=12)
     sx, sy = P(1330, 800)
-    L.etiqueta(sx - 2.0, sy - 0.1, 4.0, 0.38, "Ramal Sur · LC1 y V07–V13 (RS8, RS4–RS7)", COL["RTV"], size=12)
+    L.etiqueta(sx - 2.0, sy - 0.1, 4.0, 0.38, "Ramal Sur · LC1 y V07–V13 (RS5–RS8)", COL["RTV"], size=12)
     kp = [("13", "viviendas unifamiliares"), ("2 plantas", "176 m² por vivienda"), ("1 local", "LC1 · 160 m²"),
           ("2 zonas comunes", "ZC1 96 m² · ZC2 48 m² + jardín"), ("6.900 m²", "conjunto de 138 × 50 m")]
     for i, (v, e) in enumerate(kp):
@@ -325,15 +327,15 @@ def construir(img):
 
     # 3 · Plano general y canalizaciones -----------------------------------------------------------
     s, L = nueva(prs, 3, "Plano general y canalizaciones ICT",
-                 "Canalización subterránea bajo las aceras · 2 ramales desde el RITU · 8 registros secundarios dobles (lámina ICT-06)",
+                 "8 puntos de distribución de máx. 2 usuarios, cada uno con arqueta RSn-I y registro superior RSn-S (lámina ICT-06)",
                  COL["CAN"])
     L.imagen(img["06_Canalizacion_General"], 0.45, 1.25, w=9.25, h=3.45)
     L.imagen(img["16_Registro_Secundario"], 9.9, 1.25, w=3.0, h=2.36)
-    L.texto(9.9, 3.62, 3.0, 1.2, [("Registro secundario doble (ICT-16)", {"bold": True, "color": "1E6B32", "size": 12}),
-                                  ("**Abajo:** arqueta enterrada 400 × 400 × 600 (paso de la principal)", {"size": 11}),
-                                  ("**Arriba:** registro de superficie 450 × 450 × 150, IP55 IK10, con llave", {"size": 11})])
+    L.texto(9.9, 3.62, 3.0, 1.2, [("Dos registros por punto (ICT-16)", {"bold": True, "color": "1E6B32", "size": 12}),
+                                  ("**RSn-I:** arqueta enterrada 400 × 400 × 600 (paso de la principal)", {"size": 11}),
+                                  ("**RSn-S:** registro superior 450 × 450 × 150, IP55 IK10, con llave", {"size": 11})])
     ley = [("Canal. externa y de enlace", "4 × ø63 mm · enlace sup. 2 × ø40", "404040", MSO_LINE_DASH_STYLE.DASH, 3),
-           ("Canal. principal (distribución)", "6 × ø50 mm · 248 m de zanja", "D62728", None, 4),
+           ("Canal. principal (distribución)", "6 × ø50 mm · %s m de zanja" % fmt(D["L_principal_total"]), "D62728", None, 4),
            ("Canal. secundaria (dispersión)", "4 × ø25 mm por usuario", COL["CAN"], None, 4),
            ("Red interior de usuario", "tubos ø20 mm en estrella", "7F7F7F", None, 1.5)]
     L.texto(0.45, 4.85, 5.0, 0.3, "Canalizaciones", size=13, bold=True, color=NAVY)
@@ -341,14 +343,14 @@ def construir(img):
         y = 5.3 + i * 0.42
         L.linea(0.5, y + 0.12, 1.2, y + 0.12, c, wd, dash)
         L.texto(1.32, y - 0.04, 4.4, 0.34, f"**{a}** · {b}", size=12, color="333333")
-    reg = [("AE · RE · RCD1", "arquetas 400 × 400 × 600"), ("RITU (ZC1)", "armario 2000 × 1500 × 500"),
-           ("RS1–RS8", "arqueta + registro de superficie"), ("AI1–AI6", "arquetas cada ≤ 30 m"),
-           ("RP", "registro de paso 360 × 360 × 120 en fachada"), ("RTR × 16", "caja 500 × 600 × 80, interior")]
+    reg = [("AE · RE · RCD1 · RCD2", "arquetas 400 × 400 × 600"), ("RITU (ZC1)", "armario 2000 × 1500 × 500"),
+           ("RS1–RS8", "8 RSn-I + 8 RSn-S · máx. 2 usuarios"), ("AI1–AI6", "arquetas cada ≤ 30 m"),
+           ("RP", "registro de paso en fachada · arqueta RP-LC1"), ("RTR × 16", "caja 500 × 600 × 80, interior")]
     L.texto(5.85, 4.85, 4.0, 0.3, "Registros y recintos", size=13, bold=True, color=NAVY)
     for i, (a, b) in enumerate(reg):
         L.texto(5.85, 5.26 + i * 0.29, 4.2, 0.3, f"**{a}** · {b}", size=11.5, color="333333")
     L.panel(9.9, 4.95, 3.0, 1.95, "Recorrido", NAVY,
-            ["AE → RE → RITU", "RITU → RCD1 → RS (principal)", "RS → RTR (secundaria)", "RTR → tomas (interior)"],
+            ["AE → RE → RITU", "RITU → RCD1/RCD2 → RSn-I", "RSn-I → RSn-S (4 × ø50)", "RSn-S → RTR → tomas"],
             size=11.5, titulo_size=12.5)
 
     # 4 · Red interior ------------------------------------------------------------------------------
@@ -409,29 +411,30 @@ def construir(img):
         for i, p in enumerate(cast):
             L.imagen(p, 8.85 + (i % 2) * 2.05, 4.8 + (i // 2) * 1.08, w=1.98, h=1.02)
     else:
-        L.panel(8.85, 4.45, 4.05, 2.1, "Elementos", COL["RTV"],
-                ["Cabecera: monocanales UHF/FM/DAB, FI-SAT y mezclador 3E/2S",
-                 "Troncales 2 × RG-11 · derivadores 30/15/10 dB · repartidor final",
-                 "32 acometidas RG-6 · PAU: distribuidor 2 entradas",
-                 "Servicio en LC1, ZC1 y ZC2 · salidas libres con 75 Ω"], size=11, titulo_size=12)
+        L.panel(8.85, 4.4, 4.05, 2.55, "Distribución corregida (Rev. 3)", COL["RTV"],
+                ["8 puntos de máx. 2 usuarios: ZC2 en RS4 · LC1 + V07 en RS5",
+                 "Cada punto: arqueta RSn-I + registro RSn-S con 2 derivadores",
+                 "RITU: mezclador 3E/2S → derivador ZC1 → repartidor N/S por cable (4 troncales)",
+                 "Repartidor final en RS4 y RS8 · 32 acometidas RG-6 · cargas 75 Ω"], size=10.5, titulo_size=12)
 
     # 6 · CP / CPT -------------------------------------------------------------------------------------
     s, L = nueva(prs, 6, "Red de cables de pares (CP) y pares trenzados (CPT)",
-                 "Distribución con cables multipares de 25 pares · red interior de pares trenzados Cat. 6 · lámina ICT-11",
+                 "Más de 30 pares → multipares de 25 pares en árbol-rama · regletas en RSn-S · red interior Cat. 6 · lámina ICT-11",
                  COL["CP"])
     L.imagen(img["11_Esquema_CP"], 0.45, 1.25, w=8.3, h=5.7)
-    L.caja(8.95, 1.25, 3.95, 1.05, fill=COL["CP"], line=None)
-    L.texto(9.05, 1.3, 3.75, 0.95, [("¿Por qué CP?", {"bold": True, "size": 13, "color": "FFFFFF"}),
+    L.caja(8.95, 1.25, 3.95, 1.0, fill=COL["CP"], line=None)
+    L.texto(9.05, 1.28, 3.75, 0.95, [("¿Por qué CP?", {"bold": True, "size": 13, "color": "FFFFFF"}),
                                    (f"PAU más alejado: {far[0]} a **{fmt(far[1])} m** > 100 m "
                                     "→ distribución mediante **cables de pares**", {"size": 12.5, "color": "FFFFFF"})])
     filas = [["Pares", "Valor"], ["Demandados", f"{cab['CP_pares'][0]}"], ["Factor de reserva", "1,2 (20 %)"],
-             ["Necesarios", f"{fmt(cab['CP_pares'][1])} → {cab['CP_pares'][2]}"], ["Instalados", "52 (2 × 25 + 2)"]]
-    L.tabla(8.95, 2.6, 3.95, filas, [2.0, 1.95], alto_fila=0.33, size=12, cab_color=COL["CP"], negrita_ult=True)
-    L.panel(8.95, 4.45, 3.95, 2.0, "De la red común al usuario", COL["CP"],
-            ["RITU: punto de interconexión, regletas 6 × 10 pares",
-             f"Cable de 25 pares por ramal (N {rams['Norte']['total'][0]} y S {rams['Sur']['total'][0]} en uso)",
-             "RS: regletas 5/10 pares · acometidas de 2 pares",
-             "RTR: PTR + multiplexor → 10 RJ45 en estrella (U/UTP Cat. 6)"], size=11, titulo_size=12)
+             ["Necesarios", f"{fmt(cab['CP_pares'][1])} → {cab['CP_pares'][2]}"],
+             ["Límite Tema 3", f"{cab['CP_pares'][2]} ≥ 30 → multipares"], ["Instalados", "52 (2 × 25 + 2)"]]
+    L.tabla(8.95, 2.45, 3.95, filas, [1.75, 2.2], alto_fila=0.32, size=11.5, cab_color=COL["CP"], negrita_ult=True)
+    L.panel(8.95, 4.5, 3.95, 2.4, "Árbol-rama con pares dedicados", COL["CP"],
+            [f"1 multipar de 25 pares por ramal (N {rams['Norte']['total'][0]} y S {rams['Sur']['total'][0]} en uso)",
+             "Regleta en cada RSn-S (RSn-I: solo paso del cable)",
+             "Cada usuario, sus pares: ninguna línea compartida",
+             "RTR: PTR + multiplexor → 10 RJ45 (Cat. 6 en estrella)"], size=10.5, titulo_size=12)
 
     # 7 · CC-TBA -----------------------------------------------------------------------------------------
     s, L = nueva(prs, 7, "Red de cables coaxiales de banda ancha (CC-TBA)",
@@ -447,7 +450,7 @@ def construir(img):
     L.panel(8.95, 4.0, 3.95, 2.45, "TBA frente a RTV", COL["TBA"],
             ["RTV: señales captadas por la comunidad, cabecera propia, red duplicada",
              "TBA: la alimenta un operador, bidireccional (retorno 5–65 MHz), 1 acometida por PAU",
-             "RITU: repartidor N/S + derivador ZC1 · RS: derivador · fin de ramal: repartidor"], size=11, titulo_size=12)
+             "RITU: repartidor N/S + derivador ZC1 · RSn-S: derivador · RS4 y RS8: repartidor"], size=11, titulo_size=12)
 
     # 8 · FO -------------------------------------------------------------------------------------------
     s, L = nueva(prs, 8, "Red de fibra óptica (FO)",
@@ -471,7 +474,7 @@ def construir(img):
             bold=True, color="FFFFFF", align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
     L.panel(8.95, 5.4, 3.95, 1.5, "Elementos", COL["FO"],
             ["Registro principal óptico: salida 48 + 8, entrada 104 SC/APC",
-             f"{fo['registro']['n_cajas']} cajas de segregación de 4 fibras (2 en RS3)",
+             f"{fo['registro']['n_cajas']} cajas de segregación de 4 fibras (una por RSn-S)",
              "Acometidas de 2 fibras → roseta 2 SC/APC → toma FO del salón"], size=10.5, titulo_size=11.5)
 
     # 9 · RTR -------------------------------------------------------------------------------------------
@@ -515,7 +518,7 @@ def construir(img):
              "Junto al acceso de los operadores y bajo el mástil: enlace inferior 6,4 m y superior 4,5 m"],
             size=11.5, titulo_size=12)
     filas = [["Elemento", "Dimensiones y equipamiento"], ["Armario", "2000 × 1500 × 500 mm (mín. 2000 × 1000 × 500)"],
-             ["Zona superior · RTV", "Cabecera + distribución (2 derivadores, 2 repartidores)"],
+             ["Zona superior · RTV", "Cabecera + 2 derivadores (ZC1) + 2 repartidores N/S (necesarios)"],
              ["Zona inferior · operadores", "Regletas 6 × 10 p. · coaxial · registro óptico 104/56"],
              ["Tubos", "2 × ø40 mástil · 4 × ø63 enlace · 6 × ø50 principal"]]
     L.tabla(5.85, 4.45, 7.05, filas, [2.2, 4.85], alto_fila=0.32, size=11)
@@ -528,7 +531,7 @@ def construir(img):
     concl = ["**Diseño integral** de la ICT del conjunto: desde la arqueta de entrada hasta cada toma.",
              "**Cuatro servicios** distribuidos: RTV duplicada, pares, coaxial TBA y fibra óptica.",
              "**Dimensionado y comprobación técnica** de cada red: niveles, atenuaciones, balance óptico y reservas.",
-             "**Criterios normativos y docentes** aplicados: RD 346/2011, ZC2 gimnasio, RTV en el local y RS doble."]
+             "**Criterios normativos y docentes** aplicados: máx. 2 usuarios por punto, RSn-I + RSn-S, ZC2 gimnasio y RTV en el local."]
     for i, t in enumerate(concl):
         y = 1.35 + i * 0.86
         L.caja(0.5, y, 0.5, 0.5, fill=NAVY, line=None, forma=MSO_SHAPE.OVAL)

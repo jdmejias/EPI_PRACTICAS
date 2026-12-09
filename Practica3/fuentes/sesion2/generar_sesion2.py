@@ -40,10 +40,10 @@ import diseno_ict as D  # noqa: E402
 
 S1 = sys.argv[1] if len(sys.argv) > 1 else "../Sesion1_Esquemas"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "."
-FECHA = "02/12/2026"
+FECHA = "09/12/2026"
 FONT = "Arial, Helvetica, sans-serif"
 TOTAL_HOJAS = 16
-REV = "Rev. 2"
+REV = "Rev. 3"
 
 # ---------------------------------------------------------------- gama de colores (pizarra)
 C_EXT = "#3c3c3c"        # canalización externa / enlace
@@ -382,7 +382,7 @@ def draw_ict_site(v, detail=False, labels=True):
         v.sh.ppath("ICT-RECINTOS", [(px - 1.0, py + 1.0), (px + 1.0, py - 1.0)], sw=0.3)
         v.sh.ppath("ICT-RECINTOS", [(px, py - 1.3), (px, py - 3.6), (px - 1.4, py - 4.6)], sw=0.3)
         v.sh.ppath("ICT-RECINTOS", [(px, py - 3.6), (px + 1.4, py - 4.6)], sw=0.3)
-    for name, (x, y) in [("AE", D.AE), ("RE", D.RE), ("RCD1", D.RCD1)]:
+    for name, (x, y) in [("AE", D.AE), ("RE", D.RE), ("RCD1", D.RCD1), ("RCD2", D.RCD2)]:
         v.pbox("ICT-REGISTROS", x, y, reg, reg, fill="#e6e6e6", stroke="#000", sw=0.35)
     # Rev. 1: registro secundario = arqueta enterrada + registro de superficie, unidos por 4 tubos ø50
     for name, (x, y) in D.RS.items():
@@ -408,14 +408,18 @@ def draw_ict_site(v, detail=False, labels=True):
         return
     T = "ICT-TEXTOS"
     s = 1.8 if not detail else 2.2
+    # Rev. 3: los dos registros físicos de cada punto de distribución, con su nombre: RSn-S (superior, en el
+    # murete) por el lado de la parcela y RSn-I (arqueta enterrada) por el lado del vial.
     for name, (x, y) in D.RS_SUP.items():
-        dy = (-2.4 if y > 25 else 2.4) if not detail else (-2.6 if y > 25 else 2.6)
-        if name == "RS8":
-            v.text(T, x, y, "RS8", s, dx=-2.4, dy=0, anchor="end", weight="bold", halo=True)
-            continue
-        v.text(T, x, y, name, s, dy=dy, weight="bold", halo=True)
+        north = y > 25
+        dy = (-2.4 if north else 2.4) if not detail else (-2.6 if north else 2.6)
+        v.text(T, x, y, D.rs_sup(name), s, dy=dy, weight="bold", halo=True, fill=C_RSUP_LN)
+        xi, yi = D.RS[name]
+        v.text(T, xi, yi, D.rs_inf(name), s * 0.85, dy=(2.3 if north else -2.3) if not detail else
+               (2.5 if north else -2.5), weight="bold", halo=True)
     v.text(T, D.RCD1[0], D.RCD1[1], "RCD1", s, dx=3.0 if not detail else 2.4, dy=-2.4 if not detail else 0,
            anchor="start", weight="bold", halo=True)
+    v.text(T, D.RCD2[0], D.RCD2[1], "RCD2", s, dx=-2.2, dy=0, anchor="end", weight="bold", halo=True)
     v.text(T, D.AE[0], D.AE[1], "AE", s, dy=-2.8, weight="bold", halo=True)
     v.text(T, D.RE[0], D.RE[1], "RE", s, dy=-2.8 if not detail else -2.6, weight="bold", halo=True)
 
@@ -433,19 +437,22 @@ def sheet_06():
     v.text(T, 5.05, 42.2, "RITU", 1.9, dx=0, dy=0, weight="bold")
     v.text(T, 7.6, 45.6, "Mástil RTV (cubierta ZC1)", 1.6, anchor="start", halo=True)
     # tubos y longitudes de la canalización principal
-    lab = {"RCD1-RS1": (12.0, 29.25), "RS1-RS2": (48.0, 29.25), "RS2-RS3": (80.0, 29.25),
-           "RS8-RS4": (12.0, 20.75), "RS4-RS5": (48.0, 20.75), "RS5-RS6": (80.0, 20.75),
-           "RS6-RS7": (115.0, 20.75)}
+    lab = {"RCD1-RS1": (12.0, 29.25), "RS1-RS2": (47.0, 29.25), "RS2-RS3": (79.0, 29.25),
+           "RS3-RS4": (115.0, 29.25), "RCD2-RS5": (14.0, 20.75), "RS5-RS6": (31.0, 20.75),
+           "RS6-RS7": (63.0, 20.75), "RS7-RS8": (95.0, 20.75)}
     for k, (x, y) in lab.items():
         L = D.plen(D.PRINCIPAL[k])
-        v.text(T, x, y, "6×ø50 · %s m" % fmt(L, 1), 1.6, dy=(-1.9 if y > 25 else 1.9), fill=C_PRINC,
+        v.text(T, x, y, "6×ø50 · %s m" % fmt(L, 1), 1.6, dy=(1.9 if y > 25 else -1.9), fill=C_PRINC,
                weight="bold", halo=True)
     v.text(T, 2.8, 35.0, "6×ø50", 1.6, dx=-1.6, anchor="end", fill=C_PRINC, weight="bold", halo=True, rot=90)
     v.text(T, -1.0, 46.6, "4×ø63", 1.6, fill=C_EXT, weight="bold", halo=True)
-    for x, y in ((36.0, 31.4), (68.0, 31.4), (100.0, 31.4), (36.0, 18.6), (68.0, 18.6), (100.0, 18.6),
-                 (130.5, 18.6)):
+    for x, y in ((35.0, 31.4), (67.0, 31.4), (99.0, 31.4), (29.0, 18.6), (61.0, 18.6), (93.0, 18.6),
+                 (125.0, 18.6)):
         v.text(T, x, y, "4×ø25", 1.5, fill="#8a6a00", weight="bold", halo=True)
-    v.text(T, 110.0, 29.75, "4×ø25 → ZC2", 1.5, dy=1.7, fill="#8a6a00", weight="bold", halo=True)
+    v.text(T, 125.85, 35.5, "4×ø25 → ZC2", 1.5, dx=1.2, anchor="start", fill="#8a6a00", weight="bold", halo=True)
+    v.text(T, 8.0, 18.6, "4×ø25 → LC1", 1.5, fill="#8a6a00", weight="bold", halo=True)
+    x, y = D.RP_LC1
+    v.text(T, x, y, "RP-LC1", 1.4, dy=-1.6, fill="#8a6a00", halo=True)
     for name, ai in D.arquetas_intermedias().items():
         x, y = ai["pos"]
         v.text(T, x, y, name, 1.4, dy=(-2.2 if y > 25 else 2.2), fill="#444", halo=True)
@@ -470,10 +477,10 @@ def sheet_06():
              ("line", C_PRINC, "Canal. principal (red de distribución) · 6 tubos ø50", 1.0, None),
              ("line", C_SEC, "Canal. secundaria (red de dispersión) · 4 tubos ø25", 0.7, None),
              ("box", C_RITU, "RITU · recinto único 2000×1500×500 mm", "", "#000", 4.5, 3.2),
-             ("box", "#e6e6e6", "AE / RE / RCD1 · arquetas de entrada, enlace y cambio dir.", "", "#000", 3.2, 3.2),
+             ("box", "#e6e6e6", "AE / RE / RCD1 / RCD2 · entrada, enlace y cambio dir.", "", "#000", 3.2, 3.2),
              ("box", C_RTR, "RTR · registro de terminación de red 500×600×80", "", "#7a1f14", 3.2, 2.2),
-             ("box", "#ffffff", "RS · arqueta enterrada 400×400×600 (bajo acera)", "", "#000", 2.6, 2.6),
-             ("box", C_RSUP, "RS · registro de superficie 450×450×150 IP55 IK10", "", C_RSUP_LN, 3.4, 1.9),
+             ("box", "#ffffff", "RSn-I · arqueta enterrada 400×400×600 (bajo acera)", "", "#000", 2.6, 2.6),
+             ("box", C_RSUP, "RSn-S · registro superior 450×450×150 IP55 IK10", "", C_RSUP_LN, 3.4, 1.9),
              ("box", C_AI, "AI · arqueta intermedia 400×400×600 (tramos > 30 m)", "", "#000", 2.2, 2.2)]
     for i, it in enumerate(items):
         col, rowi = divmod(i, 3)
@@ -483,22 +490,22 @@ def sheet_06():
         else:
             leg_box(sh, xx, yy, it[1], it[2], stroke=it[4], size=2.2, w=it[5], h=it[6])
     leg_box(sh, x, y + 7 + 3 * 6.0, "#ffffff",
-            "RP · registro de paso de la secundaria (fachada / ZC2)", stroke="#8a6a00", size=2.2, w=1.6, h=1.6)
+            "RP · registro de paso de la secundaria (fachada / arqueta RP-LC1)", stroke="#8a6a00", size=2.2, w=1.6,
+            h=1.6)
     north_arrow(sh, 262, 236, r=7)
     scale_bar(sh, 228, 254, 2.5, 20, 5)
     sh.ptext(L, 250, 263, "Escala 1:400 (A3)", 2.2)
     # cuadro de registros secundarios
     X, Y = 17, 232
-    sh.ptext(L, X, Y - 4.5, "REGISTROS SECUNDARIOS (ARQUETA + REGISTRO DE SUPERFICIE) Y USUARIOS SERVIDOS", 2.6,
+    sh.ptext(L, X, Y - 4.5, "PUNTOS DE DISTRIBUCIÓN (MÁX. 2 USUARIOS): ARQUETA RSn-I + REGISTRO SUPERIOR RSn-S", 2.6,
              anchor="start", weight="bold")
     rows = []
     for rs, ps in D.RS_PAU.items():
-        ram = next(k for k, vv in D.RAMALES.items() if rs in vv)
         far = max(D.route_to(p)[0] for p in ps)
-        rows.append([rs, ram, ", ".join(ps), fmt(far, 1)])
+        rows.append(["%s · %s" % (D.rs_inf(rs), D.rs_sup(rs)), D.ramal_de(rs), ", ".join(ps), fmt(far, 1)])
     rows.append(["RITU", "—", "ZC1 (directo, interior)", fmt(D.route_to("ZC1")[0], 1)])
-    table(sh, L, X, Y, [("Registro", 20, "middle"), ("Ramal", 16, "middle"), ("Sirve a", 52, "start"),
-                        ("Dist. máx. RITU→RTR (m)", 38, "middle")], rows, size=2.0, rh=4.6)
+    table(sh, L, X, Y, [("Registros", 30, "middle"), ("Ramal", 14, "middle"), ("Sirve a", 44, "start"),
+                        ("Dist. máx. RITU→RTR (m)", 38, "middle")], rows, size=2.0, rh=4.2)
     X2 = 152
     sh.ptext(L, X2, Y - 4.5, "ARQUETAS INTERMEDIAS (≤ 30 m)", 2.6, anchor="start", weight="bold")
     rows = [[k, v["tramo"], fmt(v["L_tramo"], 1), fmt(v["L_sub"], 1)] for k, v in D.arquetas_intermedias().items()]
@@ -510,13 +517,14 @@ def sheet_06():
     notas = ["1. Cotas y longitudes en metros, medidas sobre el trazado.",
              "2. Principal: 6 tubos ø50 en zanja bajo acera (16 PAU a efectos",
              "    de canalización, anexo III nota 1: 13 viv. + LC1 + ZC1 + ZC2).",
-             "3. RS (Rev. 1): arqueta enterrada 400×400×600 bajo la acera y",
-             "    registro de superficie 450×450×150 IP55 IK10 en murete, en",
-             "    la medianería de cada pareja; 4 tubos ø50 entre ambos (ICT-16).",
+             "3. Cada punto de distribución atiende como máximo a 2",
+             "    usuarios y tiene 2 registros: RSn-I, arqueta 400×400×600",
+             "    bajo la acera, y RSn-S, registro 450×450×150 IP55 IK10",
+             "    en murete; 4 tubos ø50 entre ambos (ICT-16).",
              "4. Registro cada 30 m de principal (anexo III 5.8 c): AI1–AI6.",
              "5. Secundaria: ≤ 2 curvas y ≤ 15 m entre registros (5.10).",
              "6. PAU más alejado: %s a %s m del RITU (> 100 m): CP." % (far, fmt(dfar, 1)),
-             "7. Símbolos de registros fuera de escala para su lectura."]
+             "7. RCD2: cambio de dirección del ramal sur. Símbolos fuera de escala."]
     sh.ptexts(L, X, 186.5, notas, size=2.1, lead=1.6, anchor="start")
     frame(sh, "ICT-06", "Canalización y recintos · Plano general", "1:400", hoja(6))
     return sh
@@ -530,7 +538,7 @@ def sheet_07():
     sh.layer("ICT-TOMAS-EC", "Red interior de estancias comunes: tubos ø20 y registros de toma (Rev. 1)")
     sh.layer("P-MARCO", "Marco y cajetín")
     sh.layer("P-LEYENDA", "Títulos, cuadros y notas")
-    views = [(-3.0, 23.0, -1.0, 22.0, 20.0, "A · LC1 · RS8 y RTR (sin red interior)"),
+    views = [(-3.0, 23.0, -1.0, 22.0, 20.0, "A · LC1 · RCD2, RP-LC1 y RTR (sin red interior)"),
              (-1.0, 23.0, 28.0, 51.5, 162.0, "B · ZC1 SALÓN · AE, RE, RITU, RCD1 y tomas"),
              (121.0, 139.5, 28.0, 51.5, 294.0, "C · ZC2 GIMNASIO · RTR interior y tomas")]
     py0 = 42.0
@@ -555,9 +563,9 @@ def sheet_07():
             v.text(T, 3.6, 14.66, "local sin distribuir: sin registros de toma", 1.7, dx=2.0, dy=5.4,
                    anchor="start", fill="#7a1f14", halo=True)
             v.text(T, 3.6, 17.5, "4×ø25", 1.9, dx=1.6, anchor="start", fill="#8a6a00", weight="bold", halo=True)
-            v.text(T, 14.0, 20.75, "6×ø50 → AI4 → RS4", 1.9, dy=2.8, fill=C_PRINC, weight="bold", halo=True)
-            v.text(T, 2.8, 21.6, "↑ RCD1", 1.9, dx=2.0, anchor="start", fill=C_PRINC, weight="bold", halo=True)
-            v.text(T, 21.4, 20.75, "AI4", 1.7, dy=2.6, fill="#444", halo=True)
+            v.text(T, 14.0, 20.75, "6×ø50 → RS5-I", 1.9, dy=-2.4, fill=C_PRINC, weight="bold", halo=True)
+            v.text(T, 17.5, 19.85, "4×ø25 desde RS5-S →", 1.8, dy=2.6, fill="#8a6a00", weight="bold", halo=True)
+            v.text(T, 12.0, 19.85, "RP-LC1 (arqueta de paso)", 1.7, dy=2.6, fill="#8a6a00", halo=True)
         elif x0 < 0:
             v.text(T, 5.05, 42.45, "RITU", 2.2, dy=-5.0, weight="bold", halo=True)
             v.text(T, 5.05, 42.45, "2000×1500×500", 1.7, dy=-2.9, halo=True)
@@ -567,7 +575,8 @@ def sheet_07():
             v.text(T, 2.8, 36.0, "6×ø50", 2.0, dx=-1.8, anchor="end", fill=C_PRINC, weight="bold", halo=True)
             v.text(T, 12.0, 29.25, "6×ø50 → AI1 → RS1", 1.9, dy=-2.6, fill=C_PRINC, weight="bold", halo=True)
             v.text(T, 21.4, 29.25, "AI1", 1.7, dy=2.6, fill="#444", halo=True)
-            v.text(T, 2.8, 28.5, "↓ RS8", 2.0, dx=2.0, anchor="start", fill=C_PRINC, weight="bold", halo=True)
+            v.text(T, 2.8, 28.5, "↓ RCD2 (ramal sur)", 2.0, dx=2.0, anchor="start", fill=C_PRINC, weight="bold",
+                   halo=True)
             v.text(T, 4.34, 36.05, "RTR ZC1", 2.0, dx=-2.0, dy=-2.4, anchor="end", fill="#7a1f14", weight="bold",
                    halo=True)
             v.text(T, 4.45, 41.3, "4×ø25", 1.8, dx=1.6, anchor="start", fill="#8a6a00", weight="bold", halo=True)
@@ -576,9 +585,10 @@ def sheet_07():
             x, y = D.rtr_world("ZC2")
             v.text(T, 122.3, 40.3, "RTR ZC2", 1.9, anchor="start", fill="#7a1f14", weight="bold", halo=True)
             v.text(T, 122.3, 39.5, "interior 500×600×80", 1.6, anchor="start", fill="#7a1f14", halo=True)
-            v.text(T, x, 33.5, "4×ø25 desde RS3", 1.8, dx=-1.6, anchor="end", fill="#8a6a00", weight="bold",
+            v.text(T, x, 35.5, "4×ø25 desde RS4-S", 1.8, dx=-1.6, anchor="end", fill="#8a6a00", weight="bold",
                    halo=True, rot=90)
-            v.text(T, x, 29.75, "RP-ZC2b", 1.7, dx=1.6, dy=-1.7, anchor="start", fill="#8a6a00", halo=True)
+            v.text(T, x, 32.5, "RS4: punto propio de ZC2", 1.7, dx=2.0, anchor="start", fill=C_RSUP_LN,
+                   weight="bold", halo=True)
             v.text(T, 129.0, 45.6, "2 RTV · 2 RJ45 · 1 TBA", 1.7, fill="#333", halo=True)
     L = "P-LEYENDA"
     sh.ptext(L, 20, 19, "CANALIZACIÓN Y RECINTOS · DETALLE DE LC1, ZC1 Y ZC2", 5.0, anchor="start", weight="bold")
@@ -591,13 +601,14 @@ def sheet_07():
     rows = [["AE", "Arqueta de entrada", "400×400×600", "1", "Acera vial público"],
             ["RE", "Registro de enlace (arqueta)", "400×400×600", "1", "Parcela ZC1"],
             ["RITU", "Recinto único (armario)", "2000×1500×500", "1", "Interior ZC1, muro norte"],
-            ["RCD1", "Arqueta de cambio de dirección", "400×400×600", "1", "Acera norte"],
-            ["RS (inferior)", "Arqueta enterrada del RS", "400×400×600", "8", "Bajo las aceras"],
-            ["RS (superior)", "Registro de superficie IP55 IK10", "450×450×150", "8", "Murete en medianería"],
+            ["RCD1, RCD2", "Arquetas de cambio de dirección", "400×400×600", "2", "Acera norte / acera sur"],
+            ["RS1-I…RS8-I", "Arqueta enterrada (paso de la principal)", "400×400×600", "8", "Bajo las aceras"],
+            ["RS1-S…RS8-S", "Registro superior IP55 IK10 (distribución)", "450×450×150", "8",
+             "Murete: medianería o franja"],
             ["AI1–AI6", "Arqueta intermedia (≤ 30 m)", "400×400×600", str(len(D.arquetas_intermedias())),
              "Aceras"],
             ["RP", "Registro de paso de la secundaria", "360×360×120 / arq.", "%d + %d" % (n_rp_a, n_rp_b),
-             "Fachadas / tramo ZC2"],
+             "Fachadas / tramo LC1"],
             ["RTR", "Registro de terminación de red", "500×600×80", str(D.N_VIV + 3), "Viv., LC1, ZC1, ZC2 (interior)"],
             ["RT", "Registro de toma", "64×64×42", "18/viv. · 5/EC", "Estancias (ICT-08/09)"]]
     table(sh, L, X, Y + 4, [("Elemento", 22, "middle"), ("Descripción", 50, "start"),
@@ -641,10 +652,10 @@ def sheet_07():
     leg_line(sh, X4 + 85, Y4 + 7, C_PRINC, "Principal (6×ø50)", sw=1.2, size=2.1)
     leg_line(sh, X4 + 170, Y4 + 7, C_SEC, "Secundaria (4×ø25)", sw=0.8, size=2.1)
     leg_box(sh, X4, Y4 + 13, C_RITU, "RITU", w=5, h=3.2, size=2.1)
-    leg_box(sh, X4 + 85, Y4 + 13, "#e6e6e6", "AE / RE / RCD1", w=3.2, h=3.2, size=2.1)
+    leg_box(sh, X4 + 85, Y4 + 13, "#e6e6e6", "AE / RE / RCD1 / RCD2", w=3.2, h=3.2, size=2.1)
     leg_box(sh, X4 + 170, Y4 + 13, C_RTR, "RTR (interior)", stroke="#7a1f14", w=4, h=2.8, size=2.1)
-    leg_box(sh, X4, Y4 + 19, "#ffffff", "RS: arqueta enterrada", w=2.6, h=2.6, size=2.1)
-    leg_box(sh, X4 + 85, Y4 + 19, C_RSUP, "RS: registro de superficie", stroke=C_RSUP_LN, w=3.6, h=2.0, size=2.1)
+    leg_box(sh, X4, Y4 + 19, "#ffffff", "RSn-I: arqueta enterrada", w=2.6, h=2.6, size=2.1)
+    leg_box(sh, X4 + 85, Y4 + 19, C_RSUP, "RSn-S: registro superior", stroke=C_RSUP_LN, w=3.6, h=2.0, size=2.1)
     leg_box(sh, X4 + 170, Y4 + 19, C_AI, "AI: arqueta intermedia", w=2.2, h=2.2, size=2.1)
     for i, k in enumerate(("RTV", "CPT", "TBA")):
         toma_symbol(sh, L, X4 + 5 + i * 85, Y4 + 25, k, s=2.8)
@@ -788,11 +799,16 @@ def sheet_riu(planta, code, n):
 
 
 # ================================================================ esquemas de red (2.6 - 2.9)
-X_RS = OrderedDict([("RS1", 160), ("RS2", 205), ("RS3", 258), ("RS8", 125), ("RS4", 160), ("RS5", 205),
-                    ("RS6", 250), ("RS7", 285)])
-Y_N, Y_S, Y_RCD = 88.0, 170.0, 130.0
-RITU_BOX = (20.0, 98.0, 62.0, 64.0)     # x, y, w, h
+# Rev. 3: cada punto de distribución se dibuja con sus dos registros físicos: RSn-I (arqueta enterrada, sobre la
+# línea de la canalización principal) y RSn-S (registro superior, con los elementos de distribución), unidos por
+# los tubos de conexión: el cable sube de RSn-I a RSn-S y vuelve a bajar para seguir por la principal.
+X_RS = OrderedDict([("RS1", 136), ("RS2", 182), ("RS3", 228), ("RS4", 274),
+                    ("RS5", 136), ("RS6", 182), ("RS7", 228), ("RS8", 274)])
+Y_N, Y_S, Y_RCD = 96.0, 162.0, 129.0          # líneas de la canalización principal (arquetas RSn-I)
+DY_SUP = 17.0                                  # separación RSn-I -> RSn-S en el esquema
+RITU_BOX = (20.0, 98.0, 62.0, 62.0)           # x, y, w, h
 X_RCD = 100.0
+Y_PAU_N, Y_PAU_S = 40.0, 196.0
 
 
 def pau_positions():
@@ -802,8 +818,8 @@ def pau_positions():
         xs = [X_RS[rs] + (i - (n - 1) / 2) * 21.0 for i in range(n)]
         north = rs in D.RAMALES["Norte"]
         for p, x in zip(ps, xs):
-            pos[p] = (x, 44.0 if north else 192.0, north)
-    pos["ZC1"] = (41.0, 188.0, False)
+            pos[p] = (x, Y_PAU_N if north else Y_PAU_S, north)
+    pos["ZC1"] = (41.0, Y_PAU_S, False)
     return pos
 
 
@@ -830,48 +846,64 @@ def schematic(sh, srv, title, sub, ritu_lines, rs_label, pau_lines, trunk_label,
     sh.prect(L, x, y, w, h, fill="#eaf3fb", stroke="#1d4e89", sw=0.6)
     sh.ptext(T, x + w / 2, y + 4, "RITU (ZC1)", 3.0, weight="bold", fill="#1d4e89")
     sh.ptexts(T, x + 2.5, y + 10, ritu_lines, size=2.05, lead=1.5, anchor="start")
-    # troncales
+    # troncales: RITU -> RCD1 (bifurcación) -> ramal Norte / RCD2 -> ramal Sur
     dp([(x + w, Y_RCD), (X_RCD, Y_RCD)], stroke=color, sw=0.9)
     dp([(X_RCD, Y_N), (X_RCD, Y_S)], stroke=color, sw=0.9)
-    sh.pcircle(L, X_RCD, Y_RCD, 2.2, fill="#e6e6e6", stroke="#000", sw=0.35)
-    sh.ptext(T, X_RCD + 3.4, Y_RCD + 0.1, "RCD1", 2.2, anchor="start", weight="bold")
+    for nm, yy in (("RCD1", Y_RCD), ("RCD2", Y_S)):
+        sh.prect(L, X_RCD - 2.2, yy - 2.2, 4.4, 4.4, fill="#e6e6e6", stroke="#000", sw=0.35)
+        sh.ptext(T, X_RCD + 3.4, yy + (0.1 if nm == "RCD1" else -3.0), nm, 2.0, anchor="start", weight="bold")
     for ram, yy in (("Norte", Y_N), ("Sur", Y_S)):
         rss = D.RAMALES[ram]
-        dp([(X_RCD, yy), (X_RS[rss[-1]], yy)], stroke=color, sw=0.9)
-        prev_x, prev = X_RCD, "RCD1"
-        for rs in rss:
-            seg = "%s-%s" % (prev, rs)
-            Lm = D.plen(D.PRINCIPAL[seg]) + (D.plen(D.PRINCIPAL["RITU-RCD1"]) if prev == "RCD1" else 0)
+        north = ram == "Norte"
+        prev_x = X_RCD
+        for k, rs in enumerate(rss):
+            xr = X_RS[rs]
+            # tramo de principal hasta la arqueta RSn-I, con su rótulo
+            dp([(prev_x + (0 if k == 0 else 5.5), yy), (xr - 5.5, yy)], stroke=color, sw=0.9)
+            seg = D.seg_name(ram, k)
+            Lm = D.plen(D.PRINCIPAL[seg]) + (D.L_cabeza(ram) if k == 0 else 0)
             tl = trunk_label(ram, rs, Lm)
-            if tl and rs == "RS8":
-                sh.ptext(T, X_RS[rs] - 8, yy - 2.4, tl, 1.75, anchor="end", fill=color, halo=True)
-            elif tl:
-                sh.ptext(T, (prev_x + X_RS[rs]) / 2, yy + (-2.4 if ram == "Norte" else 2.6), tl, 1.75,
-                         fill=color, halo=True)
-            prev_x, prev = X_RS[rs], rs
-        sh.ptext(T, X_RCD - 2.5, yy, "Ramal %s" % ram, 2.3, anchor="end", weight="bold", fill=color)
+            if tl:
+                sh.ptext(T, (prev_x + xr) / 2, yy + (2.9 if north else -2.3), tl, 1.7, fill=color, halo=True)
+            prev_x = xr
+        sh.ptext(T, X_RCD - 4.0, yy + (0 if ram == "Norte" else 3.6), "Ramal %s" % ram, 2.3, anchor="end", weight="bold", fill=color)
     sh.ptext(T, (x + w + X_RCD) / 2, Y_RCD - 2.4, trunk_label("RITU", "RCD1",
                                                              D.plen(D.PRINCIPAL["RITU-RCD1"])) or "", 1.75,
              fill=color, halo=True)
     pos = pau_positions()
-    # RS y acometidas
+    # puntos de distribución: RSn-I (arqueta) + RSn-S (registro superior) y acometidas desde RSn-S
     for rs in D.RS:
         xr = X_RS[rs]
-        yr = Y_N if rs in D.RAMALES["Norte"] else Y_S
-        sh.prect(L, xr - 7, yr - 5, 14, 10, fill=rs_fill, stroke="#000", sw=0.45)
-        sh.ptext(T, xr, yr - 2.2, rs, 2.2, weight="bold")
-        sh.ptext(T, xr, yr + 1.9, rs_label(rs), 1.6)
+        north = rs in D.RAMALES["Norte"]
+        yr = Y_N if north else Y_S
+        ysup = yr - DY_SUP if north else yr + DY_SUP
+        final = rs == D.RAMALES["Norte" if north else "Sur"][-1]
+        # subida y bajada del cable entre la arqueta y el registro superior (4 tubos ø50 de conexión)
+        y_i_edge = yr - 3 if north else yr + 3
+        y_s_edge = ysup + 5.5 if north else ysup - 5.5
+        dp([(xr - 2.2, y_i_edge), (xr - 2.2, y_s_edge)], stroke=color, sw=0.7)
+        if not final:
+            dp([(xr + 2.2, y_s_edge), (xr + 2.2, y_i_edge)], stroke=color, sw=0.7)
+        sh.ptext(T, xr + 3.6, (y_i_edge + y_s_edge) / 2 + 0.6, "sube y baja" if not final else "sube",
+                 1.35, anchor="start", fill="#555", halo=True)
+        # arqueta enterrada RSn-I sobre la línea de la principal
+        sh.prect(L, xr - 5.5, yr - 3, 11, 6, fill="#ffffff", stroke="#000", sw=0.45, dash="1.2,0.5")
+        sh.ptext(T, xr, yr + 0.8, D.rs_inf(rs), 1.8, weight="bold")
+        # registro superior RSn-S con los elementos de distribución
+        sh.prect(L, xr - 9, ysup - 5.5, 18, 11, fill=rs_fill, stroke=C_RSUP_LN, sw=0.55)
+        sh.ptext(T, xr, ysup - 1.9, D.rs_sup(rs), 2.0, weight="bold", fill=C_RSUP_LN)
+        sh.ptext(T, xr, ysup + 2.2, rs_label(rs), 1.55)
         for p in D.RS_PAU[rs]:
             if not show(p):
                 continue
-            px, py, north = pos[p]
+            px, py, _ = pos[p]
             yb = py + 14 if north else py
-            ys = yr - 5 if north else yr + 5
+            ys = ysup - 5.5 if north else ysup + 5.5
             dp([(xr, ys), (xr, (ys + yb) / 2), (px, (ys + yb) / 2), (px, yb)], stroke=color, sw=0.45,
-                     dash="1.6,0.6")
+               dash="1.6,0.6")
             dl = drop_label(rs, p)
             if dl:
-                sh.ptext(T, px, (ys + yb) / 2 + (-2.0 if north else 2.0), dl, 1.5, fill=color, halo=True)
+                sh.ptext(T, px, (ys + yb) / 2 + (-1.9 if north else 2.6), dl, 1.5, fill=color, halo=True)
     # PAU
     for p, (px, py, north) in pos.items():
         if not show(p):
@@ -932,17 +964,20 @@ def sheet_rtv():
             "  %d/%d dBµV (950/2150 MHz)," % (S[2], S[3]),
             "  FM %d · DAB %d dBµV" % (Sl[0], Sl[1])]
     schematic(sh, "RTV", "ESQUEMA DE LA RED DE RADIODIFUSIÓN Y TELEVISIÓN (RTV) · RED DUPLICADA",
-              "Dos cables por ramal y dos acometidas por PAU (anexo I 3.3 y 4.1.3): troncales RG-11, derivadores en el "
-              "registro de superficie de cada RS (repartidor al final de ramal), acometidas RG-6. 47–2150 MHz.",
+              "Árbol-rama con 2 cables por ramal y 2 acometidas por PAU: troncales RG-11 por la principal (arquetas RSn-I), "
+              "2 derivadores en cada registro superior RSn-S (repartidor al final de ramal), acometidas RG-6. Máx. 2 "
+              "usuarios por punto.",
               ritu, lambda rs: "2×" + rs_short(rs).replace("Der. ", "Der.").replace("Rep. ", "Rep.").replace(" · ", " ").replace(" (final)", " fin"),
               lambda p: ["Dist. 2 entr./6 sal.", "6 tomas RTV"] if p in D.HOUSES else
               {"LC1": ["Dist. 2 entr./2 sal.", "sin red interior"], "ZC1": ["Dist. 2 entr./2 sal.", "2 tomas (salón)"],
                "ZC2": ["Dist. 2 entr./2 sal.", "2 tomas (gimnasio)"]}[p],
               lambda ram, rs, Lm: "2 × RG-11 · %s m" % fmt(Lm, 1), lambda rs, p: "2 × RG-6",
               col, rs_fill="#fdecec", zc1_label="2 × RG-6", dual=True)
-    sh.ptext(T, X_RS["RS3"] + 8, Y_N + 2.4, "1 salida libre/cable: 75 Ω", 1.55, anchor="start", fill=col)
-    sh.ptext(T, X_RS["RS7"] + 8, Y_S + 2.4, "1 salida libre/cable: 75 Ω", 1.55, anchor="start", fill=col)
-    sh.ptext(T, X_RS["RS8"], Y_S - 7.0, "salida de reserva LC1 (75 Ω)", 1.55, fill=col, halo=True)
+    for rs, t in taps.items():
+        if rs != "RITU" and t["cargas"]:
+            north = rs in D.RAMALES["Norte"]
+            sh.ptext(T, X_RS[rs] - 10, ((Y_N - DY_SUP) if north else (Y_S + DY_SUP)) + 0.5,
+                     "%d salida libre/cable: 75 Ω" % t["cargas"], 1.5, anchor="end", fill=col, halo=True)
     # tabla de niveles
     Lg = "P-LEYENDA"
     X, Y = 302, 36
@@ -972,15 +1007,17 @@ def sheet_rtv():
     leg_line(sh, X3, Y3 + 13, col, "2 acometidas coaxiales RG-6 (canalización secundaria)", sw=0.45, dash="1.6,0.6",
              size=2.1)
     sh.ppath(Lg, [(X3, Y3 + 14.1), (X3 + 10, Y3 + 14.1)], stroke=col, sw=0.45, dash="1.6,0.6")
-    leg_box(sh, X3 + 95, Y3 + 7, "#fdecec", "RS: 2 derivadores/repartidores (uno por cable) en el registro sup.",
+    leg_box(sh, X3 + 95, Y3 + 7, "#fdecec", "RSn-S: 2 derivadores/repartidores (uno por cable)", stroke=C_RSUP_LN,
             w=5, h=3.6, size=2.1)
-    leg_box(sh, X3 + 95, Y3 + 13, "#fde3df", "RTR con distribuidor (PAU RTV)", stroke="#7a1f14", w=5, h=3.6,
+    leg_box(sh, X3 + 95, Y3 + 13, "#ffffff", "RSn-I: arqueta enterrada (paso; sin elementos)", w=5, h=3.6, size=2.1)
+    leg_box(sh, X3 + 190, Y3 + 7, "#fde3df", "RTR con distribuidor (PAU RTV)", stroke="#7a1f14", w=5, h=3.6,
             size=2.1)
     sh.ptexts(Lg, X3, Y3 + 21, ["Red interior: 6 tomas por vivienda (1 por estancia), cable RG-6 en estrella desde el "
                                 "distribuidor de 2 entradas (conmutación TER+SAT1 / TER+SAT2).",
-                                "LC1 sin distribuir: PAU con distribuidor 2 s. (1 PAU por 100 m², anexo I 3.5.2) y salida",
-                                "de reserva en el derivador de RS8. ZC1 y ZC2: 2 tomas cada una (anexo I 3.5.3: mín. 1).",
-                                "Salidas no usadas cargadas con 75 Ω. Parábolas: solo previsión; red hasta 2150 MHz."],
+                                "Repartidor N/S del RITU: el mezclador tiene 2 salidas (una por cable) y la red doble con 2 "
+                                "ramales necesita 4 troncales; sin él solo saldrían 2.",
+                                "LC1: PAU con distribuidor 2 s. (1 PAU por 100 m², anexo I 3.5.2). ZC1 y ZC2: 2 tomas cada "
+                                "una. Salidas libres con 75 Ω. Parábolas: previsión."],
               size=2.0, lead=1.55, anchor="start")
     frame(sh, "ICT-10", "Esquema de la red RTV", "Sin escala", hoja(10))
     return sh
@@ -990,6 +1027,7 @@ def sheet_cp():
     sh = schem_sheet("ICT-11", "Esquema red de pares", 11)
     col = SRV["CPT"][0]
     rn = json_data["ramales"]
+    cp = json_data["cp"]
     ritu = ["Punto de interconexión:",
             "• Espacio regletas entrada (oper.)",
             "• Regletas de salida:",
@@ -997,22 +1035,23 @@ def sheet_cp():
             "• Cable N: 25 pares (%d usados)" % rn["Norte"]["total"][0],
             "• Cable S: 25 pares (%d usados)" % rn["Sur"]["total"][0],
             "• ZC1: acometida 2 pares",
-            "Total en uso: 33 pares",
-            "Con reserva 20 %: 40 pares",
+            "Demanda: %d pares" % cp["pares_demandados"],
+            "× 1,2 = %d pares ≥ 30 → multipares" % cp["pares_con_reserva"],
             "Instalados: 52 pares"]
     schematic(sh, "CP", "ESQUEMA DE LA RED DE CABLES DE PARES (CP) · TELEFONÍA",
-              "Distancia RITU–PAU más alejado %s m > 100 m → red de cables de pares (no pares trenzados). "
-              "Distribución con cables multipares de 25 pares; acometidas de 2 pares." % fmt(
-                  json_data["pau_mas_alejado"][1], 1),
-              ritu, lambda rs: "Caja segreg. %d p." % rn[[k for k in D.RAMALES if rs in D.RAMALES[k]][0]]
-              ["per_rs"][rs][0],
+              "PAU más alejado a %s m > 100 m → cables de pares (no pares trenzados). %d pares ≥ 30 → cables multipares "
+              "de 25 pares en árbol-rama: el cable pasa por cada RSn-S y en su regleta se segregan los pares de cada "
+              "usuario." % (fmt(json_data["pau_mas_alejado"][1], 1), cp["pares_con_reserva"]),
+              ritu, lambda rs: "Regleta %d p. (%d usados)" % (cp["regletas_rs"][rs],
+                                                            rn[D.ramal_de(rs)]["per_rs"][rs][0]),
               lambda p: ["PTR + multiplex.", "pasivo → %d RJ45" % json_data["mediciones"]["rj45_vivienda"]]
               if p in D.HOUSES else
               (["PTR 3 pares", "sin red interior"] if p == "LC1" else ["PTR 2 pares", "→ 2 BAT RJ45"]),
               lambda ram, rs, Lm: "25 pares · %s m" % fmt(Lm, 1) if ram != "RITU" else "2 × 25 pares",
               lambda rs, p: "acom. %d p." % D.needs(p)[0], col, rs_fill="#eafaee", zc1_label="2 pares")
-    sh.ptext("ICT-TEXTOS", 20, 30.5, "Puntos de distribución: regletas en el registro de superficie de cada RS "
-             "(sobre su arqueta enterrada), ver ICT-16.", 2.1, anchor="start")
+    sh.ptext("ICT-TEXTOS", 20, 30.5, "Puntos de distribución: regletas en el registro superior RSn-S de cada pareja "
+             "(sobre su arqueta enterrada RSn-I), ver ICT-16. Cada par es de un solo usuario: no hay líneas "
+             "compartidas.", 2.1, anchor="start")
     Lg = "P-LEYENDA"
     X, Y = 302, 36
     sh.ptext(Lg, X, Y, "ASIGNACIÓN DE PARES POR REGISTRO", 2.6, anchor="start", weight="bold")
@@ -1037,13 +1076,15 @@ def sheet_cp():
     leg_line(sh, X3, Y3 + 7, col, "Cable multipar 25 pares, uso exterior (red de distribución)", sw=0.9, size=2.1)
     leg_line(sh, X3, Y3 + 13, col, "Acometida de 2/3 pares, uso exterior (red de dispersión)", sw=0.45,
              dash="1.6,0.6", size=2.1)
-    leg_box(sh, X3 + 120, Y3 + 7, "#eafaee", "RS: regletas en el registro de superficie IP55", w=5, h=3.6,
+    leg_box(sh, X3 + 120, Y3 + 7, "#eafaee", "RSn-S: regleta (punto de distribución) IP55", stroke=C_RSUP_LN, w=5,
+            h=3.6, size=2.1)
+    leg_box(sh, X3 + 120, Y3 + 13, "#ffffff", "RSn-I: arqueta enterrada (paso del multipar)", w=5, h=3.6, size=2.1)
+    leg_box(sh, X3 + 215, Y3 + 7, "#fde3df", "RTR con PTR (PAU de pares)", stroke="#7a1f14", w=5, h=3.6,
             size=2.1)
-    leg_box(sh, X3 + 120, Y3 + 13, "#fde3df", "RTR con PTR (PAU de pares)", stroke="#7a1f14", w=5, h=3.6,
-            size=2.1)
-    sh.ptexts(Lg, X3, Y3 + 21, ["Puntos de distribución en los RS: regletas de 5/10 pares con conexión por "
-                                "desplazamiento de aislante, en el registro de superficie 450×450×150 IP55 IK10.",
-                                "Topología: estrella por ramales desde el punto de interconexión del RITU."],
+    sh.ptexts(Lg, X3, Y3 + 21, ["Regletas de 5 pares (RS5-S: 10 pares) con conexión por desplazamiento de aislante en el "
+                                "registro superior 450×450×150 IP55 IK10; en el RITU, regletas de 10 pares.",
+                                "Topología de distribución: árbol-rama (Tema 3: con 30 pares o más, cables normalizados de 25, "
+                                "50, 75 o 100 pares). Red interior: estrella de pares trenzados cat. 6."],
               size=2.0, lead=1.55, anchor="start")
     frame(sh, "ICT-11", "Esquema de la red de cables de pares (CP)", "Sin escala", hoja(11))
     return sh
@@ -1065,8 +1106,9 @@ def sheet_cc():
             "Árbol-rama: > 10 PAU en unifamiliares",
             "(anexo II 4.3.1)"]
     schematic(sh, "CC", "ESQUEMA DE LA RED DE CABLES COAXIALES (CC) · SERVICIOS TBA",
-              "Red en árbol-rama de 5–1000 MHz con retorno: troncales RG-11 por la canalización principal, derivadores en el "
-              "registro de superficie de cada RS y una acometida RG-6 por PAU (dos en estancias comunes).",
+              "Red en árbol-rama de 5–1000 MHz con retorno: troncales RG-11 por la principal (arquetas RSn-I), un derivador "
+              "en cada registro superior RSn-S (repartidor al final de ramal) y una acometida RG-6 por PAU (dos en "
+              "estancias comunes).",
               ritu, lambda rs: ("Rep. %d s. (final)" % te[rs]["salidas"]) if te[rs]["elemento"] == "repartidor"
               else "Der. %d s. · %d dB" % (te[rs]["salidas"], te[rs]["tap"]),
               lambda p: ["PAU coaxial", "Dist. 2 s. → 2 tomas"] if p in D.HOUSES else
@@ -1095,9 +1137,10 @@ def sheet_cc():
     leg_line(sh, X3, Y3 + 7, col, "Troncal coaxial RG-11 (red de distribución)", sw=0.9, size=2.1)
     leg_line(sh, X3, Y3 + 13, col, "Acometida coaxial RG-6 (red de dispersión)", sw=0.45, dash="1.6,0.6",
              size=2.1)
-    leg_box(sh, X3 + 110, Y3 + 7, "#eef5e8", "RS: derivador o repartidor TBA en el registro de superficie", w=5,
+    leg_box(sh, X3 + 110, Y3 + 7, "#eef5e8", "RSn-S: derivador o repartidor TBA", stroke=C_RSUP_LN, w=5,
             h=3.6, size=2.1)
-    leg_box(sh, X3 + 110, Y3 + 13, "#fde3df", "RTR con PAU coaxial y distribuidor 2 s.", stroke="#7a1f14", w=5,
+    leg_box(sh, X3 + 110, Y3 + 13, "#ffffff", "RSn-I: arqueta enterrada (paso)", w=5, h=3.6, size=2.1)
+    leg_box(sh, X3 + 205, Y3 + 7, "#fde3df", "RTR con PAU coaxial y distribuidor 2 s.", stroke="#7a1f14", w=5,
             h=3.6, size=2.1)
     sh.ptexts(Lg, X3, Y3 + 21, ["Elementos pasivos aptos para 5–1000 MHz con camino de retorno (5–65 MHz).",
                                 "Salidas libres cargadas con 75 Ω. Al final de cada ramal, repartidor (sin troncal que "
@@ -1125,8 +1168,8 @@ def sheet_fo():
             "Con reserva 20 %: 44 fibras",
             "Instaladas: 52 fibras"]
     schematic(sh, "FO", "ESQUEMA DE LA RED DE FIBRA ÓPTICA (FO)",
-              "Red en estrella por ramales: cables de 24 fibras G.657.A2 por la canalización principal, cajas de "
-              "segregación en el registro de superficie de cada RS y acometidas de 2 fibras G.657.A2 hasta la roseta del RTR.",
+              "Cable de 24 fibras G.657.A2 por ramal (arquetas RSn-I), una caja de segregación de 4 fibras en cada registro "
+              "superior RSn-S y acometidas de 2 fibras hasta la roseta del RTR: cada usuario tiene sus fibras propias.",
               ritu, lambda rs: ("%d cajas de 4 f." % fo["registro"]["cajas"][rs]) if fo["registro"]["cajas"][rs] > 1
               else "Caja segreg. 4 f.",
               lambda p: ["Roseta óptica", "2 SC/APC"] if p in D.HOUSES or p == "LC1" else ["2 rosetas", "4 SC/APC"],
@@ -1155,9 +1198,10 @@ def sheet_fo():
     sh.ptext(Lg, X3, Y3, "LEYENDA", 2.8, anchor="start", weight="bold")
     leg_line(sh, X3, Y3 + 7, col, "Cable 24 fibras monomodo G.657.A2, exterior (distribución)", sw=0.9, size=2.1)
     leg_line(sh, X3, Y3 + 13, col, "Acometida 2 fibras G.657.A2 (dispersión)", sw=0.45, dash="1.6,0.6", size=2.1)
-    leg_box(sh, X3 + 115, Y3 + 7, "#f7efd9", "RS: cajas de segregación de 4 fibras en el registro de superficie",
+    leg_box(sh, X3 + 115, Y3 + 7, "#f7efd9", "RSn-S: caja de segregación de 4 fibras", stroke=C_RSUP_LN,
             w=5, h=3.6, size=2.1)
-    leg_box(sh, X3 + 115, Y3 + 13, "#fde3df", "RTR con roseta óptica (PAU FO)", stroke="#7a1f14", w=5, h=3.6,
+    leg_box(sh, X3 + 115, Y3 + 13, "#ffffff", "RSn-I: arqueta enterrada (paso)", w=5, h=3.6, size=2.1)
+    leg_box(sh, X3 + 210, Y3 + 7, "#fde3df", "RTR con roseta óptica (PAU FO)", stroke="#7a1f14", w=5, h=3.6,
             size=2.1)
     sh.ptexts(Lg, X3, Y3 + 21, ["Empalmes por fusión en cajas de segregación; conectores SC/APC en repartidor y roseta.",
                                 "PAU: roseta de 2 SC/APC en el RTR. Red interior: toma FO en el salón de cada vivienda "
@@ -1272,8 +1316,32 @@ def sheet_ritu():
                                                               "+".join(map(str, rgo["mod_entrada"]))), "1"],
             ["Protección", "IGA 25 A, ID 25 A/30 mA, 3 PIA 16 A", "1"],
             ["Tierra", "Anillo Cu 25 mm² + regleta", "1"]]
-    table(sh, Lg, X, Y2 + 4, [("Bloque", 30, "start"), ("Elemento", 78, "start"), ("Ud.", 15, "middle")], rows,
-          size=2.0, rh=4.8)
+    yb = table(sh, Lg, X, Y2 + 4, [("Bloque", 30, "start"), ("Elemento", 78, "start"), ("Ud.", 15, "middle")], rows,
+               size=2.0, rh=4.8)
+    # Rev. 3: conexionado de la cabecera RTV (por qué se mantiene un repartidor por cable)
+    Yc = yb + 9
+    sh.ptext(Lg, X, Yc, "CONEXIONADO DE LA DISTRIBUCIÓN RTV EN EL RITU (Rev. 3)", 2.8, anchor="start", weight="bold")
+    col = SRV["RTV"][0]
+    yA, yB = Yc + 9, Yc + 21
+    sh.prect(L, X, Yc + 4, 26, 22, fill="#e3edfb", stroke="#333", sw=0.35)
+    sh.ptexts(T, X + 13, Yc + 12, ["Mezclador", "3 entr. / 2 sal."], size=1.9, lead=1.4)
+    for yy, cab_ in ((yA, "A"), (yB, "B")):
+        sh.ppath(L, [(X + 26, yy), (X + 40, yy)], stroke=col, sw=0.6)
+        sh.ptext(T, X + 33, yy - 1.2, "cable %s" % cab_, 1.6, fill=col)
+        sh.prect(L, X + 40, yy - 3, 20, 6, fill="#fdecec", stroke="#333", sw=0.35)
+        sh.ptext(T, X + 50, yy + 0.7, "Der. 2 s. %d dB" % json_data["rtv"]["derivadores"]["RITU"]["tap"], 1.6)
+        sh.ppath(L, [(X + 50, yy + 3), (X + 50, yy + 5.2)], stroke=col, sw=0.4)
+        sh.ptext(T, X + 52, yy + 5.0, "→ ZC1 (%s)" % cab_, 1.5, anchor="start", fill=col)
+        sh.ppath(L, [(X + 60, yy), (X + 70, yy)], stroke=col, sw=0.6)
+        sh.prect(L, X + 70, yy - 3, 16, 6, fill="#fdecec", stroke="#333", sw=0.35)
+        sh.ptext(T, X + 78, yy + 0.7, "Rep. 2 s.", 1.6)
+        for dy_, rm in ((-1.8, "N"), (1.8, "S")):
+            sh.ppath(L, [(X + 86, yy + dy_), (X + 96, yy + dy_)], stroke=col, sw=0.6)
+            sh.ptext(T, X + 97, yy + dy_ + 0.6, "troncal %s-%s" % (rm, cab_), 1.6, anchor="start", fill=col)
+    sh.ptexts(Lg, X, yB + 9, ["El mezclador da 2 salidas (una por cable de la red doble) y hay 2 ramales: hacen falta 4",
+                              "troncales (N-A, N-B, S-A, S-B). Cada repartidor de 2 salidas reparte un cable entre los",
+                              "dos ramales; sin él, cada cable solo llegaría a un ramal y se perdería la red doble."],
+              size=1.95, lead=1.5, anchor="start")
     frame(sh, "ICT-14", "Esquema del RITU (recinto único)", "1:15", hoja(14))
     return sh
 
@@ -1353,14 +1421,14 @@ def sheet_rtr():
            "  común (anexo III 5.11), entre 200 y 2300 mm del suelo."]
     sh.ptexts(Lg, X, yb + 17, req, size=2.15, lead=1.55, anchor="start")
     y2 = yb + 17 + len(req) * 2.15 * 1.55 + 7
-    sh.ptext(Lg, X, y2, "RTR DE LC1 Y DE LAS ESTANCIAS COMUNES (Rev. 1)", 2.8, anchor="start", weight="bold")
+    sh.ptext(Lg, X, y2, "RTR DE LC1 Y DE LAS ESTANCIAS COMUNES", 2.8, anchor="start", weight="bold")
     rows = [["LC1", "Muro norte, interior", "RTV dist. 2E/2S · PTR 3 p. · PAU TBA · roseta", "Sin red interior"],
             ["ZC1", "Muro oeste, interior", "RTV dist. 2E/2S · PTR 2 p. · 2 PAU TBA · 2 ros.", "2 RTV, 2 RJ45, 1 TBA"],
             ["ZC2", "Gimnasio, muro sur", "RTV dist. 2E/2S · PTR 2 p. · 2 PAU TBA · 2 ros.", "2 RTV, 2 RJ45, 1 TBA"]]
     table(sh, Lg, X, y2 + 4, [("RTR", 12, "middle"), ("Ubicación", 32, "start"), ("PAU", 62, "start"),
                               ("Tomas", 34, "start")], rows, size=1.9, rh=5.0)
-    sh.ptext(Lg, X, y2 + 4 + 4 * 5.0 + 4, "Todos: caja 500×600×80 empotrada, 2 bases de enchufe. Se elimina el "
-             "armario exterior IP55 de ZC2.", 2.0, anchor="start")
+    sh.ptext(Lg, X, y2 + 4 + 4 * 5.0 + 4, "Todos: caja 500×600×80 empotrada en el interior, 2 bases de enchufe. "
+             "Acometidas desde RS5-S (LC1), RITU (ZC1) y RS4-S (ZC2).", 2.0, anchor="start")
     frame(sh, "ICT-15", "Esquema del RTR (registro de terminación de red)", "1:4", hoja(15))
     return sh
 
@@ -1375,9 +1443,9 @@ def sheet_rs():
                     ("P-LEYENDA", "Títulos, cuadros y notas")):
         sh.layer(n_, lab)
     L, T, Lg = "ICT-SECCION", "ICT-TEXTOS", "P-LEYENDA"
-    sh.ptext(Lg, 20, 19, "REGISTRO SECUNDARIO · ARQUETA ENTERRADA + REGISTRO DE SUPERFICIE", 5.0, anchor="start",
+    sh.ptext(Lg, 20, 19, "PUNTO DE DISTRIBUCIÓN · ARQUETA ENTERRADA RSn-I + REGISTRO SUPERIOR RSn-S", 5.0, anchor="start",
              weight="bold")
-    sh.ptext(Lg, 20, 26, "Detalle tipo de RS1–RS8 (Rev. 1, indicación del profesor). Elemento inferior: paso y acceso a "
+    sh.ptext(Lg, 20, 26, "Detalle tipo de RS1–RS8 (2 usuarios como máximo por punto): 8 arquetas RSn-I + 8 registros RSn-S. RSn-I: paso y acceso a "
              "los cables de la canalización principal. Elemento superior: alojamiento de derivadores, regletas y cajas "
              "de segregación.", 2.4, anchor="start")
 
@@ -1417,7 +1485,7 @@ def sheet_rs():
     R(0.0, 0.0, 0.30, 1.10, fill="#d9b99b", stroke="#6b4a2f", sw=0.35)
     R(0.0, 0.50, 0.15, 0.95, fill=C_RSUP, stroke=C_RSUP_LN, sw=0.45)
     R(-0.02, 0.50, 0.0, 0.95, fill="#1b5e20", stroke="#000", sw=0.2)
-    sh.ptext(T, P(0.075, 0.725)[0], P(0.075, 0.725)[1], "RS", 2.0, weight="bold", fill=C_RSUP_LN)
+    sh.ptext(T, P(0.075, 0.725)[0], P(0.075, 0.725)[1], "RS1-S", 1.5, weight="bold", fill=C_RSUP_LN, rot=90)
     # conexión arqueta -> registro: 4 tubos ø50 (superpuestos en la sección)
     for off in (0.0, 0.03):
         sh.ppath(L, [P(ax1, -0.42 - off), P(0.04 + off, -0.42 - off), P(0.04 + off, 0.50)], stroke="#333",
@@ -1447,14 +1515,14 @@ def sheet_rs():
     hd(1.18, 0.0, 0.15, "150")
     hd(1.18, -1.38, 0.0, "acera 1500")
     vd(0.85, -0.25, 0.0, "≥ 0,25", side=1)
-    rot = [((-1.05, -0.20), "ARQUETA ENTERRADA 400×400×600", -8, 6),
+    rot = [((-1.05, -0.20), "RS1-I · ARQUETA ENTERRADA 400×400×600", -8, 6),
            ((-0.95, -0.02), "Tapa B125 con cierre", -14, -9),
            ((-0.86, -0.50), "Bocas de los 6 tubos ø50 de la", -20, 14),
            ((-0.86, -0.50), "canalización principal (rojo)", -20, 17),
            ((-0.75, -0.80), "Solera drenante de grava", -12, 12),
            ((-0.20, -0.42), "4 tubos ø50 arqueta → registro", 6, 18),
            ((0.60, -0.25), "Secundaria 4 × ø25 por usuario → RTR", 0, 10),
-           ((0.15, 0.85), "REGISTRO DE SUPERFICIE", 24, -12),
+           ((0.15, 0.85), "RS1-S · REGISTRO SUPERIOR", 24, -12),
            ((0.15, 0.85), "450×450×150 · IP55 IK10 · con llave", 24, -9),
            ((0.30, 0.25), "Murete de fábrica en el lindero", 22, 6),
            ((-1.44, 0.10), "Bordillo", -6, -8)]
@@ -1530,7 +1598,7 @@ def sheet_rs():
     sh.ppath(L3, [Q(40.0, 29.45), Q(40.0, 30.0)], stroke="#333", sw=1.0)
     for sgn, xe in ((-1, 38.15), (1, 41.85)):
         sh.ppath(L3, [Q(40.0 + sgn * 0.12, 30.15), Q(xe, 30.15)], stroke=C_SEC, sw=0.9)
-    tq = [(Q(40.25, 29.25), "Arqueta enterrada", 6, 8), (Q(40.3, 30.2), "Registro de superficie en murete", 8, -14),
+    tq = [(Q(40.25, 29.25), "RS1-I: arqueta enterrada", 6, 8), (Q(40.3, 30.2), "RS1-S: registro superior en murete", 8, -14),
           (Q(39.0, 29.25), "6×ø50 principal", 0, -2.5), (Q(38.6, 30.15), "4×ø25 → V01", 0, -2.2),
           (Q(41.4, 30.15), "4×ø25 → V02", 0, -2.2), (Q(40.0, 32.0), "medianería V01 | V02", 0, 0),
           (Q(40.0, 28.0), "Vial interior", 0, 0), (Q(38.9, 28.8), "Acera 1,50 m", 0, 0)]
@@ -1544,9 +1612,9 @@ def sheet_rs():
 
     # ------------------------------------------------ cuadro y notas
     X, Y = 210, 172
-    sh.ptext(Lg, X, Y, "ELEMENTOS DEL REGISTRO SECUNDARIO (CADA RS1–RS8)", 2.8, anchor="start", weight="bold")
-    rows = [["Inferior", "Arqueta enterrada de hormigón o polímero", "400×400×600 int.", "Tapa B125, drenaje"],
-            ["Superior", "Registro de superficie con puerta y llave", "450×450×150", "IP55 IK10 (6.6 b)"],
+    sh.ptext(Lg, X, Y, "ELEMENTOS DE CADA PUNTO DE DISTRIBUCIÓN (RS1–RS8)", 2.8, anchor="start", weight="bold")
+    rows = [["RSn-I", "Arqueta enterrada de hormigón o polímero", "400×400×600 int.", "Tapa B125, drenaje"],
+            ["RSn-S", "Registro superior con puerta y llave", "450×450×150", "IP55 IK10 (6.6 b)"],
             ["Conexión", "Tubos lisos arqueta → registro", "4 × ø50", "%s m por RS" % fmt(D.conexion_len("RS1"), 2)],
             ["Principal", "Tubos de la red de distribución", "6 × ø50", "Pasan por la arqueta"],
             ["Secundaria", "Tubos por usuario hasta el RTR", "4 × ø25", "Salen del registro"],
@@ -1555,7 +1623,7 @@ def sheet_rs():
                              ("Observación", 36, "start")], rows, size=1.9, rh=4.6)
     X2, Y2 = 20, 205
     sh.ptext(Lg, X2, Y2, "CRITERIOS Y JUSTIFICACIÓN", 2.8, anchor="start", weight="bold")
-    notas = ["1. Requisito del profesor: diferenciar en cada punto de distribución un elemento enterrado y otro en superficie.",
+    notas = ["1. Requisito del profesor: cada punto de distribución (máx. 2 usuarios) tiene 2 registros físicos, RSn-I enterrado y RSn-S en superficie.",
              "2. RD 346/2011, anexo III 5.8: en viviendas unifamiliares el registro secundario mide como mínimo 450×450×150 y aloja",
              "   los derivadores RTV y TBA, las regletas de pares y la caja de segregación de fibra, con espacios separados por servicio.",
              "3. Anexo III 6.6 b): en unifamiliares, si el registro queda en el exterior, IP55 IK10, con cierre y llave de la propiedad.",
@@ -1563,7 +1631,9 @@ def sheet_rs():
              "   400×400×600 para dar 0,40 m de cubrición a los tubos. No se afirma que el RS doble sea obligatorio en general: es la",
              "   solución adoptada en este proyecto para cumplir la indicación docente y separar paso de cables y conexiones.",
              "5. Los troncales suben a la caja por los tubos de conexión y vuelven a bajar: se suman 2 × %s m por RS al cálculo." %
-             fmt(D.conexion_len("RS1"), 2)]
+             fmt(D.conexion_len("RS1"), 2),
+             "6. Situación (Rev. 3): norte, RS1-S a RS3-S en la medianería de cada pareja y RS4-S frente a ZC2; sur, RS5-S a RS8-S",
+             "   en las franjas verdes de 4 m entre parejas (LC1-V07, V08-V09, V10-V11, V12-V13). La arqueta RSn-I queda enfrente."]
     sh.ptexts(Lg, X2, Y2 + 6, notas, size=2.0, lead=1.55, anchor="start")
     frame(sh, "ICT-16", "Detalle del registro secundario (arqueta + registro)", "1:15 / 1:5 / 1:50", hoja(16))
     return sh
@@ -1647,18 +1717,18 @@ def main():
     os.makedirs(prev, exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix="ict_cov_"))
     cover(tmp / "s2.html", "Sesión 2 · Canalización, recintos y red interior de usuario",
-          "Planos 2.4, 2.5 y detalle del registro secundario",
+          "Planos 2.4, 2.5 y detalle de los puntos de distribución (Rev. 3)",
           [("ICT-06", "2.4 a)", "Canalización y recintos sobre el plano general", "1:400"),
            ("ICT-07", "2.4 b)", "Detalle de LC1, ZC1 (RITU) y ZC2 con tomas de estancias comunes", "1:200"),
            ("ICT-08", "2.5 a)", "Red interior de usuario · planta baja (toma FO en el salón)", "1:50"),
            ("ICT-09", "2.5 b)", "Red interior de usuario · planta primera", "1:50"),
-           ("ICT-16", "2.12", "Registro secundario: arqueta enterrada + registro de superficie", "1:15 / 1:5 / 1:50")],
+           ("ICT-16", "2.12", "Punto de distribución: arqueta enterrada RSn-I + registro superior RSn-S", "1:15 / 1:5 / 1:50")],
           ["Los esquemas de red (2.6–2.9), el RITU (2.10) y el RTR (2.11) se entregan en el documento de las "
-           "Sesiones 3-4, donde el enunciado los desarrolla. Todas las láminas comparten numeración (hoja x/16)."])
+           "Sesiones 3-4, donde el enunciado los desarrolla. Todas las láminas comparten numeración (hoja x/16).", "Rev. 3 (revisión del profesor): máximo 2 usuarios por punto de distribución (RS1–RS8), ZC2 con punto propio (RS4), LC1 agrupado con V07 (RS5) y cada punto con dos registros físicos, RSn-I y RSn-S."])
     cover(tmp / "s3.html", "Sesiones 3-4 · Esquemas de las redes, RITU y RTR",
           "Planos-esquema 2.6 a 2.11",
           [("ICT-10", "2.6", "Red RTV duplicada con niveles en TDT, SAT, FM y DAB", "s/e"),
-           ("ICT-11", "2.7", "Red de cables de pares (CP) y asignación de pares", "s/e"),
+           ("ICT-11", "2.7", "Red de cables de pares (CP): multipares en árbol-rama (≥ 30 pares) y asignación", "s/e"),
            ("ICT-12", "2.8", "Red coaxial TBA (árbol-rama) y atenuación RITU-PAU", "s/e"),
            ("ICT-13", "2.9", "Red de fibra óptica G.657.A2, cajas de segregación y balance", "s/e"),
            ("ICT-14", "2.10", "RITU: cabecera, registros principales y puntos de interconexión", "1:15"),

@@ -24,7 +24,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "Sesion3" / "CAST60"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-FECHA = "02/12/2026"
+FECHA = "09/12/2026"
 d = json.loads((ROOT / "Calculos" / "diseno_ict.json").read_text(encoding="utf-8"))
 LP, LS, LCX = d["L_principal"], d["L_secundaria"], d["L_conexion"]
 RTV = d["rtv"]
@@ -41,18 +41,20 @@ def entero(v):
 
 
 # ----------------------------------------------------------------- distancias del modelo (mismas que el cálculo)
-def tramo(seg_rs, primero):
-    """Longitud del troncal RG-11 hasta el RS, como en diseno_ict.rtv_levels."""
-    a, b = seg_rs
-    L = LP["%s-%s" % (a, b)] + (LP["RITU-RCD1"] if primero else 0.0) + COCA + 2 * LCX[b]
-    return L
+# Rev. 3: los ramales y sus puntos de distribución (máximo 2 usuarios) se leen de diseno_ict.json.
+RAMS = {ram: list(v["per_rs"]) for ram, v in d["ramales"].items()}
+ORIGEN = {"Norte": "RCD1", "Sur": "RCD2"}
+CABEZA = {"Norte": LP["RITU-RCD1"], "Sur": LP["RITU-RCD1"] + LP["RCD1-RCD2"]}
+PD = d["puntos_distribucion"]
 
 
-N_TR = {"ZC1-RS1": tramo(("RCD1", "RS1"), True), "RS1-RS2": tramo(("RS1", "RS2"), False),
-        "RS2-RS3": tramo(("RS2", "RS3"), False)}
-S_TR = {"CAB-RS8": tramo(("RCD1", "RS8"), True), "RS8-RS4": tramo(("RS8", "RS4"), False),
-        "RS4-RS5": tramo(("RS4", "RS5"), False), "RS5-RS6": tramo(("RS5", "RS6"), False),
-        "RS6-RS7": tramo(("RS6", "RS7"), False)}
+def tramo(ram, k):
+    """Longitud del troncal RG-11 hasta el k-ésimo RS del ramal, como en diseno_ict.rtv_levels."""
+    rss = RAMS[ram]
+    seg = "%s-%s" % (ORIGEN[ram] if k == 0 else rss[k - 1], rss[k])
+    return LP[seg] + (CABEZA[ram] if k == 0 else 0.0) + COCA + 2 * LCX[rss[k]]
+
+
 L_RITU = 1.0        # latiguillo del repartidor de cabecera al derivador de ZC1 (hipótesis del modelo, ver guía)
 
 
@@ -68,20 +70,24 @@ TOMAS_EC = {k: [(r[0], r[2]) for r in v if r[1] == "RTV"] for k, v in d["riu_ec"
 ZC1_ACOM = RTV["filas"][0][3]    # 8,9 m: cable RITU -> PAU de ZC1 (diseno_ict: ZC1_PATH + 2,0)
 
 # Portal, planta equivalente (orden desde la cabecera: 1 = primer derivador), usuario CAST60, usuario real...
+def _usuarios(rs):
+    return [(u, acom(rs, u), TOMAS_EC[u] if u in TOMAS_EC else ("PAU" if u == "LC1" else None))
+            for u in PD[rs]["usuarios"]]
+
+
+def _plantas(ram):
+    rss = RAMS[ram]
+    return [(rs, _usuarios(rs), tramo(ram, k + 1) if k + 1 < len(rss) else None) for k, rs in enumerate(rss)]
+
+
+# Portal 1 = ramal Norte (con ZC1 derivado en el RITU como primera planta); portal 2 = ramal Sur.
 PORTALES = [
-    {"n": 1, "nombre": "Norte", "primer": L_RITU, "plantas": [
-        ("RITU (ZC1)", [("ZC1", ZC1_ACOM, TOMAS_EC["ZC1"])], N_TR["ZC1-RS1"]),
-        ("RS1", [("V01", acom("RS1", "V01"), None), ("V02", acom("RS1", "V02"), None)], N_TR["RS1-RS2"]),
-        ("RS2", [("V03", acom("RS2", "V03"), None), ("V04", acom("RS2", "V04"), None)], N_TR["RS2-RS3"]),
-        ("RS3", [("V05", acom("RS3", "V05"), None), ("V06", acom("RS3", "V06"), None),
-                 ("ZC2", acom("RS3", "ZC2"), TOMAS_EC["ZC2"])], None)]},
-    {"n": 2, "nombre": "Sur", "primer": S_TR["CAB-RS8"], "plantas": [
-        ("RS8", [("LC1", acom("RS8", "LC1"), "PAU")], S_TR["RS8-RS4"]),
-        ("RS4", [("V07", acom("RS4", "V07"), None), ("V08", acom("RS4", "V08"), None)], S_TR["RS4-RS5"]),
-        ("RS5", [("V09", acom("RS5", "V09"), None), ("V10", acom("RS5", "V10"), None)], S_TR["RS5-RS6"]),
-        ("RS6", [("V11", acom("RS6", "V11"), None), ("V12", acom("RS6", "V12"), None)], S_TR["RS6-RS7"]),
-        ("RS7", [("V13", acom("RS7", "V13"), None)], None)]},
+    {"n": 1, "nombre": "Norte", "primer": L_RITU,
+     "plantas": [("RITU (ZC1)", [("ZC1", ZC1_ACOM, TOMAS_EC["ZC1"])], tramo("Norte", 0))] + _plantas("Norte")},
+    {"n": 2, "nombre": "Sur", "primer": tramo("Sur", 0), "plantas": _plantas("Sur")},
 ]
+NP = {p["nombre"]: len(p["plantas"]) for p in PORTALES}
+assert max(len(PD[rs]["usuarios"]) for rs in PD) <= 2, "más de 2 usuarios en un punto de distribución"
 
 
 def filas_equivalencias():
@@ -94,11 +100,10 @@ def filas_equivalencias():
                 if u == "ZC1":
                     obs = "Derivador en el RITU, en cabeza del ramal Norte (conexión directa desde la cabecera); 2 tomas"
                 elif u == "ZC2":
-                    obs = "Tercer usuario del RS3 (repartidor final del ramal Norte); 2 tomas; acometida más larga"
+                    obs = "Único usuario del RS4, punto propio al final del ramal Norte (repartidor); 2 tomas"
                 elif u == "LC1":
-                    obs = "Local sin red interior: tras generar, borrar repartidor y toma y dejar el PAU con cargas 75 Ω"
-                elif u == "V13":
-                    obs = "Vivienda impar: planta equivalente con un solo usuario (no se inventa otra vivienda)"
+                    obs = ("Comparte RS5 con V07. Local sin red interior: tras generar, borrar repartidor y toma y dejar "
+                           "el PAU con cargas 75 Ω")
                 else:
                     obs = "Vivienda unifamiliar (PB + P1), 6 tomas RTV"
                 rows.append(["Portal %d (%s)" % (p["n"], p["nombre"]), "Planta %d" % planta, "Vivienda %d" % j, u, reg,
@@ -182,8 +187,9 @@ CAPTURAS = [
 def guia_html(eq, ref):
     b = []
     b.append('<div class="box warn"><b>Estado:</b> CAST60 v3.4.1.0 (demo de Televés) está instalado en este equipo '
-             "(<code>C:\\Program Files (x86)\\Televes\\Cast30\\cast30.exe</code>). La simulación <b>todavía no se ha "
-             "ejecutado</b>: se hace a mano siguiendo esta guía. Ningún valor de este documento es un resultado de CAST60; "
+             "(<code>C:\\Program Files (x86)\\Televes\\Cast30\\cast30.exe</code>). La simulación de la <b>Rev. 3</b> "
+             "(máximo 2 usuarios por punto) <b>todavía no se ha ejecutado</b>: se hace a mano siguiendo esta guía. El proyecto "
+             "<code>Proyecto/Anterior_Rev2/PRACTICACAST.rtv</code> corresponde a la agrupación anterior y no es válido. Ningún valor de este documento es un resultado de CAST60; "
              "las tablas de la sección 6 son el cálculo propio de la memoria, para comparar.</div>")
     b.append("<h2>1. Qué se va a simular y cómo se adapta la urbanización</h2>")
     b.append("<p>CAST60 está pensado para edificios: un asistente pide portales, plantas por portal y viviendas por planta, "
@@ -195,12 +201,13 @@ def guia_html(eq, ref):
     b.append(table(["Decisión", "Valor", "Justificación"], [
         ["Portales", "2: portal 1 = ramal Norte; portal 2 = ramal Sur", "Un portal por ramal (instrucciones: «tantos portales como hileras»)"],
         ["Cabecera", "Una, en el portal 1", "El RITU (en ZC1) alimenta los dos ramales"],
-        ["Plantas del portal 1", "4: RITU-ZC1, RS1, RS2, RS3", "ZC1 se deriva en el RITU, en cabeza del ramal Norte (ICT-10); el programa no "
-                                                               "admite usuarios fuera de un portal"],
-        ["Plantas del portal 2", "5: RS8, RS4, RS5, RS6, RS7", "Un RS por planta; límite del programa: 8 plantas"],
-        ["Viviendas por planta", "1, 2 o 3 según el RS", "Se respetan los usuarios reales: RS3 tiene V05, V06 y ZC2; RS7 solo V13; RS8 solo LC1"],
-        ["Vivienda impar (V13)", "Planta con 1 vivienda", "No se inventan viviendas para completar la planta"],
-        ["Local LC1", "1 usuario; después solo PAU con cargas", "Sin red interior; instrucciones del profesor, pasos 23 y 24"],
+        ["Plantas del portal 1", "%d: RITU-ZC1, %s" % (NP["Norte"], ", ".join(RAMS["Norte"])),
+         "ZC1 se deriva en el RITU, en cabeza del ramal Norte (ICT-10); el programa no admite usuarios fuera de un portal"],
+        ["Plantas del portal 2", "%d: %s" % (NP["Sur"], ", ".join(RAMS["Sur"])), "Un punto de distribución por planta"],
+        ["Viviendas por planta", "2 (1 en RS4 y en RITU-ZC1)",
+         "Rev. 3: como máximo 2 usuarios por punto (indicación del profesor). RS4 solo ZC2; RS5 = LC1 + V07; "
+         "las 13 viviendas quedan en parejas"],
+        ["Local LC1", "Usuario 1 de RS5; después solo PAU con cargas", "Sin red interior; instrucciones del profesor, pasos 23 y 24"],
         ["ZC1 y ZC2", "1 usuario con 2 tomas cada una", "Dos tomas RTV previstas en cada zona común (ICT-08/09 y memoria)"],
         ["Red RTV doble", "Se simula una de las dos redes", "Las dos redes (cabecera A y B) son idénticas en recorrido y elementos; "
                                                             "CAST60 dibuja una sola bajante por portal"],
@@ -208,16 +215,16 @@ def guia_html(eq, ref):
     b.append("<h2>2. Significado de las distancias del profesor (11–13 m, 10 m, 3 m, 5 m, 7 m)</h2>")
     b.append(table(["Valor de las instrucciones", "Campo de CAST60", "Valor en este proyecto", "Por qué"], [
         ["5 m (edificio) · 11–13 m (unifamiliares)", "Mts hasta primer elemento de la bajante (pantalla 2)",
-         "Portal 1: %s m · Portal 2: %s m" % (f(L_RITU, 1), f(S_TR["CAB-RS8"], 1)),
+         "Portal 1: %s m · Portal 2: %s m" % (f(L_RITU, 1), f(tramo("Sur", 0), 1)),
          "Es la distancia de la cabecera al primer derivador del portal. Aquí se mide sobre ICT-06; en el portal 1 el primer "
          "derivador (ZC1) está en el propio RITU"],
         ["3 m (edificio) · 10 m (unifamiliares)", "Metros entre plantas (Editar Portal)",
-         "%s m" % " / ".join(f(v, 1) for v in list(N_TR.values()) + list(S_TR.values())[1:]),
+         "%s m" % " / ".join(f(Ln, 1) for p in PORTALES for _, _, Ln in p["plantas"] if Ln),
          "Es el cable troncal entre dos plantas equivalentes, es decir, entre dos RS. Los 3 m son la altura de una planta de "
          "un edificio; en la urbanización los RS están a 32–37 m, más la coca y las subidas a los registros de superficie"],
-        ["5 m", "Metros entre Reg. secundario y terminación de red", "%s–%s m (ZC2: %s m)" % (
-            f(min(acom(rs, p) for rs, p in [("RS1", "V02"), ("RS7", "V13")]), 1),
-            f(max(acom("RS1", "V01"), acom("RS2", "V03")), 1), f(acom("RS3", "ZC2"), 1)),
+        ["5 m", "Metros entre Reg. secundario y terminación de red", "%s–%s m (LC1: %s m)" % (
+            f(min(acom(rs, u) for rs in PD for u in PD[rs]["usuarios"] if u != "LC1"), 1),
+            f(max(acom(rs, u) for rs in PD for u in PD[rs]["usuarios"] if u != "LC1"), 1), f(acom("RS5", "LC1"), 1)),
          "Acometida RS → PAU: canalización secundaria medida + 2 m de subida al registro de superficie"],
         ["7 m", "Metros entre TOMA n y terminación de red (PAU)", "3,74 / 5,04 / 5,76 m", "Cable interior medido en ICT-08 e ICT-09"],
     ]))
@@ -251,8 +258,8 @@ def guia_html(eq, ref):
     ]))
     b.append("<h3>4.2 Asistente, pantalla 2</h3>")
     b.append(table(["Portal", "Nº de plantas", "Mts hasta primer elemento de la bajante", "entero", "Reamplificación"], [
-        ["1 (Norte)", "4", f(L_RITU, 1), entero(L_RITU), "Sin marcar"],
-        ["2 (Sur)", "5", f(S_TR["CAB-RS8"], 1), entero(S_TR["CAB-RS8"]), "Sin marcar"]]))
+        ["1 (Norte)", str(NP["Norte"]), f(L_RITU, 1), entero(L_RITU), "Sin marcar"],
+        ["2 (Sur)", str(NP["Sur"]), f(tramo("Sur", 0), 1), entero(tramo("Sur", 0)), "Sin marcar"]]))
     b.append("<p>Captura <code>02_Portales.png</code>. El 1 m del portal 1 es una hipótesis del modelo: el latiguillo entre el "
              "repartidor de cabecera y el derivador de ZC1 dentro del RITU (en el cálculo teórico vale 0 m; 1 m de RG-11 son "
              "0,07 dB a 470 MHz y 0,16 dB a 2150 MHz).</p>")
@@ -282,17 +289,18 @@ def guia_html(eq, ref):
     b.append('<div class="box"><b>Para no escribir tanto:</b> rellena la vivienda 1 de una planta de dos viviendas, pulsa '
              "<b>Copia Viviendas</b> (copia a toda la planta), <b>Aplicar</b> y <b>Volver</b>; después <b>Copiar Plantas</b> y "
              "corrige en cada planta lo que cambia: nº de viviendas, metros entre plantas, metros RS–PAU de cada vivienda y "
-             "las plantas especiales (RITU-ZC1, RS3 con ZC2, RS8 con LC1, RS7 con V13). Copiar plantas sobrescribe los "
+             "las plantas especiales (RITU-ZC1, RS4 con ZC2 sola y RS5 con LC1 + V07). Copiar plantas sobrescribe los "
              "datos de destino.</div>")
     b.append("<h3>4.5 Comprobación del sentido de «Metros entre plantas» (2 minutos)</h3>"
              "<p>El manual no aclara si la barra situada bajo una planta es el tramo hacia la planta inferior o hacia la "
              "superior. Tras generar el esquema, lee las etiquetas de longitud de los cables (CAST60 escribe «x m.» sobre cada "
-             "cable): el cable entre la cabecera y el derivador de RS8 debe medir %s m y el de RS8 a RS4, %s m. Si aparecen "
-             "desplazados una planta, vuelve al asistente y corrige las barras.</p>" % (entero(S_TR["CAB-RS8"]),
-                                                                                       entero(S_TR["RS8-RS4"])))
+             "cable): en el portal 2, el cable entre la cabecera y el derivador de RS5 debe medir %s m y el de RS5 a RS6, %s m. "
+             "Si aparecen desplazados una planta, vuelve al asistente y corrige las barras.</p>" % (entero(tramo("Sur", 0)),
+                                                                                                   entero(tramo("Sur", 1))))
     b.append("<h3>4.6 Generar el esquema y ajustar el local</h3><ol>"
              "<li>Pulsa <b>Generar esquema</b>.</li>"
-             "<li>Local LC1 (portal 2, planta 5): selecciona el repartidor y la toma de LC1, pulsa Supr y deja solo el PAU. En "
+             "<li>Local LC1 (portal 2, planta %d, vivienda 1 de RS5): selecciona el repartidor y la toma de LC1," % NP["Sur"] +
+             " pulsa Supr y deja solo el PAU. En "
              "el árbol de productos abre <b>Carga › Cargas 75 ohmios › 4058 Carga F</b> y colócala en cada salida libre del "
              "PAU (u otra carga si el programa la pide). Es lo que indican los pasos 23 y 24 de las instrucciones.</li>"
              "<li>Opcional: cambia los nombres de las estancias de las tomas (Salón, Dormitorio 4, Cocina, Dormitorio 1, 2 y "
@@ -315,7 +323,7 @@ def guia_html(eq, ref):
              "<code>10_Niveles_Senal.png</code>.</li>"
              "<li><i>Cálculos en la red › Comprobar el Nivel de Calidad › Comprobar según normas ICT</i>: debe salir el mensaje de "
              "aceptación → <code>11_Comprobacion_Normativa_ICT.png</code>.</li>"
-             "<li><i>Archivo › Guardar Como…</i> en <code>Practica3\\Sesion3\\CAST60\\Proyecto\\ICT_Urbanizacion_Rev2.rtv</code> "
+             "<li><i>Archivo › Guardar Como…</i> en <code>Practica3\\Sesion3\\CAST60\\Proyecto\\ICT_Urbanizacion_Rev3.rtv</code> "
              "(por defecto CAST60 propone su carpeta Esquemas, dentro de Archivos de programa).</li></ol>")
     b.append("<h2>5. Capturas que hay que guardar</h2>")
     b.append("<p>Guárdalas en <code>Practica3\\Sesion3\\CAST60\\Capturas</code> con la herramienta Recortes de Windows "
@@ -324,8 +332,8 @@ def guia_html(eq, ref):
     b.append("<h2>6. Referencia del cálculo teórico (para comparar; no son resultados de CAST60)</h2>")
     b.append("<p>Cálculo de la memoria (<code>Calculos/Calculo_ICT.xlsx</code>, hoja «Niveles RTV») con hipótesis de "
              "catálogo y niveles de cabecera elegidos por el propio cálculo. Atenuación = nivel de salida de cabecera − nivel en "
-             "toma. LC1 no tiene tomas y no entra. La mejor y la peor toma <b>cambian con la banda</b>: en TDT la peor está en "
-             "V11/V12 (RS6), a 950 MHz también, y a 2150 MHz pasa a V13, la vivienda más alejada.</p>")
+             "toma. LC1 no tiene tomas y no entra. La mejor y la peor toma <b>cambian con la banda</b> (ver la columna Usuario): "
+             "la toma eléctricamente peor no es necesariamente la más alejada.</p>")
     b.append(table(["Banda", "Criterio", "Usuario", "Registro", "Toma", "Acometida (m)", "Interior (m)", "Salida cab. (dBµV)",
                     "Nivel (dBµV)", "Atenuación (dB)", "Límites (dBµV)", "Margen (dB)"], ref, num=(5, 6, 7, 8, 9, 11)))
     b.append("<p>CAST60 usa sus propios productos (catálogo Televés) y sus niveles de cabecera, por lo que los valores "
@@ -339,14 +347,14 @@ def guia_html(eq, ref):
              "elige derivadores distintos o detecta un incumplimiento, se actualizan ICT-10, el Excel y el presupuesto.</p>")
     return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Guía CAST60</title><style>%s</style></head>'
             '<body><div class="cover"><h1>Guía de configuración de la simulación RTV con CAST60</h1><div class="sub">Proyecto '
-            "ICT · 13 viviendas unifamiliares, local LC1, ZC1 salón social y ZC2 gimnasio · Rev. 2 · %s</div></div>%s"
+            "ICT · 13 viviendas unifamiliares, local LC1, ZC1 salón social y ZC2 gimnasio · Rev. 3 · %s</div></div>%s"
             "</body></html>" % (CSS, FECHA, "".join(b)))
 
 
 def html_a_md(eq, ref):
     """Versión editable en Markdown con las mismas tablas principales."""
     L = ["# Guía de configuración de la simulación RTV con CAST60", "",
-         "Proyecto ICT · Rev. 2 · %s. Versión editable de `Guia_Configuracion_CAST60.pdf` (mismo contenido técnico)." % FECHA,
+         "Proyecto ICT · Rev. 3 · %s. Versión editable de `Guia_Configuracion_CAST60.pdf` (mismo contenido técnico)." % FECHA,
          "", "> **Estado:** CAST60 v3.4.1.0 instalado; la simulación todavía no se ha ejecutado. Ningún valor de este "
              "documento es un resultado de CAST60.", "",
          "## Equivalencias CAST60 ↔ urbanización", "",
@@ -355,8 +363,8 @@ def html_a_md(eq, ref):
     for r in eq:
         L.append("| %s | %s | %s | %s | %s | %s | %s | %s |" % (r[0], r[1], r[2], r[3], r[4], f(r[5], 1), f(r[6], 2), r[7]))
     L += ["", "## Asistente ICT", "", "- Pantalla 1: Nº de portales = 2; portal con la cabecera = 1; reamplificación sin marcar.",
-          "- Pantalla 2: portal 1 → 4 plantas, %s m hasta el primer elemento; portal 2 → 5 plantas, %s m." % (
-              f(L_RITU, 1), f(S_TR["CAB-RS8"], 1)), ""]
+          "- Pantalla 2: portal 1 → %d plantas, %s m hasta el primer elemento; portal 2 → %d plantas, %s m." % (
+              NP["Norte"], f(L_RITU, 1), NP["Sur"], f(tramo("Sur", 0), 1)), ""]
     for p in PORTALES:
         n = len(p["plantas"])
         L += ["### Portal %d (%s)" % (p["n"], p["nombre"]), "",
@@ -432,7 +440,7 @@ def xlsx_registro(path):
     ws.append([])
     ws.append(["Comprobar según normas ICT", "Mensaje mostrado (copiar literal)", None])
     ws.append(["Elementos elegidos", "RS / planta", "Referencia Televés", "Tipo (derivador, repartidor, PAU…)"])
-    for rs in ("RITU-ZC1", "RS1", "RS2", "RS3", "RS8", "RS4", "RS5", "RS6", "RS7"):
+    for rs in ["RITU-ZC1"] + RAMS["Norte"] + RAMS["Sur"]:
         ws.append(["Elemento", rs, None, None])
     for row in ws.iter_rows(min_row=3):
         for c in row:
@@ -481,8 +489,12 @@ def main():
                     "--print-to-pdf=" + str(gdir / "Guia_Configuracion_CAST60.pdf"), tmp.as_uri()],
                    check=True, capture_output=True, timeout=180)
     leeme(BASE / "Proyecto", "# Proyecto nativo de CAST60\nAquí va el archivo `.rtv` guardado con *Archivo › Guardar Como…* "
-                             "(nombre propuesto: `ICT_Urbanizacion_Rev2.rtv`). " +
-          ("Presente: " + ", ".join(estado["proyecto_rtv"]) if rtv else "**Pendiente:** la simulación aún no se ha ejecutado."))
+                             "(nombre propuesto: `ICT_Urbanizacion_Rev3.rtv`). " +
+          ("Presente: " + ", ".join(estado["proyecto_rtv"]) if rtv else "**Pendiente:** la simulación de la Rev. 3 aún no "
+                                                                         "se ha ejecutado.") +
+          "\n\n`Anterior_Rev2/PRACTICACAST.rtv`: proyecto guardado por el grupo el 04/12/2026 con la agrupación anterior "
+          "(RS3 con tres usuarios, LC1 y V13 en puntos propios). Se conserva como histórico; **no** sirve para justificar la "
+          "Rev. 3 y no se usa en ningún documento.")
     leeme(BASE / "Capturas", "# Capturas reales de CAST60\nSolo capturas hechas en el programa (herramienta Recortes). "
                              "Nombres y contenido en `../Guia_Configuracion/Guia_Configuracion_CAST60.pdf`, sección 5.\n\n" +
           "\n".join("- [%s] `%s`" % ("x" if c in caps else " ", c) for c, _ in CAPTURAS))

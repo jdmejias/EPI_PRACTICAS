@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Documentos de apoyo del proyecto ICT (Rev. 2), generados a partir de Calculos/diseno_ict.json y de
+Documentos de apoyo del proyecto ICT (Rev. 3), generados a partir de Calculos/diseno_ict.json y de
 validacion/resultados_validacion.json. HTML A4 impreso a PDF con Microsoft Edge (headless).
 
   Auditoria/Informe_Auditoria_Tecnica.pdf
@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 d = json.loads((ROOT / "Calculos" / "diseno_ict.json").read_text(encoding="utf-8"))
 val = json.loads((ROOT / "validacion" / "resultados_validacion.json").read_text(encoding="utf-8"))
-FECHA = "02/12/2026"
+FECHA = "09/12/2026"
 
 
 def f(v, n=1):
@@ -88,7 +88,7 @@ def state(s):
     return '<span class="%s">%s</span>' % (cls, s)
 
 
-SUB = "Proyecto ICT · 13 viviendas unifamiliares, local LC1, ZC1 salón social y ZC2 gimnasio · Rev. 2 · " + FECHA
+SUB = "Proyecto ICT · 13 viviendas unifamiliares, local LC1, ZC1 salón social y ZC2 gimnasio · Rev. 3 · " + FECHA
 TMP = Path(tempfile.mkdtemp(prefix="ict_docs_"))
 
 
@@ -102,10 +102,10 @@ def to_pdf(name, html, target):
 
 ANTES = [  # (concepto, Rev. 1, Rev. 2, motivo)
     ("PAU más alejado", "V13 · 159,1 m", "%s · %s m" % (far, f(dfar)), "Sin cambio de trazado"),
-    ("Margen RTV TDT/SAT", "3,8 dB", "%s dB" % f(rtv["margen"]), "Cada cable de la red doble sigue el mismo camino"),
-    ("Niveles FM y DAB", "No calculados", "Margen %s dB" % f(rtv["margen_lo"]), "Exigidos por el anexo I 4.5 y el ejemplo del profesor"),
+    ("Margen RTV TDT/SAT", "3,8 dB", "3,8 dB", "Cada cable de la red doble sigue el mismo camino"),
+    ("Niveles FM y DAB", "No calculados", "Margen 7,7 dB", "Exigidos por el anexo I 4.5 y el ejemplo del profesor"),
     ("Red RTV", "1 cable por ramal y PAU", "2 cables (32 acometidas RG-6)", "Anexo I 3.3 y 4.1.3"),
-    ("Atenuación TBA", "No calculada", "%s / %s dB (≤ 36 / 29)" % (f(tb["max_directo"]), f(tb["max_retorno"])), "Anexo II 6.4.2"),
+    ("Atenuación TBA", "No calculada", "34,9 / 27,1 dB (≤ 36 / 29)", "Anexo II 6.4.2"),
     ("Balance óptico", "1,37 dB", "%s dB" % f(fo["atenuacion_total"], 2), "Sin cambio de longitud"),
     ("Pares / fibras instalados", "52 / 52", "52 / 52", "La plantilla da 40 pares y 44 fibras con reserva"),
     ("Registros de toma", "231", str(n_reg), "Toma FO en el salón de cada vivienda (+13)"),
@@ -114,12 +114,38 @@ ANTES = [  # (concepto, Rev. 1, Rev. 2, motivo)
     ("Registro principal óptico", "Panel de 64 conectores", "Salida %s; entrada %s" % ("+".join(map(str, rg["mod_salida"])),
                                                                                     "+".join(map(str, rg["mod_entrada"]))),
      "Módulos de 8/16/32/48; entrada = 2 × salida"),
-    ("Cajas de segregación", "8", str(rg["n_cajas"]), "Cajas de exterior de 4 fibras (2 en RS3)"),
-    ("Presupuesto total (IVA incl.)", "65.783,46 €", eur(TOTAL), "Red RTV doble, tomas FO, BAT dobles y equipos nuevos"),
+    ("Cajas de segregación", "8", "9", "Cajas de exterior de 4 fibras (2 en RS3; en la Rev. 3, %d, una por punto)" % rg["n_cajas"]),
+    ("Presupuesto total (IVA incl.)", "65.783,46 €", "69.463,93 €", "Red RTV doble, tomas FO, BAT dobles y equipos nuevos"),
 ]
 
 # =================================================================== 1. INFORME DE AUDITORÍA TÉCNICA
 b = []
+n_ai = len(d["arquetas_intermedias"])
+it_q = lambda txt: sum(x[4] for x in items if txt in x[2])
+b.append("<h2>0. Revisión 3 (09/12/2026): segunda revisión del profesor</h2>")
+b.append("<p>El profesor revisó de nuevo el proyecto e hizo cinco observaciones. Se han corregido en los datos de diseño "
+         "(<code>fuentes/sesion2/diseno_ict.py</code>) y se han regenerado planos, cálculos, plantillas, memoria, presupuesto, "
+         "guía de CAST60 y presentación. La explicación detallada está en <code>Defensa/Guia_Correcciones_Profesor.pdf</code>.</p>")
+b.append(table(["Observación", "Antes (Rev. 2)", "Después (Rev. 3)"], [
+    ["1. Máximo 2 usuarios por punto de distribución", "RS3 con V05, V06 y ZC2", "8 puntos de 1 o 2 usuarios; ZC2 con RS4 propio"],
+    ["2. Local agrupado con una vivienda", "LC1 solo en RS8 y V13 solo en RS7", "RS5 = LC1 + V07; ramal sur en parejas (RS5–RS8)"],
+    ["3. Repartidores del RITU", "2 repartidores N/S sin justificar", "Se mantienen y se justifican: 2 salidas del mezclador, 2 ramales, 4 troncales"],
+    ["4. Dos registros físicos por punto", "Esquemas con una caja por RS", "RSn-I (arqueta) + RSn-S (registro superior) en planos y esquemas"],
+    ["5. Límite de 30 y topología CP", "Descrita como estrella por ramales", "40 pares ≥ 30 → multipares en árbol-rama con pares dedicados"],
+]))
+b.append(table(["Resultado", "Rev. 2", "Rev. 3"], [
+    ["Margen RTV TDT/SAT · FM/DAB", "3,8 · 7,7 dB", "%s · %s dB" % (f(rtv["margen"]), f(rtv["margen_lo"]))],
+    ["Atenuación TBA directo / retorno", "34,9 / 27,1 dB", "%s / %s dB" % (f(tb["max_directo"]), f(tb["max_retorno"]))],
+    ["Balance óptico (PAU más alejado)", "1,37 dB (V13)", "%s dB (%s)" % (f(fo["atenuacion_total"], 2), far)],
+    ["Canalización principal / secundaria", "248,1 / 224,7 m", "%s / %s m" % (f(d["L_principal_total"]), f(d["L_secundaria_total"]))],
+    ["Arquetas enterradas (RCD, RS-I, AI)", "15", str(int(it_q("Arqueta enterrada")))],
+    ["Registros superiores RSn-S", "8", str(int(it_q("Registro secundario superior")))],
+    ["Arquetas de paso de la secundaria", "2 (ZC2)", str(int(it_q("Arqueta de paso")))],
+    ["Cajas de segregación de 4 fibras", "9", str(rg["n_cajas"])],
+    ["Presupuesto total (IVA incl.)", "69.463,93 €", eur(TOTAL)],
+]))
+b.append("<p>Las secciones siguientes recogen la auditoría de la Rev. 2 con el material oficial; las cifras que cambian en la "
+         "Rev. 3 se indican en la tabla anterior.</p>")
 b.append("<h2>1. Material estudiado</h2>")
 b.append(table(["Material oficial (carpeta MaterialEpiProyecto)", "Uso en la auditoría"], [
     ["Sesión 1, Sesión 2 y Sesión 3 (sesiones 3 y 4) · Proyecto ICT", "Requisitos de cada entrega y numeración de planos 2.1–2.11"],
@@ -166,11 +192,11 @@ b.append("<h2>4. Resultados técnicos: antes y después</h2>")
 b.append(table(["Concepto", "Rev. 1", "Rev. 2", "Motivo del cambio"], ANTES))
 b.append("<h2>5. Correcciones anteriores auditadas de nuevo</h2>")
 b.append("<ul><li><b>Arquetas intermedias AI1–AI6:</b> el anexo III 5.8 c) exige un registro cada 30 m de canalización "
-         "principal. Los tramos de 32 y 37,2 m necesitan uno; el de 22 m (RS6–RS7), el de 15,2 m (RITU–RCD1) y el de 8,5 m "
-         "(RCD1–RS8) no. Separación máxima resultante: 18,6 m. Son necesarias las 6.</li>"
+         "principal. Los tramos de 32 y 37,2 m necesitan uno; los de 21,85 m (RS3–RS4), 21,2 m (RCD2–RS5), 15,2 m (RITU–RCD1) "
+         "y 8,5 m (RCD1–RCD2) no. Separación máxima resultante: 22 m. Son necesarias las 6 (Rev. 3).</li>"
          "<li><b>Registros de paso de la secundaria:</b> con la salida desde el registro de superficie, cada tramo enterrado "
-         "tiene 2 curvas, y el interior hasta el RTR 1 curva y 3,13 m. El tramo de ZC2 (33,9 m) necesita 2 arquetas de paso. "
-         "Se mantienen.</li>"
+         "tiene 2 curvas, y el interior hasta el RTR 1 curva y 3,13 m. En la Rev. 3, ZC2 tiene su propio punto (RS4) a 11,2 m "
+         "y ya no necesita arquetas de paso; el local LC1 (25,6 m desde RS5) lleva una (RP-LC1).</li>"
          "<li><b>Repartidores al final de ramal (RTV):</b> son correctos. El último elemento no tiene que dar continuidad al "
          "troncal, la impedancia queda adaptada y las salidas libres se cargan con 75 Ω. La misma solución se aplica ahora a "
          "la red TBA.</li>"
@@ -202,15 +228,17 @@ b.append("<p><b>Revisión visual:</b> se han renderizado e inspeccionado todas l
          "memoria y de estos documentos. Se corrigieron solapes en ICT-05, ICT-06, ICT-07, ICT-10 e ICT-16.</p>")
 b.append("<h2>8. Limitaciones</h2>")
 b.append('<div class="box warn"><ul>'
-         "<li><b>CAST60:</b> la demo v3.4.1.0 está instalada, pero la simulación todavía no se ha ejecutado (el programa es "
-         "gráfico y se maneja a mano). No se presenta ningún resultado de CAST60; la guía con los valores exactos está en "
+         "<li><b>CAST60:</b> la demo v3.4.1.0 está instalada, pero la simulación de la Rev. 3 todavía no se ha ejecutado (el "
+         "programa es gráfico y se maneja a mano). El proyecto guardado el 04/12 corresponde a la agrupación anterior y se "
+         "conserva como histórico. No se presenta ningún resultado de CAST60; la guía actualizada está en "
          "<code>Sesion3/CAST60/Guia_Configuracion</code>.</li>"
          "<li><b>Catálogo:</b> las pérdidas de cables y elementos pasivos son hipótesis de cálculo coherentes con el material de "
          "la asignatura, no datos de un fabricante concreto.</li>"
          "<li><b>Precios:</b> son orientativos.</li>"
          "<li><b>Visio:</b> no se han regenerado archivos Visio (programa no disponible). Los planos editables son SVG con capas y DXF.</li>"
          "<li><b>Ortografía:</b> el texto se ha revisado, pero conviene una lectura final (criterio C16, 25 %).</li>"
-         "<li><b>Presentación oral:</b> la rúbrica de defensa valora las diapositivas (C5); no se han preparado porque no se pedían.</li>"
+         "<li><b>Presentación oral:</b> la presentación de 11 diapositivas, el guion y las preguntas están en "
+         "<code>Defensa/Presentacion_Final</code>; el ensayo queda para el grupo.</li>"
          "<li><b>Emplazamiento:</b> sin dirección, la orientación de la antena UHF queda pendiente.</li></ul></div>")
 to_pdf("auditoria", page("Informe de auditoría técnica · Proyecto ICT", SUB, "".join(b)),
        ROOT / "Auditoria" / "Informe_Auditoria_Tecnica.pdf")
@@ -219,7 +247,7 @@ to_pdf("auditoria", page("Informe de auditoría técnica · Proyecto ICT", SUB, 
 PEND = [
     ("1. Red RTV duplicada", "S3 (2.6, 2.10, 1.2.1)", "Pendiente",
      "RD 346/2011 anexo I 3.3 y 4.1.3; Tema 3 (cabecera con salidas TER+SAT A y B)",
-     "Mezclador 3E/2S; 2 troncales RG-11 por ramal; 2 derivadores por RS (2 repartidores de 4 s. en RS3 y de 2 s. en RS7); "
+     "Mezclador 3E/2S; 2 troncales RG-11 por ramal; 2 derivadores por RS (repartidores de 2 s. al final de ramal, Rev. 3); "
      "32 acometidas RG-6; distribuidor 2 entradas / 6 salidas", "Corregido",
      "ICT-10, ICT-14, ICT-15; memoria 1.2.1; presupuesto cap. 2"),
     ("2. Toma FO en el salón y BAT doble a su lado", "S2 (2.5)", "Pendiente",
@@ -237,7 +265,7 @@ PEND = [
      "Salida %s (52 usados) y entrada %s" % (" + ".join(map(str, rg["mod_salida"])), " + ".join(map(str, rg["mod_entrada"]))),
      "Corregido", "ICT-13, ICT-14; memoria 1.2.4"),
     ("6. Caja de segregación de RS3", "S3 (2.9)", "Pendiente",
-     "Tema 3: cajas de exterior de 4 fibras en unifamiliares", "2 cajas de 4 fibras en RS3 (8 fibras); 9 cajas en total",
+     "Tema 3: cajas de exterior de 4 fibras en unifamiliares", "Rev. 2: 2 cajas en RS3. Rev. 3: con 2 usuarios como máximo por punto basta 1 caja por RS (%d en total)" % rg["n_cajas"],
      "Corregido", "ICT-13; memoria 1.2.4; Excel «Tomas y FO»"),
     ("7. Niveles de FM y DAB", "S3 (2.6, 1.2.1)", "Pendiente", "Anexo I 4.5: FM 40–70 dBµV, DAB 30–70 dBµV",
      "Columnas FM y DAB en mejor y peor toma; margen %s dB" % f(rtv["margen_lo"]), "Corregido",
@@ -349,8 +377,8 @@ g.append(table(["Sigla", "Significado", "En nuestro proyecto"], [
     ["AE", "Arqueta de entrada: donde llegan los operadores", "Acera del vial público, 400×400×600"],
     ["RE", "Registro de enlace: entrada de la canalización a la parcela", "Arqueta 400×400×600 en la parcela de ZC1"],
     ["RITU", "Recinto de instalaciones de telecomunicación único", "Armario 2000×1500×500 en el salón ZC1"],
-    ["RS", "Registro secundario: reparto hacia cada vivienda", "8: arqueta enterrada + registro de superficie"],
-    ["RCD / AI / RP", "Cambio de dirección / arqueta intermedia / registro de paso", "RCD1; AI1–AI6 (cada ≤ 30 m); RP en fachadas"],
+    ["RS (RSn-I / RSn-S)", "Registro secundario o punto de distribución: reparto hacia 2 usuarios como máximo", "8 puntos: arqueta enterrada RSn-I + registro superior RSn-S"],
+    ["RCD / AI / RP", "Cambio de dirección / arqueta intermedia / registro de paso", "RCD1, RCD2; AI1–AI6 (cada ≤ 30 m); RP en fachadas y RP-LC1"],
     ["RTR", "Registro de terminación de red: caja de la vivienda", "500×600×80 en el vestíbulo (16 en total)"],
     ["PAU", "Punto de acceso al usuario: donde acaba la red común", "Dentro del RTR, uno por servicio"],
     ["BAT", "Base de acceso terminal: el enchufe RJ45 de la pared", "8 registros, 10 conectores por vivienda"],
@@ -362,23 +390,26 @@ g.append("<p>El enunciado fija 2 estancias comunes. El profesor indicó que un c
          "paredes donde poner el RTR ni las tomas; además, el RTR tiene que estar <i>dentro</i> de un edificio (anexo III 5.11). "
          "Por eso ZC1 es un <b>salón social</b> (reuniones y celebraciones, aloja el RITU) y en ZC2 hay un <b>gimnasio</b> de "
          "8 × 6 m con su RTR interior. Los dos usos son distintos y justifican TV (pantallas), red (control de accesos) y cable.</p>")
-g.append("<h2>5. Los registros secundarios: abajo la arqueta, arriba el registro</h2>")
+g.append("<h2>5. Los puntos de distribución: 2 usuarios como máximo y dos registros físicos</h2>")
+g.append("<p>Cada punto de distribución (RS1 a RS8) atiende como máximo a <b>dos usuarios</b>: RS1 V01-V02, RS2 V03-V04, RS3 V05-V06, RS4 solo ZC2, RS5 LC1-V07, RS6 V08-V09, RS7 V10-V11 y RS8 V12-V13. ZC1 sale directamente del RITU. Compartir punto no es compartir servicio: cada usuario tiene su acometida, sus pares, sus fibras y su RTR.</p>")
 g.append("<p>Bajo la acera va una <b>arqueta enterrada</b> por la que pasan los 6 tubos de la canalización principal; sirve "
          "para tender los cables y llegar a ellos. Junto a la parcela, en un murete, va el <b>registro de superficie</b> "
          "(450×450×150, IP55 contra polvo y agua, IK10 contra golpes, con llave). Dentro están las conexiones: derivadores de "
          "TV y de cable, regletas de pares y cajas de fibra. Las conexiones no deben estar en la arqueta porque puede "
          "inundarse. Los une un paquete de 4 tubos ø50. El ejemplo del profesor (unifamiliares, 10 PAU) dibuja justo esto: un "
-         "R.S sobre la canalización y otro junto a las casas. Detalle en ICT-16.</p>")
+         "R.S sobre la canalización y otro junto a las casas. Los llamamos <b>RSn-I</b> (inferior, enterrado) y <b>RSn-S</b> "
+         "(superior): 8 + 8 registros. Detalle en ICT-16.</p>")
 g.append("<h2>6. Cómo funciona cada red</h2>")
 g.append("<h3>RTV (radio y televisión)</h3><p>Las antenas del tejado de ZC1 (UHF, FM, DAB y la previsión de dos parabólicas) "
          "bajan al RITU. Allí los <b>amplificadores monocanal</b> ajustan cada señal y un <b>mezclador de 3 entradas y 2 "
          "salidas</b> crea dos cables, porque la norma exige que lleguen <b>dos cables a cada PAU</b>: los dos llevan la TDT y "
-         "cada uno puede llevar un satélite distinto. Cada cable recorre su ramal (RG-11). En cada RS, un derivador saca la "
+         "cada uno puede llevar un satélite distinto. En el RITU, un repartidor por cable divide cada cable entre los dos ramales "
+         "(el mezclador solo tiene 2 salidas y hacen falta 4 troncales). Cada cable recorre su ramal (RG-11). En cada RS, un derivador saca la "
          "señal hacia las dos casas (RG-6). En casa, un <b>distribuidor de 2 entradas y 6 salidas</b> reparte a las 6 tomas. "
          "Al final de cada ramal hay un repartidor, que pierde menos.</p>")
 g.append("<h3>Telefonía: cables de pares (CP)</h3><p>Los pares trenzados (CPT) solo valen hasta 100 m entre el RITU y el PAU. "
-         "Nuestra casa más lejana, %s, está a %s m, así que usamos <b>cables de pares</b>: un cable de 25 pares por ramal, "
-         "regletas en cada RS y 2 pares por vivienda hasta el PTR. Dentro de la casa siempre hay pares trenzados categoría 6, "
+         "Nuestra casa más lejana, %s, está a %s m, así que usamos <b>cables de pares</b>. Como son 40 pares (≥ 30), se usan "
+         "cables multipares de 25 pares en <b>árbol-rama</b>: un cable por ramal, una regleta en cada RSn-S y 2 pares propios por vivienda hasta el PTR. Dentro de la casa siempre hay pares trenzados categoría 6, "
          "desde un multiplexor hasta 10 conectores RJ45.</p>" % (far, f(dfar)))
 g.append("<h3>Cable coaxial para TBA</h3><p>Es la red del operador de cable. Como hay más de 10 PAU en unifamiliares, se "
          "monta en <b>árbol-rama</b>, con un troncal por ramal y derivadores en los RS. La norma limita la atenuación hasta el "
@@ -387,10 +418,10 @@ g.append("<h3>Cable coaxial para TBA</h3><p>Es la red del operador de cable. Com
 g.append("<h3>Fibra óptica</h3><p>En el RITU, el <b>registro principal óptico</b> tiene una zona del operador (entrada) y otra "
          "de la propiedad (salida); se montan módulos de 8/16/32/48 conectores y las entradas son el doble que las salidas "
          "(%s salida, %s entrada). Un cable de 24 fibras G.657.A2 por ramal llega a <b>cajas de segregación de 4 fibras</b> en "
-         "cada RS (dos en RS3). De ahí salen 2 fibras por casa hasta la <b>roseta</b> del RTR y, desde ella, a la <b>toma de "
+         "cada RSn-S (una por punto). De ahí salen 2 fibras por casa hasta la <b>roseta</b> del RTR y, desde ella, a la <b>toma de "
          "fibra del salón</b>.</p>" % ("+".join(map(str, rg["mod_salida"])), "+".join(map(str, rg["mod_entrada"]))))
-g.append("<h3>Cómo recibe RTV el local comercial</h3><p>El ramal Sur llega a RS8. Sus dos derivadores (uno por cable) dan dos "
-         "acometidas al RTR de LC1, donde un distribuidor de 2 entradas y 2 salidas es el PAU. No hay tomas porque el local está "
+g.append("<h3>Cómo recibe RTV el local comercial</h3><p>LC1 comparte el punto RS5 con V07. Una salida de cada derivador de RS5-S (uno por cable) da "
+         "una acometida al RTR de LC1 (dos en total), donde un distribuidor de 2 entradas y 2 salidas es el PAU. No hay tomas porque el local está "
          "sin distribuir: las pondrá el propietario. Hemos previsto 2 tomas (1 por cada 100 m²) y comprobado el nivel con una toma "
          "a 25 m: %s dBµV a 470 MHz.</p>" % f([r for r in w if r[0] == "LC1" and r[2] == "peor"][0][5]))
 g.append("<h2>7. Cálculos explicados con números reales</h2>")
@@ -403,7 +434,7 @@ g.append("<h3>Tomas (plantilla oficial de tomas)</h3><p>Principales 2 (salón y 
          "tomas en cada una.</p>")
 g.append("<h3>Atenuación y nivel en la toma (RTV)</h3><p>Nivel en toma = salida de cabecera − pérdidas. Ejemplo, la peor toma "
          "de V13 a 2150 MHz: la cabecera da %d dBµV, y en la toma llegan %s dBµV (límite 47–77). Las pérdidas suman el "
-         "repartidor del RITU, unos 170 m de RG-11 (147 m de zanja más las subidas a cada registro de superficie y las cocas), los derivadores de paso, el repartidor final, "
+         "repartidor del RITU, el troncal RG-11 (zanja más las subidas a cada registro superior y las cocas), los derivadores de paso, el repartidor final, "
          "la acometida, el distribuidor de 6 salidas, el cable interior y la toma. Con el margen mínimo de %s dB la red cumple en "
          "todas las tomas.</p>" % (rtv["S"][3], f(v13[8]), f(rtv["margen"])))
 g.append("<h3>Balance óptico</h3><p>Fibra: 0,40 dB/km × %s m = %s dB. Empalmes: 3 × 0,10 = 0,30 dB. Conectores: 2 × 0,50 = "
@@ -420,6 +451,9 @@ g.append("<h2>8. Qué estaba mal y cómo se corrigió</h2>")
 g.append(table(["Error", "Corrección"], [
     ["ZC2 era un césped con armario exterior", "Gimnasio con RTR interior (indicación del profesor)"],
     ["RS dibujado como una sola arqueta", "Arqueta enterrada + registro de superficie (indicación del profesor)"],
+    ["RS3 con tres usuarios (V05, V06 y ZC2); LC1 y V13 solos (Rev. 2)", "Máximo 2 usuarios por punto: ZC2 en RS4 y LC1 con V07 (Rev. 3)"],
+    ["Esquemas de red con una sola caja por RS", "Dos cajas: RSn-I enterrada y RSn-S superior (Rev. 3)"],
+    ["Red CP explicada como estrella", "Árbol-rama con multipares: 40 pares ≥ 30 (Tema 3), pares dedicados (Rev. 3)"],
     ["Tramos de principal de 37 m sin registro", "6 arquetas intermedias"],
     ["Red RTV de un solo cable", "Red duplicada: dos cables hasta cada PAU"],
     ["Sin toma de fibra en el salón ni BAT dobles", "Toma FO junto a una BAT doble; 2 BAT dobles por casa"],
@@ -449,12 +483,15 @@ QA = [
      "dB en retorno, por debajo de 29." % (f(tb["max_directo"]), f(tb["max_retorno"]))),
     ("¿Qué es la mejor y la peor toma?", "La de cable interior más corto y la de más largo dentro de cada PAU. En la peor "
      "comprobamos el mínimo y en la mejor el máximo. No son filas repetidas."),
+    ("¿Por qué como máximo dos usuarios por punto de distribución?", "Es la indicación del profesor para unifamiliares: cada RS da servicio a una pareja. Por eso ZC2 tiene su RS4 y el local comparte RS5 con V07."),
+    ("¿Por qué hay repartidores en el RITU?", "Porque el mezclador da 2 salidas (una por cable) y hay 2 ramales: hacen falta 4 troncales. Un repartidor por cable reparte cada cable entre los dos ramales."),
+    ("¿Qué significa el límite de 30 pares?", "Con menos de 30 pares se cablearía en estrella con cables de 1 o 2 pares; con 30 o más (aquí 40) se usan multipares de 25 pares con regletas en los RS: árbol-rama."),
     ("¿Por qué arquetas cada 30 m?", "Lo exige el anexo III 5.8 c) para la canalización principal; teníamos tramos de 32 y 37 m."),
     ("¿Por qué un repartidor al final del ramal?", "Porque ya no hay troncal que continuar; pierde menos que un derivador y deja "
      "más margen a las casas más lejanas."),
     ("¿Has usado CAST60?", "Está instalado y la configuración está preparada según las instrucciones del profesor (un portal por "
      "ramal, un RS por planta equivalente). Los niveles de la memoria son cálculo propio con hipótesis de catálogo; la "
-     "simulación se compara con ellos en Sesion3/CAST60."),
+     "simulación de la Rev. 3 se hará con la guía actualizada de Sesion3/CAST60."),
     ("¿Los valores de pérdidas son reales?", "Son hipótesis típicas de catálogo y, a 2150 MHz, iguales o peores que las del Tema "
      "3. En obra se sustituyen por las del fabricante y el Excel recalcula."),
     ("¿Qué medidas de seguridad tiene la ICT?", "Protecciones eléctricas y tierra en el RITU, mástil a tierra, registros IP55 "
