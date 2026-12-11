@@ -20,7 +20,9 @@ os.makedirs(OUT, exist_ok=True)
 NOTE = Font(name="Arial", italic=True, color="1F3864")
 
 # ------------------------------------------------------------------ plantilla de cables
-wb = load_workbook(os.path.join(SRC, "Cálculo Cables FO CPoCPT CC_TBA.xlsx"))
+# rich_text=True conserva las notas de la plantilla (viñeta en Wingdings 3 + texto en Gill Sans MT); sin él,
+# openpyxl aplica la fuente de la viñeta a toda la celda y el texto se ve como símbolos (openpyxl >= 3.1).
+wb = load_workbook(os.path.join(SRC, "Cálculo Cables FO CPoCPT CC_TBA.xlsx"), rich_text=True)
 ws = wb["Cables"]
 ws["B1"], ws["B2"], ws["B3"] = 13, 1, 2
 ws["C1"] = "V01–V13 (viviendas unifamiliares)"
@@ -36,7 +38,7 @@ for c in ("A12", "A13", "A14"):
 wb.save(os.path.join(OUT, "Calculo_Cables_FO_CPoCPT_CC_TBA_proyecto.xlsx"))
 
 # ------------------------------------------------------------------ plantilla de tomas
-wb = load_workbook(os.path.join(SRC, "Cálculo Tomas CC_RTV CPT CC_TBA FO.xlsx"))
+wb = load_workbook(os.path.join(SRC, "Cálculo Tomas CC_RTV CPT CC_TBA FO.xlsx"), rich_text=True)
 ws = wb["Tomas"]
 # B1 está combinada con A1 en la plantilla (rótulo): el número de estancias (6) se indica en G1
 ws["B2"] = 2          # principales: salón-comedor y dormitorio 1
